@@ -2,7 +2,7 @@
 
 The Maya version of the Domemaster3D shader comes with a shelf that automates the fulldome production process.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3D_version_1.4/Domemaster3D-1.4B10-shelf.png)
+![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3D_version_1.4/Domemaster3D-1.4B10-shelf.png)
 
 # Details #
 
