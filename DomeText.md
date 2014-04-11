@@ -182,8 +182,8 @@ The **Texture Node** control lets you choose what type of shading nodes will be 
 
 If you use a classic Maya file texture node you might have to use the "blurry grey streak" tip in the Domemaster3D Shader's Tips & Tricks Wiki article to fix a common rendering artifact:
 
-- [Creating domeAFL Optimized Surface Materials](https://code.google.com/p/domemaster-stereo-shader/wiki/MayaDomemaster3DTipsAndTricks#Creating_domeAFL_Optimized_Surface_Materials "Creating domeAFL Optimized Surface Materials")
-- [Native Maya Surface Materials Blurry Streak Fix](https://code.google.com/p/domemaster-stereo-shader/wiki/MayaDomemaster3DTipsAndTricks#Native_Maya_Surface_Materials_Blurry_Streak_Fix "Native Maya Surface Materials Blurry Streak Fix")
+- [Creating domeAFL Optimized Surface Materials](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials)
+- [Native Maya Surface Materials Blurry Streak Fix](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#native-maya-surface-materials-blurry-streak-fix)
 
 There is an option in the **Texture Node** popup menu labeled "Skip Node Creation" that will create a new raster title image and skip the addition of a file texture node in the scene. Note: The "Update Existing Node" option hasn't been implemented yet.
 
