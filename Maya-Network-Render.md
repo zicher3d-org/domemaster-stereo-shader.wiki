@@ -25,7 +25,7 @@ Write a single line in the userSetup.mel text file with the MEL code:
 
 This script tells Maya to automatically load the Smedge Render menu on start up.
 
-http://www.andrewhazelden.com/projects/domemaster3D/wiki/smedge/1-copy-smedge-mel-scripts.png
+![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/smedge/1-copy-smedge-mel-scripts.png)
 
 Copy the Smedge script "smedgeRender.mel" from the Smedge utilities folder:
 
