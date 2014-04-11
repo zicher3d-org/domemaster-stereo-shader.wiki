@@ -4,7 +4,7 @@ Click the **[Pages Tab](_pages)** to start browsing the fulldome stereo wiki con
 
 If you are new you should check out one of the following wiki topics:
 
--  [3DSMax Domemaster3D Install](3DSMax-Domemaster3D-Install)
+-  [3DS Max Domemaster3D Install](3DS-Max-Domemaster3D-Install)
 -  [Maya Domemaster3D Install](Maya-Domemaster3D-Install)
 -  [Softimage Domemaster3D Install](Softimage-Domemaster3D-Install)
 
