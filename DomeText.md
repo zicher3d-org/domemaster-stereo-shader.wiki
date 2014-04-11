@@ -50,19 +50,19 @@ The **Font** options menu lists all of the fonts that are installed in your oper
 
 On Windows the default font folder is:
 
-- C:\Windows\Fonts\
+`C:\Windows\Fonts\`  
 
 
 On Mac OS X the font folders are:
 
-- /Library/Fonts/
-- /System/Library/Fonts/
-- ~/Library/Fonts/
+`/Library/Fonts/`  
+`/System/Library/Fonts/`  
+`~/Library/Fonts/`  
 
 
 On Linux the default font folder is:
 
-- /usr/share/fonts/
+`/usr/share/fonts/`  
 
 The **Text Encoding** options menu controls the conversion of international character sets to the UTF-8 format. This allows the DomeText tool to handle non-Latin text entry with ease. The Text Encoding menu is very flexible and provides the choice of 93 character encoding types. 
 
@@ -84,7 +84,7 @@ The **Font Size** attribute controls the height and width of the rasterized Dome
 
 The **Kerning** control allows you to adjust the spacing between each character. This is useful if you want to make a paragraph of text appear condensed (tightly packed) or widely spaced out. This control uses **Points** as the measurement. You can use either a negative or positive value for kerning. A positive kerning value spaces text out. A negative kerning value will pull characters closer together than the default spacing for a font. This can be used to create an overlapping letter style which could be useful for a bold logo or title. The valid range for the Kerning control is from -1024 points to 2048 points.
  
-## Color Styles ## 
+## Color Styles ##
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/color-styles.png)
 
@@ -104,7 +104,7 @@ The **Transparent Background** checkbox allows you to create text that is render
 
 If you un-check the transparent background option the text will be rendered with a fully anti-aliased color channel.
 
-## Image Controls ## 
+## Image Controls ##
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/image-controls.png)
 
@@ -136,17 +136,18 @@ The **Image Width** can be set to:
 - 8192 px
 
 The **Image Height** can be set to:
-- (auto)
-- 64  px
-- 128 px
-- 256 px
-- 512 px
-- 1024 px
-- 1536 px
-- 2048 px
-- 3072 px
-- 4096 px
-- 8192 px
+
+- (auto)  
+- 64  px  
+- 128 px  
+- 256 px  
+- 512 px  
+- 1024 px  
+- 1536 px  
+- 2048 px  
+- 3072 px  
+- 4096 px  
+- 8192 px  
 
 If you set the Image Height to the (auto) mode the DomeText raster texture is created with an automatically sized height that will fit all of the entered text on-screen. The downside with the (auto) height is you will have to scale your generated shape to the correct aspect ratio manually with the scale tool in Maya as this mode sets the text to use a 1:1 aspect ratio on the output geometry.
 
@@ -160,9 +161,8 @@ The **Texture Node** control lets you choose what type of shading nodes will be 
 
 If you use a classic Maya file texture node you might have to use the "blurry grey streak" tip in the Domemaster3D Shader's Tips & Tricks Wiki article to fix a common rendering artifact:
 
-- [https://code.google.com/p/domemaster-stereo-shader/wiki/MayaDomemaster3DTipsAndTricks#Creating_domeAFL_Optimized_Surface_Materials Creating domeAFL Optimized Surface Materials]
-
-- [https://code.google.com/p/domemaster-stereo-shader/wiki/MayaDomemaster3DTipsAndTricks#Native_Maya_Surface_Materials_Blurry_Streak_Fix Native Maya Surface Materials Blurry Streak Fix]
+- [Creating domeAFL Optimized Surface Materials](https://code.google.com/p/domemaster-stereo-shader/wiki/MayaDomemaster3DTipsAndTricks#Creating_domeAFL_Optimized_Surface_Materials "Creating domeAFL Optimized Surface Materials")
+- [Native Maya Surface Materials Blurry Streak Fix](https://code.google.com/p/domemaster-stereo-shader/wiki/MayaDomemaster3DTipsAndTricks#Native_Maya_Surface_Materials_Blurry_Streak_Fix "Native Maya Surface Materials Blurry Streak Fix")
 
 There is an option in the **Texture Node** popup menu labeled "Skip Node Creation" that will create a new raster title image and skip the addition of a file texture node in the scene. Note: The "Update Existing Node" option hasn't been implemented yet.
 
@@ -342,7 +342,7 @@ On Linux the DomeText tool looks for fonts in the following folder:
 
 # DomeText Fulldome Animation Example #
 
-http://www.youtube.com/watch?v=94i571O2E9o
+[http://www.youtube.com/watch?v=94i571O2E9o](http://www.youtube.com/watch?v=94i571O2E9o "http://www.youtube.com/watch?v=94i571O2E9o")
 
 The DomeText Code Uplink Animation uses the convert characters to hex single column, and DomeText animation features to display a futuristic fulldome Matrix digital rain world.
 
