@@ -1,3 +1,11 @@
+# Table of Contents  #
+- [Setting up a new Maya Project](#setting-up-a-new-maya-project)
+- [Controlling Stereoscopic Depth](#controlling-stereoscopic-depth)
+- [Rendering 2D and 3D with the Fulldome Stereo rig](#rendering-2d-and-3d-with-the-fulldome-stereo-rig)
+- [Creating domeAFL Optimized Surface Materials](#creating-domeafl-optimized-surface-materials)
+- [Native Maya Surface Materials Blurry Streak Fix](#native-maya-surface-materials-blurry-streak-fix)
+- [Using Mental Ray Physical Sun & Sky](#using-mental-ray-physical-sun--sky)
+
 # Setting up a new Maya Project #
 
 When you set up a new Maya project you need to add the default supporting image files for the Domemaster3D shader.
