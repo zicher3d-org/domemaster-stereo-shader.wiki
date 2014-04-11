@@ -1,3 +1,24 @@
+# Table of Contents #
+
+-  [Introduction](#introduction)
+-  [Dome Text User Interface](#dome-text-user-interface)
+   *  [Copy Text Settings](#copy-text-settings)
+   *  [Text Entry](#text-entry)
+   *  [Font Styles](#font-styles)
+   *  [Color Styles](#color-styles)
+   *  [Image Controls](#image-controls)
+   *  [Shape Controls](#shape-controls)
+   *  [Texture Placement](#texture-placement)
+   *  [Text Animation Controls](#text-animation-controls)
+   *  [Custom ImageMagick Text Options](#custom-imagemagick-text-options)
+   *  [Generating the Text](#generating-the-text)
+-  [Re-editing DomeText](#re-editing-dometext)
+-  [Animating the Text Manually](#animating-the-text-manually)
+-  [My First Titles](#my-first-dometext-titles)
+-  [Font Folders](#dometext-font-folders)
+-  [Fulldome Animation Example](#dometext-fulldome-animation-example)
+-  [Closing Notes](#closing-notes)
+
 # Introduction #
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/dometext_anaglyph.png)
