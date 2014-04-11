@@ -1,3 +1,11 @@
+# Table of Contents #
+
+-  [Maya Installation Instructions](#maya-installation-instructions)
+   *  [Mac OS X 10.8 and 10.9 Tip](#mac-os-x-108-and-109-tip)
+-  [Uninstaller Details](#uninstaller-details)
+   *  [Uninstall Start Menu Item](#uninstall-start-menu-item)
+   *  [Uninstaller Program](#uninstaller-program)
+
 # Maya Installation Instructions #
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3D_version_1.3.4/domemaster-installer_splash.png)
