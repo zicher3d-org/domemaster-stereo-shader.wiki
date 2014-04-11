@@ -2,7 +2,7 @@
 
 - [3D Studio Max Installation Instructions](#3d-studio-max-installation-instructions)
 - [Using the Map Browser](#using-the-map-browser)
-- [DomeAFL_FOV_Stereo Shader Controls](l#domeafl_fov_stereo-shader-controls)
+- [DomeAFL_FOV_Stereo Shader Controls](#domeafl_fov_stereo-shader-controls)
 
 # 3D Studio Max Installation Instructions #
 
@@ -44,7 +44,7 @@ The **`latlong_lens`** shader is a spherical/equirectagular/latlong shader that 
 
 The **`rob_lookup_background`** lens shader is a utility shader that is used to double check the **Separation Multiplier**, **Turn Multiplier**, and **Head Tilt** texture maps are projected into "screen space" coordinates before they are applied to the **Domemaster Stereo Shader**.
 
-# `DomeAFL_FOV_Stereo` Shader Controls #
+# DomeAFL_FOV_Stereo Shader Controls #
 
 ![](http://www.andrewhazelden.com/blog/wp-content/uploads/2012/04/domemaster_3DS_Max_UI.png)
 
