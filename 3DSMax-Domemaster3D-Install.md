@@ -1,3 +1,9 @@
+# Table of Contents #
+
+- [3D Studio Max Installation Instructions](#3d-studio-max-installation-instructions)
+- [Using the Map Browser](#using-the-map-browser)
+- [DomeAFL_FOV_Stereo Shader Controls](l#domeafl_fov_stereo-shader-controls)
+
 # 3D Studio Max Installation Instructions #
 
 The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with 3DS Max 2009-2015. The installer allows you to choose which version of Max you want to use with the fulldome rendering shader.
