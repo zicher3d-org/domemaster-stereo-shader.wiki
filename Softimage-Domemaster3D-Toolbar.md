@@ -2,7 +2,7 @@
 
 The Softimage version of the Domemaster3D shader comes with a toolbar that automates the fulldome production process.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/domemaster3d-1.4-beta4-softimage-toolbar.png)
+![Softimage Domemaster3D Toolbar](http://www.andrewhazelden.com/projects/domemaster3D/softimage/domemaster3d-1.4-beta4-softimage-toolbar.png)
 
 # Toolbar Details #
 
