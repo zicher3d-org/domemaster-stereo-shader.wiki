@@ -138,13 +138,13 @@ The *Double Sided Shading* controls allow you to apply backface culling to the f
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-backface-culling.png)
 
-# Dome Viewer Example Video # 
+# Dome Viewer Example Video #
 
 This is video clip that shows a preview of the Dome Viewer features.
 
 [http://www.youtube.com/watch?v=hfIIDKswLm4&hd=1](http://www.youtube.com/watch?v=hfIIDKswLm4&hd=1)
 
-# Special Thanks # 
+# Special Thanks #
 
 I would like to thank Aaron Bradbury for the fulldome alignment grid:
 [http://www.luniere.com/2013/03/07/hi-res-fulldome-alignment-grid/](http://www.luniere.com/2013/03/07/hi-res-fulldome-alignment-grid/)
