@@ -1,3 +1,24 @@
+# Table of Contents #
+
+- [Introduction](#introduction)
+- [Getting Started](#getting-started)
+- [Galaxy Creator Controls](#galaxy-creator-controls)
+- [Galaxy Animation](#galaxy-animation)
+- [Galaxy Creation Tips](#galaxy-creation-tips)
+    * [Galaxy Shading](#galaxy-shading)
+    * [Galaxy Type](#galaxy-type)
+    * [Spiral Galaxy Options](#spiral-galaxy-options)
+    * [Elliptical Galaxy Options](#elliptical-galaxy-options)
+    * [Galaxy Color Shading](#galaxy-color-shading)
+    * [Cloud Shading Options](#cloud-shading-options)
+    * [MultiPoint Shading Options](#multipoint-shading-options)
+    * [MultiStreak Shading Options](#multistreak-shading-options)
+    * [Extra Controls](#extra-controls)
+    * [Buttons](#buttons)
+- [Using Expressions to Fade the Galaxy Edge Particles](#using-expressions-to-fade-the-galaxy-edge-particles)
+- [Changing the Nucleus Particle Size](#changing-the-nucleus-particle-size)
+    * [Let's Add a Particle Creation Expression](#lets-add-a-particle-creation-expression)
+
 # Introduction #
 
 ![Galaxy Creator Screenshot](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/Domemaster3D-1.4-Beta8-galaxy.png)
