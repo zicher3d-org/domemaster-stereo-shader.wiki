@@ -1,5 +1,3 @@
-#summary Maya Fulldome Network Rendering
-
 # Introduction #
 In this tutorial I will go over the steps to create your first Maya 2014 + Smedge based fulldome network rendering.
 
