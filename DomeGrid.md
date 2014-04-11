@@ -38,6 +38,6 @@ The **Grid Surface Transparency** control allows you to have a solid, semi-trans
 
 # DomeGrid Example Video #
 
-[http://www.youtube.com/watch?v#5yC4Vw-Asq8](http://www.youtube.com/watch?v#5yC4Vw-Asq8)
+[http://www.youtube.com/watch?v=5yC4Vw-Asq8](http://www.youtube.com/watch?v=5yC4Vw-Asq8)
 
 This is a preview video that shows a few of the DomeGrid features.
