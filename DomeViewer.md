@@ -142,7 +142,7 @@ The *Double Sided Shading* controls allow you to apply backface culling to the f
 
 This is video clip that shows a preview of the Dome Viewer features.
 
-http://www.youtube.com/watch?v=hfIIDKswLm4&hd=1
+[http://www.youtube.com/watch?v=hfIIDKswLm4&hd=1](http://www.youtube.com/watch?v=hfIIDKswLm4&hd=1)
 
 # Special Thanks # 
 
