@@ -1,7 +1,23 @@
+# Table of Contents #
+
+-  [Introduction](#introduction)
+-  [Getting Started With the Domemaster3D Shader](#getting-started-with-the-domemaster3d-shader)
+  * [Step 1. Creating the Base Domemaster3D Shading Network](#step-1-creating-the-base-domemaster3d-shading-network)
+  * [Step 2. Creating a Stereo Camera Rig in Maya](#step-2-creating-a-stereo-camera-rig-in-maya)
+  * [Step 3. Adding the domeAFL_FOV_Stereo Node](#step-3-adding-the-domeafl_fov_stereo-node)
+  * [Step 4. Rendering a Domemaster Stereo Anaglyph Preview in the Maya Render View](#step-4-rendering-a-domemaster-stereo-anaglyph-preview-in-the-maya-render-view)
+  * [Batch Rendering](#batch-rendering)
+-  [Viewing the renderings using imf_disp](#viewing-the-renderings-using-imf_disp)
+-  [Conclusions](#conclusions)
+
+
+
+
 # Introduction #
 
 This is the "Getting Started Guide" that covers all of the steps required to start creating content for stereoscopic fulldome theaters using Autodesk Maya. This guide is designed to give artists an understanding of the manual node connections that are automated by the Domemaster3D Shelf in Maya.
 
+# Getting Started With the Domemaster3D Shader #
 
 ## Step 1. Creating the Base Domemaster3D Shading Network ##
 Before we add the `DomeAFL_FOV_Stereo` node to the scene we need to create the base shading network connections for the Domemaster3D shader. We are going to use the `rob_lookup_background` shader to preview our dome control textures in the special "screen coordinate space". The **rob** part of shader name is due to the fact it was developed by Roberto Ziche.
