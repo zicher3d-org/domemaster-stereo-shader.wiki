@@ -8,4 +8,4 @@ If you are new you should check out one of the following wiki topics:
 -  [Maya Domemaster3D Install](Maya-Domemaster3D-Install)
 -  [Softimage Domemaster3D Install](Softimage-Domemaster3D-Install)
 
-To understand a bit more about the shader you can read the [Maya Domemaster3D Tips and Tricks](Maya-Domemaster3D-Tips-and-Tricks) page or the  [Maya `DomeAFL_FOV_Stereo`](Maya-DomeAFL_FOV_Stereo) page.
+To understand a bit more about the shader you can read the [Maya Domemaster3D Tips and Tricks](Maya-Domemaster3D-Tips-and-Tricks) page or the  [`Maya DomeAFL_FOV_Stereo`](Maya-DomeAFL_FOV_Stereo) page.
