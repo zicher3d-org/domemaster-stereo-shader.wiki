@@ -263,7 +263,7 @@ Connect the turn-map to the `domeAFL_FOV_Stereo` node.
 
 Now let's connect this shading network to the `domeAFL_FOV_Stereo` node. Using the middle mouse button drag the head turn map's `mib_texture_filter_lookup` node onto the `domeAFL_FOV_Stereo` node. From the connect pop-up menu, select **other...**
 
-http://www.andrewhazelden.com/blog/wp-content/uploads/2012/07/18.connection-editor-mib_texture_filter-lookup-to-domeAFL_FOV_Stereo.png
+![](http://www.andrewhazelden.com/blog/wp-content/uploads/2012/07/18.connection-editor-mib_texture_filter-lookup-to-domeAFL_FOV_Stereo.png)
 
 This is a view of the Connection editor showing the connections from the mib_texture_filter_lookup node to the `domeAFL_FOV_Stereo` node.
 
