@@ -348,4 +348,4 @@ The DomeText Code Uplink Animation uses the convert characters to hex single col
 
 # Closing Notes #
 
-If you would like to see new features added to the DomeText tool, feel free to post a comment on the NING group or to send a feature suggestion using the [https://code.google.com/p/domemaster-stereo-shader/issues/entry](https://code.google.com/p/domemaster-stereo-shader/issues/entry) Domemaster Stereo Shader's **Bug Reporter** feature.
+If you would like to see new features added to the DomeText tool, feel free to post a comment on the NING group or to send a feature suggestion using the [https://github.com/zicher3d-org/domemaster-stereo-shader/issues](https://github.com/zicher3d-org/domemaster-stereo-shader/issues) **Issue** feature.
