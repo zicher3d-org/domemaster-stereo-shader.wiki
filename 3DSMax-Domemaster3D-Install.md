@@ -1,6 +1,6 @@
 # 3D Studio Max Installation Instructions #
 
-The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with 3DS Max 2009-2014. The installer allows you to choose which version of Max you want to use with the fulldome rendering shader.
+The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with 3DS Max 2009-2015. The installer allows you to choose which version of Max you want to use with the fulldome rendering shader.
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3D_version_1.3.3/max_2014_support_added.png)
 
