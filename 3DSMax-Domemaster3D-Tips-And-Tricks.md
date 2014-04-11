@@ -8,11 +8,10 @@ If you want to switch the lens shader's camera view you can access the *Camera* 
 
 You can set the view using on of the following values:
 
-`
 0 = Center  
 1 = Left  
 2 = Right  
-`
+
 
 Using maxscript you can list the accessible lens shader parameters:  
 
