@@ -1,4 +1,3 @@
-
 # Introduction
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/weightmap/fulldome_weightmap_viewport.png)
@@ -116,7 +115,7 @@ To get started with this technique, the DomeViewer tool's fulldome mesh model "f
 
 	C:\Users\<User Account>\Autodesk\Softimage_2014_SP2\Addons\domemaster3D\Application\bitmaps\fulldome_mesh.obj
 
-I've create a proof of concept Softimage python scriptnamed "domeLoader v12.py" that automates the creation of the fulldome weightmap. The sample script can be downloaded here:
+I've create a proof of concept Softimage python script named "domeLoader v12.py" that automates the creation of the fulldome weightmap. The sample script can be downloaded here:
 
 [http://www.andrewhazelden.com/projects/domemaster3D/archive/xsi-dome-weight-map.rar](http://www.andrewhazelden.com/projects/domemaster3D/archive/xsi-dome-weight-map.rar)
 
