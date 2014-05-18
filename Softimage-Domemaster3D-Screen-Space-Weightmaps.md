@@ -36,9 +36,9 @@ We can use a Color Sampler node to write the current weight map to an EXR file. 
 
 Select the Lightmap category in the Render Tree and drag a "Color Sampler" node to the work area. Wire the Constant.out connection to the .input attribute on the Color Sampler node.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/weightmap/2-set-the-color-sampler-map-to-unique_uvs.png)
-
 Then double click on the Color Sampler and click the "New" button and select the "Unique UVs (polymesh)" option so the Color Sampler will read the weight map value from the polygon mesh in the scene. This will write the text "Texture_Projection (Explicit UVWs)" into the map field.
+
+![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/weightmap/2-set-the-color-sampler-map-to-unique_uvs.png)
 
 Let's add a new image clip to the Render Tree. From the "User Tools" menu in the Render Tree window select "Create SSS Lightmap". 
 
@@ -72,9 +72,13 @@ Finally, we will wire the Color_Sampler.out attribute to the Material node's Lig
 
 Now we will test the weight map writing technique by switching the Render pass to "Default_Pass".
 
+![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/weightmap/softimage-preview-render.png)
+
 Click the Preview button.
 
 If you open the XSI scenes folder and look in the "Render_Pictures" folder you should see a new EXR image.
+
+![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/weightmap/10-weightmap-saved-to-disk.png)
 
 The final thing to change is to Normalize the UV texture map space on the Grid plane. Currently the grid's UV space uses only 75% of the 0-1 texture range.
 
@@ -90,11 +94,14 @@ Now when we hit the preview button again the weight map looks great and is rende
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/weightmap/9-render-the-default-pass.png)
 
+If you opened the saved EXR file texture in a program like Photoshop you would see the painted weightmap data. This looks nice.
+
+**Note:** If you don't see all of the weightmap data you were expecting, you have to keep in mind this whole process only exports the weightmap information that fits in the 0-1 UV space of your UV Layout.
+
+
 ![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/weightmap/10-rendered-wightmap.png)
 
 At this stage we could use the newly output "`weightmap_separation_[Host].exr`" file texture as a screen space texture map with the help of a Camera_Projection node.
-
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/weightmap/10-weightmap-saved-to-disk.png)
 
 
 # Softimage Example Files #
@@ -132,5 +139,3 @@ The mesh is subdivided to increase the detail a bit and then a weight map is app
 A weight map to color_sampler shading network is created and the resulting texture map is saved to the image file "`.\Render_Pictures\weightmap_separation_[Host].#.exr`". To keep things interactive the image resolution starts at a default value of 256x256px.
 
 Then the `color_sampler` image clip is linked to the screen space texture shading network on the robLookupCamera. This texture connection would be the same thing that would be used to drive the turn and separation maps on the `domeAFL_FOV_Stereo` camera rig.
-
- 
