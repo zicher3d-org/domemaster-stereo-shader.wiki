@@ -12,7 +12,7 @@
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3D_version_1.3.4/domemaster-installer_splash.png)
 
-The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with Maya 2010-2014 on Windows and Maya 2011-2014 on Mac OS X. The installer allows you to choose which versions of Maya you want to use with the fulldome rendering shader.
+The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with Maya 2010-2015 on Windows and Maya 2011-2015 on Mac OS X. The installer allows you to choose which versions of Maya you want to use with the fulldome rendering shader.
 
 **Note:** You should quit Maya before you run the installer so the Domemaster3D shelf and mental ray shaders will be installed correctly.
 
