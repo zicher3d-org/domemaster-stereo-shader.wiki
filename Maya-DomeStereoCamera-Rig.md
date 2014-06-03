@@ -1,5 +1,5 @@
 # Introduction 
-The DomeStereoCamera rig is use to create the left and right fulldome camera views for the `DomeAFL_FOV_Stereo` shader. It works by automatically assigning the mental ray lens shaders to the cameras, sets up the dome preview shape, and allows us to view a wide angle anaglyph preview of the scene in Maya's OpenGL hardware viewport.
+The DomeStereoCamera rig is use to create the left and right fulldome camera views for the `DomeAFL_FOV_Stereo` shader in Maya. It works by automatically assigning the mental ray lens shaders to the cameras, sets up the dome preview shape, and allows us to view a wide angle anaglyph preview of the scene in Maya's OpenGL hardware viewport.
 
 ![The Panels Stereo menu shows the active camera rigs](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domestereocamera-rig/panels-stereo-camera-list.png)
 
