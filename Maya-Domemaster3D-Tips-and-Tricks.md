@@ -10,7 +10,7 @@
 
 When you set up a new Maya project you need to add the default supporting image files for the Domemaster3D shader.
 
-After you install the Domemaster3D shader for Maya you will find the default images in the `C:\Program Files\Domemaster3D\sourceimages folder` on Windows or the `/Applications/Domemaster3D/sourceimages` folder on Mac OS X.
+After you install the Domemaster3D shader for Maya you will find the default images in the `C:\Program Files\Domemaster3D\sourceimages folder`, on Windows or the `/Applications/Domemaster3D/sourceimages` folder on Mac OS X.
 
 ## Default domeAFL_FOV_Stereo Textures ##
 
@@ -323,38 +323,21 @@ Here are two simple mel commands that will change the field of view when you ren
 Open the Render Settings window. Scroll down to the bottom of the window and expand the **Render Options** section.
 
 ### DomeAFL_FOV_Stereo Camera Blurry Streak Fix ###
+The DomeAFL_FOV_Stereo shader has a Pre and Post render MEL script function that takes care of the blurry line fix and also switches the camera rig's stereo separation from the hardware openGL view, to the mental ray / domeAFL_FOV_Stereo shader's internal stereo controls.
 
-Type the following line in the Pre render MEL field:
+When the stereo fulldome camera shelf tool is used to add a new camera rig to the scene the following Render Settings window scripts are set up automatically:
 
-	setAttr "stereoCameraCenterCamShape.focalLength" 500;
+Pre Render MEL:
+	source "domeRender.mel"; domemaster3DPreRenderMEL();
 
+Post Render MEL:
+	source "domeRender.mel"; domemaster3DPostRenderMEL();
 
-Type the following line in the Post render MEL field:
-
-
-	setAttr "stereoCameraCenterCamShape.focalLength" 4;
-
-Make sure the MEL commands are typed in with straight quotes around the camera names. If you copy the commands right from the WIKI you might get curly quotes when you paste the text snippets into your MEL window.
-
-Note: In the script example you can change the camera name by swapping your active camera name where the word **stereoCameraCenterCamShape** is written in the MEL field. 
-
-You can change your default focal length from 4 mm to a comfortable viewing setting of your choice in the Post render MEL field.
-
-If you want to change the field of view settings for multiple cameras in your scene you can paste the code in the Pre render MEL & POST render MEL fields multiple times as long as you keep a semicolon between each line of code.
-
-Multi-camera Pre render MEL field example:
-
-    setAttr "stereoCameraCenterCamShape.focalLength" 500; setAttr "persp1Shape.focalLength" 500; setAttr "pathAnimationCamShape.focalLength" 500;
-
-
-In this example I am changing the field of view settings on three camera "shape" nodes called:
-- stereoCameraCenterCamShape
-- persp1Shape
-- pathAnimationCamShape
+(These settings are found in the Render Settings window's Common Tab, under the Render Options section):
 
 ### DomeAFL_FOV Camera Blurry Streak Fix ###
 
-If your fulldome camera was called `domeAFL_FOV_Camera1` you would open the render settings window, scroll down to the Render Options section and do the following:
+If you are using a 2D fulldome lens shader like the domeAFL_FOV, or domeAFL_WxH shaders, you can use a custom MEL render time script to adjust the FOV and fix the Blurry streak artifact. If your fulldome camera was called `domeAFL_FOV_Camera1` you would open the render settings window, scroll down to the Render Options section and do the following:
 
 Type the following line in the Pre render MEL field:
 
