@@ -237,9 +237,9 @@ The benefit of this technique is existing fulldome camera animation doesn't have
 
 The default Fulldome Stereo rig that is created using the stereo camera tool in the domemaster3D shelf uses the `DomeAFL_FOV_Stereo` shader. The shelf item automatically adds a parented camera with a center camera view, and left & right cameras to the scene.
 
-You can render the monoscopic 2D center camera view in the Maya render settings by selecting the renderable camera called "stereoCamera". 
+You can render the monoscopic 2D center camera view in the Maya render settings by selecting the renderable camera called "DomeStereoCamera". 
 
-You can render the stereoscopic 3D left and right stereo pair images by selecting the camera labeled "stereoCamera (Stereo Pair)" in the render settings window.
+You can render the stereoscopic 3D left and right stereo pair images by selecting the camera labeled "DomeStereoCamera (Stereo Pair)" in the render settings window.
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/Domemaster3D-render-settings.png)
 
