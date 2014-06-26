@@ -26,7 +26,9 @@ In the DomeStereoCamera rig these attributes are set to:
 
 The values that are specified in the Custom Stereo Rig Editor `Create Procedure` and the `Camera Set Callback` fields will be the name of the functions that are run in the the camera rig's python script. For the Domemaster3D shader, the camera rig script that is used is called `domeStereoRig.py`.
 
-When a new fulldome stereo rig camera is added to the Maya scene, the function `createRig()` will be run from inside the domeStereoRig.py script file.
+When a new fulldome stereo rig camera is added to the Maya scene, the function `createRig()` will be run from inside the domeStereoRig.py script file. Here is a snapshot of the outliner after the new rig has been added to the scene:
+
+![Outliner View](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domestereocamera-rig/domestereocamera-outliner.png)
 
 # Choosing a Default Stereo Rig
 
