@@ -13,7 +13,7 @@ The Dome Viewer tool creates an immersive fulldome and panoramic image + movie v
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer_xsi.png)
 
-The DomeViewer tool creates an immersive fulldome image+movie viewer in Softimage. You can use the "Clips" property editor window to change the media file displayed on the fulldome viewer mesh. The 1 click DomeViewer toolbar button makes it easy to explore high resolution domemaster angular fisheye formatted still images, and video files.
+The DomeViewer tool creates an immersive fulldome image+movie viewer in Softimage. You can use the "Clips" property editor window to change the media file displayed on the fulldome viewer mesh. The DomeViewer toolbar button makes it easy to explore high resolution domemaster angular fisheye formatted still images, and video files.
 
 # DomeViewer for Maya Introduction #
 
@@ -26,6 +26,8 @@ The viewer supports all image and movie formats that can be opened using the May
 The following panoramic formats are supported:  
 
 - 180 Degree Fulldome  
+- 180 Degree Fulldome on 4:3 Ratio Background  
+- 180 Degree Fulldome on 16:9 Ratio Background  
 - 360 Degree Angular Fisheye  
 - Mirror Ball  
 - Equirectangular / LatLong / Spherical  
@@ -57,11 +59,11 @@ The dome viewer tool supports the following media formats:
 
 This is a screenshot of the DomeViewer GUI. The window is dockable so you can have the window floating or stuck to the left or right side of your Maya user interface.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeViewer.png)
+![DomeViewer Window](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeViewer.png)
 
 ## Panorama Options ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/panorama-options.png)
+![Panorama Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/panorama-options.png)
 
 The *Panorama Format* options menu allows you to choose the type of panoramic imagery you want to view. If you click on the menu, you can use the up and down arrows to cycle through the different panorama display modes.
 
@@ -69,7 +71,7 @@ A small thumbnail image is used to show what a sample image looks like in each p
 
 ## Media Loading Options ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/media-loading-options.png)
+![Media Loading](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/media-loading-options.png)
 
 The *Media Type* options menu allows you to choose the type of imagery you want to load in the viewer. You can choose between Still Image, Image Sequence, and Movie File.
 
@@ -81,7 +83,7 @@ The folder icon next to the *Image Name* field allows you to select media from y
 
 ## Viewer Options ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/viewer-options.png)
+![Viewer Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/viewer-options.png)
 
 The *Dome Tilt Angle* allows you to tip the viewer geometry to simulate a tilted dome theater screen. For example a value of *45* sets the theater screen to have a forward tilt of 45 degrees.
 
@@ -93,7 +95,7 @@ The *Color Tint* swatch allows you to apply a subtle color correction / color ga
 
 ## Time Controls ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/time-controls.png)
+![Time Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/time-controls.png)
 
 The time controls are needed if you choose either the *Image Sequence* or the *Movie File* setting in the *Media Type* options menu.
 
@@ -103,7 +105,7 @@ The *Interactive Preview Cache* menu item enables RAM caching for the image sequ
 
 ## Extra Controls ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/extra-controls.png)
+![Extra Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/extra-controls.png)
 
 If the 180 degree fulldome mode is enabled you have the option of using the *Bradbury Alignment Grid*. This high resolution grid pattern allows you to precisely work out the placement of fulldome imagery in a calibrated space.
 
@@ -117,7 +119,7 @@ The *Flip the Panoramic Image* checkbox will mirror the panoramic image so you a
 
 ## Buttons ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/buttons.png)
+![Buttons](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/buttons.png)
 
 The *Create Viewer* button adds an immersive viewer to the scene. *Note:* It is important to save your current scene before running this command as Maya won't ask you to save any unsaved changes before loading the DomeViewer.
 
@@ -125,7 +127,7 @@ The *Load Image in Render View* button loads the current image that is listed in
 
 ## View Navigation Controls ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/view-controls.png)
+![Viewer Nav Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/view-controls.png)
 
 After you add a Dome Viewer to your Maya scene you can use the standard Maya view navigation hotkeys + mouse buttons to easily navigate in the viewport. If you are on a laptop, or find your self using Maya with a graphics tablet or a trackpad you might find it helpful to use the set of view navigation controls in the lower part of the Dome Viewer window.
 
@@ -137,15 +139,15 @@ The *Zoom* control allows you to simulate different focal lengths when using the
 
 You can change the Dome Viewer's display mode, Exposure, Color Tint, and Transparency settings after creation using the Attribute Editor window. 
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-controls.png)
+![Extra Attrs](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-controls.png)
 
 Start by selecting either the *DomeViewer* node, or the *DomeViewerGrid* node in the outliner. Then open up the attribute editor and switch to the first tab named "DomeViewer" or "DomeViewerGrid". Scroll down to the Extra Attributes section (at the bottom of the Attribute Editor to see the custom settings.
 
 The *Double Sided Shading* controls allow you to apply backface culling to the fulldome mesh and grid. This is useful if you want to view the fulldome "screen" from a distance and hide the foreground part of the screen that obscures the view.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeViewer-noculling.png)
+![Culling Disabled](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeViewer-noculling.png)
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-backface-culling.png)
+![Culling Enabled](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-backface-culling.png)
 
 # Dome Viewer Example Video #
 
