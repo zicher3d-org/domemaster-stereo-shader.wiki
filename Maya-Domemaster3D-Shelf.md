@@ -96,7 +96,7 @@ The **Wiki Help** tool loads the Domemaster Stereo Shader Wiki page in your web 
 
 The **Version Info** tool shows the current version number for the Domemaster Stereo Shader and provides links to the download page, and the NING group. 
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-render-512px.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-render-1k.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-render-2k.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-render-4k.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-render-8k.png) Render Resolution Buttons ##
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-render-512px.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-render-1k.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-render-2k.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-render-4k.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-render-8k.png) Render Rez Buttons ##
  
 - The **0.5k** button sets the render resolution to 512x512 pixels.  
 - The **1k** button sets the render resolution to 1024x1024 pixels.  
