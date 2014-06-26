@@ -9,7 +9,7 @@ The Maya version of the Domemaster3D shader comes with a shelf that automates th
 The Maya Domemaster3D shelf has buttons for the following features:
 
 - The **AutoMagic** tool creates a Domemaster3D fulldome stereo camera rig and a hemispherical yellow wireframe test scene.  
-- The **Stereo Rig** tool creates a standard Domemaster3D stereo camera rig  
+- The **Stereo Rig** tool creates a standard Domemaster3D stereo camera rig.  
 - The **Dome Texture** tool creates a screen space file texture.  
 - The **DomeRamp** tool creates a screen space ramp texture.  
 - The **`DomeAFL_FOV`** tool creates a standard 2D `domeAFL_FOV` node + camera.  
