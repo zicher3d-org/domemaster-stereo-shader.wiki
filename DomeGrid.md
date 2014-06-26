@@ -14,6 +14,8 @@ The following settings can be adjusted on the `domeGrid` group node:
 
 - Field Of View
 - Dome Radius
+- Dome Spans
+- Dome Sections
 - Display Mode
 - Double Sided Shading
 - Grid Line Thickness
@@ -25,6 +27,10 @@ The following settings can be adjusted on the `domeGrid` group node:
 The **Field of View** control makes it easy to display a dome grid pattern with an arbitrary field of view. You could use a value like 180 degrees for a fulldome shape, 220 degrees for an extended fulldome shape, or 360 degrees for a fully spherical shape.
 
 The **Dome Radius** control allows you to scale the size of the DomeGrid geometry in the viewport.
+
+The **Dome Spans** control adjusts the vertical resolution of the grid shape by adding more rows of detail on the dome grid mesh. The control range is 4-40 spans.
+
+The **Dome Sections** control adjusts the horizontal resolution of the grid shape by adding more columns of detail on the dome grid mesh. The control range is 4-120 sections.
 
 The **Display Mode** can be used to set the DomeGrid to **Off** (a hidden state), a **Wireframe** mode, a **Shaded** mode, or a **Wireframe on Shaded** mode.
 
