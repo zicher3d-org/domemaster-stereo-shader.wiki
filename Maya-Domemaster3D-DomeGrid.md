@@ -33,7 +33,7 @@ The following settings can be adjusted on the **`domeGrid`** group node:
 
 ![Field Of View Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-fov-control.png)  
 
-The *Field of View* control makes it easy to display a dome grid pattern with an arbitrary field of view. You could use a value like 180 degrees for a fulldome shape, 220 degrees for an extended fulldome shape, or 360 degrees for a fully spherical shape.
+The *Field of View* control makes it easy to display a dome grid pattern with an arbitrary field of view. You could use a value like 180 degrees for a fulldome shape, 220 or 270 degrees for an extended dome shape, or 360 degrees for a fully spherical shape.
 
 ![Field of View Demo](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-fov-demo.png)  
 
@@ -41,7 +41,9 @@ The *Field of View* control makes it easy to display a dome grid pattern with an
 
 ![Dome Radius Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-dome-radius-control.png)  
 
-The *Dome Radius* control allows you to scale the size of the DomeGrid geometry in the viewport.
+The *Dome Radius* control allows you to scale the size of the DomeGrid geometry in the viewport. As you extend the Field of View control past 180 degrees it helps to increase the *Dome Spans* setting to maintain the same general square-ish proportions on the grid wirelines.
+
+For example the *Dome Spans* default value of 12 matches the default 180 degree *Field of View* nicely. If you increased the *Field of View* to 360 degrees then doubling the *Dome Spans* value to 24 will keep the same square-ish proportions on the grid wirelines.
 
 ## Dome Spans ##
 
@@ -65,7 +67,7 @@ The *Display Mode* can be used to set the DomeGrid to **Off** (a hidden state), 
 
 ![Double Sided Shading Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-double-sided-shading-control.png)  
 
-The *Double Sided Shading* controls make it possible to look "through" the DomeGrid surface from either the front face or back face view.
+The *Double Sided Shading* control makes it possible to look "through" the DomeGrid surface from either the inside or outside view.
 
 ## Color Controls ##
 
@@ -103,7 +105,7 @@ The *Dome Surface Color* swatch lets you use color picker to select a color for 
 
 ![Grid Surface Transparency Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-grid-surface-transparency-control.png)  
 
-The *Grid Surface Transparency* control allows you to have a solid, semi-transparent, or fully transparent grid background.
+The *Grid Surface Transparency* control allows you to have a solid, semi-transparent, or fully transparent background fill color on the dome shape.
 
 # DomeGrid Example Video #
 
