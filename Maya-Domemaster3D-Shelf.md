@@ -16,15 +16,11 @@ The **Stereo Rig** tool creates a standard Domemaster3D stereo camera rig.
  
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dome-texture.png) Dome Texture Button ##
 
-The **Dome Texture** tool creates a screen space file texture.  
+The **Dome Texture** tool creates a screen space file texture.This is useful for loading file textures as control maps for the `domeAFL_FOV_Stereo` shader. 
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dome-ramp.png) DomeRamp Button ##
 
-The **DomeRamp** tool creates a screen space ramp texture.  
-
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domeafl_fov.png) `DomeAFL_FOV` Button ##
-
-The **`DomeAFL_FOV`** tool creates a standard 2D `domeAFL_FOV` node + camera.  
+The **DomeRamp** tool creates a screen space ramp texture. This is useful for creating editable gradients that can be used to drive the control maps on the `domeAFL_FOV_Stereo`.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domeafl_wxh.png) `DomeAFL_WxH` Button ##
 
@@ -46,7 +42,7 @@ The **Color + Bump Material** tool creates a `mia_material_x_passes` based menta
 
 The **Color Image Sequence Material** tool creates a mia_material based mental ray shading network with support for color file textures. The mentalrayTexture node has extra attributes applied that allow you to create image sequences. 
 
-**Note:**This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet/ render slice so a new image is loaded for each from of the sequence.  
+**Note:** This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet/ render slice so a new image is loaded for each frame of the sequence.  
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-starglobe.png) Starglobe Button ##
 
@@ -56,13 +52,13 @@ The **Starglobe** tool creates a `mia_material_x_passes` based starry background
 
 The **FulldomeIBL** tool creates a custom mentalrayTexture based shading network that lets you feed fulldome 180 degree images and image sequences into mentalray IBL's angular texture input. 
 
-**Note:** This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet/render slice so a new image is loaded for each from of the sequence.  The *FulldomeIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system  
+**Note:** This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet/render slice so a new image is loaded for each frame of the sequence.  The *FulldomeIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system  
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-hemirect-ibl.png) HemirectIBL Button ##
 
-The new **HemirectIBL** tool (hemirect = hemi-equirectangular = half height equirectangular 360x90 degree image) tool creates a custom mentalrayTexture based shading network that lets you feed in an image with the top half of an equirectangular panorama into mentalray IBL's spherical texture input. 
+The new **HemirectIBL** tool (hemirect = hemi-equirectangular = half height equirectangular 360x90 degree image) creates a custom mentalrayTexture based shading network that lets you feed in an image with the top half of an equirectangular panorama into mentalray IBL's spherical texture input. 
 
-**Note:** This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet/render slice so a new image is loaded for each from of the sequence. The *HemirectIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system.  
+**Note:** This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet/render slice so a new image is loaded for each frame of the sequence. The *HemirectIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system.  
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domegrid.png) DomeGrid Button ##
 
@@ -112,11 +108,11 @@ The **rLog** button opens the current *MayaRenderLog.txt* file to show the rende
 
 The **Diag** button generates a Maya Diagnostics Report and saves it to your desktop. This is helpful for detecting issues with Maya and the Domemaster3D shader. 
 
-The diagnostics output is formatted in plain text format using the "markdown" syntax and can be opened in Notepad / [Notepad++](http://www.notepad-plus-plus.org/)  /[TextWrangler](http://www.barebones.com/products/textwrangler/)  / [BBedit](http://www.barebones.com/products/bbedit/) / [Gedit](https://wiki.gnome.org/Apps/Gedit) / [VIM](http://www.vim.org/) /[Markdown Pad](http://www.markdownpad.com/) / [StackEdit](https://stackedit.io/) or any other plain text editor.
+The diagnostics output is formatted in plain text format using the "markdown" syntax and can be opened in Notepad / [Notepad++](http://www.notepad-plus-plus.org/)  /[TextWrangler](http://www.barebones.com/products/textwrangler/)  / [BBedit](http://www.barebones.com/products/bbedit/) / [Gedit](https://wiki.gnome.org/Apps/Gedit) / [VIM](http://www.vim.org/) / [Markdown Pad](http://www.markdownpad.com/) / [StackEdit](https://stackedit.io/) or any other plain text editor.
 
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-upgrade-nodes.png) Upgrade Old Node IDs button ##
 
-The **Upgr** Upgrade Old Node IDs button will look in your Maya scene for any "unknown" node types that are `domeAFL_FOV`, `domeAFL_FOV_Stereo`, or `domeAFL_WxH` node types and replace them with newly created nodes using the information from the current `domeFL_FOV_Stereo.mi` mental ray include file for the shader's current Node ID type. 
+The **Upgr** / "Upgrade Old Node IDs" button will look in your Maya scene for any "unknown" node types that match the names of `domeAFL_FOV`, `domeAFL_FOV_Stereo`, or `domeAFL_WxH` nodes and replace them with newly created nodes using the current Node ID information from the current `domeFL_FOV_Stereo.mi` mental ray include file.
 
-The domeAFL node Extra Attributes will be refreshed too, along with the linked in dome preview shape.
+The domeAFL node Extra Attributes settings will be refreshed too, along with the expression linked dome preview shape.
