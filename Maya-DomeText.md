@@ -25,39 +25,39 @@
 
 The DomeText title tool makes it a snap to create raster titles and scrolling credits in Maya. When you add a new title element to your Maya scene the title creation settings are saved to the texture node. This makes it easy to re-edit and modify your DomeText title sequences.
 
-The DomeText tool supports a wide variety of image output formats and is powered by the open source [http://www.imagemagick.org/script/index.php](http://www.imagemagick.org/script/index.php "ImageMagick library"). The ImageMagick library is included with the Windows 64-bit release of the Domemaster3D shader. If you are interested in using the DomeText tool on Mac OS X, the ImageMagick library has to be downloaded separately. 
+The DomeText tool supports a wide variety of image output formats and is powered by the open source [ImageMagick library](http://www.imagemagick.org/script/index.php "ImageMagick library"). ImageMagick is included with the Windows 64-bit release of the Domemaster3D shader. If you are on a Linux system, chances are you already have a copy of imagemagick installed with your operating system. 
 
-This ImageMagick library is available from: [http://www.imagemagick.org/script/binary-releases.php#macosx](http://www.imagemagick.org/script/binary-releases.php#macosx "http://www.imagemagick.org/script/binary-releases.php#macosx")
-
-For the technically inclined Mac user you can also install ImageMagick using [https://www.macports.org/](https://www.macports.org/ "Mac Ports") with the command:
+If you are interested in using the DomeText tool on Mac OS X, the ImageMagick library has to be installed separately. For the technically inclined Mac user you can install ImageMagick using Xcode and the [Mac Ports tool](https://www.macports.org/ "Mac Ports") with the terminal command:
 `sudo ports install ImageMagick`
+
+ImageMagick for Mac OS X is also available from: [http://www.imagemagick.org/script/binary-releases.php#macosx](http://www.imagemagick.org/script/binary-releases.php#macosx "http://www.imagemagick.org/script/binary-releases.php#macosx")
+
+
 
 
 # Dome Text User Interface #
 
-This is a screenshot of the DomeText GUI. The window is dockable so you can have the window floating or attached to the left or right side of your Maya user interface.
+Here is a screenshot of the DomeText GUI. The DomeText window is dockable so you can have the window floating, or it can be attached to the left or right side of your Maya user interface.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/welcome-to-dometext.png)
+![DomeText Window GUI](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/welcome-to-dometext.png)
 
 ## Copy Text Settings ##
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/copy-text-settings.png)
 
-Any title created using the DomeText tool can be updated using the **Copy Text Settings From** options menu. This menu provides an easy way to reload the original creation settings for a title graphic into the DomeText window. It works by listing all of the DomeText created file nodes that exist in the Hypershade. When you select an item in the menu, the creation settings used in original title is recalled from the file node's Extra Attributes section and loaded into the DomeText window.
+Any title text created using the DomeText tool can be updated using the **Copy Text Settings From** options menu. This menu provides an easy way to reload the original title creation settings back into the current DomeText window. It works by listing all of the DomeText created file nodes that exist in the Hypershade. When you select an item in the menu, the creation settings used in original title is recalled from the file node's Extra Attributes section and loaded into the DomeText window.
 
-When a new title is created a default name is given to each file texture node like "dometextFileNode1". This is the name you will notice the next time you look in the **Copy Text Settings From** options menu after you create a few title elements. 
+When a new title graphic is created a default name like "dometextFileNode1" is given to each file texture node. This is the name you will notice the next time you look in the **Copy Text Settings From** options menu. 
 
-If you want to better organize your Maya scene you can rename the "title card" file texture nodes in the Hypershade / Attribute Editor so you can find and reload the settings more easily. The next time you launch the DomeText tool you will see the new node names in the **Copy Text Settings From** options menu.
+If you want to better organize your Maya scene, you can rename the "title card" file texture nodes in either the Hypershade or Attribute Editor window. You will see the revised node names the next time you run the DomeText tool and open the **Copy Text Settings From** options menu.
 
 ## Text Entry ##
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/text-entry.png)
 
-When you create a title you can type in or paste your title message in the text entry field. The entry field is flexible and supports extended characters and internationalized character encoding systems. 
+When you create a title you can type in or paste your title message in the text entry field. The entry field is flexible and supports extended characters and internationalized character encoding systems. You are free to add spaces, tabs, and hard formatted newlines to your titles. The DomeText tool automatically wraps long paragraphs so you don't have to worry about adding hard carriage returns to a block of text.
 
-You are free to add spaces, tabs, and hard formatted newlines to your titles. The DomeText tool automatically wraps long paragraphs so you don't have to add hard returns to a block of text.
-
-For larger title sequences you will need to manually set the Image Height (and possibly Image Width) to a higher setting in the Image Controls section. This will keep the title from being cropped off. If your titles are particularly long and tall you can set the Image Height to (auto) and manually scale the 1:1 aspect ratio of the generated text to match the length of the text.
+If you have a longer title sequence and want the text to look crisper, you can set the Image Height (and possibly Image Width) manually to a higher setting in the Image Controls section. This will keep the title from being cropped off or looking pixelated. If your titles are particularly long and tall you can set the Image Height to (auto) and manually scale the 1:1 aspect ratio of the generated text to match the length of the text.
 
 ## Font Styles ##
 
@@ -85,7 +85,9 @@ The **Text Encoding** options menu controls the conversion of international char
 
 The default Text Encoding format is the Microsoft Windows default format known as "Western Europe" or "windows-1252". 
 
-If you want to use the Dome text tool with non English (non Latin) keyboard you should check your operating system's Control Panel / System Preferences window for the name of your current keyboard type and your localized / regional language settings. The DomeText tool has already been tested successfully with Chinese character sets using the "Traditional Chinese Big5" text encoding system and custom Chinese fonts.
+If you want to use the DomeText tool with non-English (& non-Latin) keyboards you should check your operating system's Control Panel / System Preferences window for the name of your current keyboard type and your localized / regional language settings.
+
+The DomeText tool has already been tested successfully with Chinese character sets using the "Traditional Chinese Big5" text encoding system and custom Chinese fonts.
 
 **Note:** With some Chinese fonts you need to manually add newlines when creating larger paragraphs of text. This issue is due to the way the ImageMagick library calculates the length of a multi-byte UTF-8 block of text.
 
@@ -93,7 +95,7 @@ The **Font Style** options menu provides a selection of ImageMagick font control
 
 The **Alignment** menu controls the position of the text in the image using a compass direction. **Center** alignment will place the text in the middle of the image. **North** places the text at the top of the image, and **South** places the text at the bottom. If you change the image height from (auto) to a specific size you will notice the vertical alignment controls have more effect. Most often you will want to go with the default value of **Center**.
 
-The **Convert Characters to** controls let you reformat your text. You can change the text to UPPER CASE, lower case, Hex( 6e 65 61 74 ), or binary (01100010) formats. The Binary Words or Hex Words will fill the Dome Text image with a full screen of converted output. 
+The **Convert Characters to** controls let you reformat your text. You can change the text to UPPER CASE, lower case, Hex( 6e 65 61 74 ), or binary (01100010) formats. The Binary Words or Hex Words modes will fill the Dome Text image with a "full screen" block of converted output. 
 
 The **Single Column** option adds a newline after every character grouping. If you combine the **Single Column** option with text animation, and a narrow but tall image size you can create slender ribbons of text that flow like the Matrix digital rain sequence.
 
