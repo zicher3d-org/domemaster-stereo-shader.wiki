@@ -8,7 +8,7 @@ The Maya version of the Domemaster3D shader comes with a custom shelf with 29 to
 
 ##  ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-automagick.png) Automagic Button ##
 
-The **AutoMagic** tool creates a `domeAFL_FOV_Stereo` based fulldome stereo camera rig and adds a hemispherical yellow wireframe test scene.
+The **AutoMagic** tool creates a `domeAFL_FOV_Stereo` based fulldome stereo camera rig and adds a hemispherical yellow wireframe reference grid test scene.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-stereo-rig.png) Stereo Rig button ##
 
