@@ -116,6 +116,6 @@ The diagnostics output is formatted in plain text format using the "markdown" sy
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-upgrade-nodes.png) Upgrade Old Node IDs button ##
 
-The **Upgr** / "Upgrade Old Node IDs" button will look in your Maya scene for any "unknown" node types that match the names of `domeAFL_FOV`, `domeAFL_FOV_Stereo`, or `domeAFL_WxH` nodes and replace them with newly created nodes using the current Node ID information from the current `domeFL_FOV_Stereo.mi` mental ray include file.
+The **Upgr** / "Upgrade Domemaster Node IDs" button will look in your Maya scene for any "unknown" node types that match the names of `domeAFL_FOV`, `domeAFL_FOV_Stereo`, or `domeAFL_WxH` nodes and replace them with newly created nodes using the current Node ID information from the current `domeFL_FOV_Stereo.mi` mental ray include file.
 
 The domeAFL node Extra Attributes settings will be refreshed too, along with the expression linked dome preview shape.
