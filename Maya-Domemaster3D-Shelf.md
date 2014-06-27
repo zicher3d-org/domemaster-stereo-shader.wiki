@@ -114,8 +114,14 @@ The **Diag** button generates a Maya Diagnostics Report and saves it to your des
 The diagnostics output is formatted in plain text format using the "markdown" syntax and can be opened in Notepad / [Notepad++](http://www.notepad-plus-plus.org/)  /[TextWrangler](http://www.barebones.com/products/textwrangler/)  / [BBedit](http://www.barebones.com/products/bbedit/) / [Gedit](https://wiki.gnome.org/Apps/Gedit) / [VIM](http://www.vim.org/) / [Markdown Pad](http://www.markdownpad.com/) / [StackEdit](https://stackedit.io/) or any other plain text editor.
 
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-upgrade-nodes.png) Upgrade Old Node IDs button ##
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-upgrade-nodes.png) Upgrade Domemaster Node IDs button ##
 
 The **Upgr** / "Upgrade Domemaster Node IDs" button will look in your Maya scene for any "unknown" node types that match the names of `domeAFL_FOV`, `domeAFL_FOV_Stereo`, or `domeAFL_WxH` nodes and replace them with newly created nodes using the current Node ID information from the current `domeFL_FOV_Stereo.mi` mental ray include file.
 
 The domeAFL node Extra Attributes settings will be refreshed too, along with the expression linked dome preview shape.
+
+
+# Domemaster3D Menu #
+
+The same tools that are in the Domemaster3D shelf are also accessible as menu items. To access the Domemaster3D Menu you need to be in Maya's Rendering Menu Set.
+
