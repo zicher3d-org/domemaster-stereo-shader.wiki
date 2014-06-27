@@ -8,27 +8,30 @@ The Maya version of the Domemaster3D shader comes with a custom shelf with 29 to
 
 ##  ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-automagick.png) Automagic Button ##
 
-The **AutoMagic** tool creates a Domemaster3D fulldome stereo camera rig and a hemispherical yellow wireframe test scene.
+The **AutoMagic** tool creates a `domeAFL_FOV_Stereo` based fulldome stereo camera rig and adds a hemispherical yellow wireframe test scene.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-stereo-rig.png) Stereo Rig button ##
 
-The **Stereo Rig** tool creates a standard Domemaster3D stereo camera rig. 
+The **Stereo Rig** tool create a stereo fulldome camera rig with the `domeAFL_FOV_Stereo` lens shader applied.
  
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dome-texture.png) Dome Texture Button ##
 
-The **Dome Texture** tool creates a screen space file texture.This is useful for loading file textures as control maps for the `domeAFL_FOV_Stereo` shader. 
+The **Dome Texture** tool creates a screen space file texture. This is useful for loading file textures as control maps for the `domeAFL_FOV_Stereo` shader. 
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dome-ramp.png) DomeRamp Button ##
 
 The **DomeRamp** tool creates a screen space ramp texture. This is useful for creating editable gradients that can be used to drive the control maps on the `domeAFL_FOV_Stereo`.
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domeafl_fov.png) `DomeAFL_FOV` Button ##
+
+The **`DomeAFL_FOV`** tool creates a standard 2D fulldome camera with the `domeAFL_FOV` lens shader applied.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domeafl_wxh.png) `DomeAFL_WxH` Button ##
 
-The **`DomeAFL_WxH`** tool creates a standard 2D `domeAFL_WxH` node + camera. 
+The **`DomeAFL_WxH`** tool creates a 2D fulldome camera with the `domeAFL_WxH` lens shader applied. This shader uses a diameter and height setting instead of a field of view control.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-latlong.png) LatLong Button ##
 
-The **LatLong** tool creates a 2D latlong_lens node + camera.  
+The **LatLong** tool creates a latlong / equirectangular / spherical camera with the `latlong_lens` shader applied.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-material.png) Color Material Button ##
 
