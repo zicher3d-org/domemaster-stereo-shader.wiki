@@ -123,5 +123,10 @@ The domeAFL node Extra Attributes settings will be refreshed too, along with the
 
 # Domemaster3D Menu #
 
-The same tools that are in the Domemaster3D shelf are also accessible as menu items. To access the Domemaster3D Menu you need to be in Maya's Rendering Menu Set.
+The same tools that are in the Domemaster3D shelf are also accessible as menu items. To access the Domemaster3D Menu you need to be in the Rendering Menu Set.
 
+![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-menu-features.png)
+
+If you want to add the Domemaster3D menu items to your own custom shelves, it is possible to use the "Control + Shift + Menu Item Click" technique. The selected menu item will then appear in the current shelf tab and have the unique icon preset for the specific tool.
+
+Maya 2015 users will notice the Domemaster3D Menu has implemented the new `menuItem -dividerLabel` grouping system to categorize the menu items for clarity.
