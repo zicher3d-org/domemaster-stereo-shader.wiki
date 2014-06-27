@@ -43,7 +43,7 @@ The **Color + Bump Material** tool creates a `mia_material_x_passes` based menta
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-image-sequence-material.png) Color Image Sequence Material Button  ##
 
-The **Color Image Sequence Material** tool creates a mia_material based mental ray shading network with support for color file textures. The mentalrayTexture node has extra attributes applied that allow you to create image sequences. 
+The **Color Image Sequence Material** tool creates a `mia_material_x_passes` based mental ray shading network with support for color file textures. The mentalrayTexture node has extra attributes applied that allow you to create image sequences. 
 
 **Note:** This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet/ render slice so a new image is loaded for each frame of the sequence.  
 
