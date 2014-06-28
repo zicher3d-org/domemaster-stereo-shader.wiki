@@ -7,7 +7,7 @@
 
 # Introduction #
 
-The Maya version of the Domemaster3D shader comes with a custom shelf with 29 tools that help automate the fulldome production process, features a matching Domemaster3D Menu system.
+The Maya version of the Domemaster3D shader comes with a custom shelf with 29 tools that help automate the fulldome production process, and features a matching Domemaster3D Menu system.
 
 ![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-1.5-beta2-shelf.png)
 
