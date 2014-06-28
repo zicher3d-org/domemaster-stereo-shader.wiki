@@ -87,7 +87,7 @@ The *Grid Line Thickness* value allows you to change the width of the domeGrid s
 
 ![Dome Line Color Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-grid-line-color-control.png)  
 
-The *Dome Line Color* swatch lets you use color picker to select a color for the wireframe strokes on the DomeGrid shape.
+The *Dome Line Color* swatch lets you use a color picker to select a color for the wireframe strokes on the DomeGrid shape.
 
 ### Grid Line Transparency ###
 
@@ -99,7 +99,7 @@ The *Grid Line Transparency* control allows you to have a solid, semi-transparen
 
 ![Dome Surface Color Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-grid-surface-color-control.png)  
 
-The *Dome Surface Color* swatch lets you use color picker to select a color for the square patches on the DomeGrid shape. 
+The *Dome Surface Color* swatch lets you use a color picker to select a color for the square patches on the DomeGrid shape. 
 
 ### Grid Surface Transparency ###
 
