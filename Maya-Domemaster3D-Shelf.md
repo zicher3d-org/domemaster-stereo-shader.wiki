@@ -1,6 +1,13 @@
+# Table of Contents #
+
+-  [Introduction](#introduction)
+-  [Domemaster3D Shelf Tools](#domemaster3d-shelf-tools)
+-  [Domemaster3D Menu](#domemaster3d-menu)
+
+
 # Introduction #
 
-The Maya version of the Domemaster3D shader comes with a custom shelf with 29 tools that help automate the fulldome production process.
+The Maya version of the Domemaster3D shader comes with a custom shelf with 29 tools that help automate the fulldome production process and a matching Domemaster3D Menu system.
 
 ![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-1.5-beta2-shelf.png)
 
@@ -8,7 +15,7 @@ The Maya version of the Domemaster3D shader comes with a custom shelf with 29 to
 
 ##  ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-automagick.png) Automagic Button ##
 
-The **AutoMagic** tool creates a `domeAFL_FOV_Stereo` based fulldome stereo camera rig and adds a hemispherical yellow wireframe reference grid test scene.
+The **AutoMagic** tool creates a `domeAFL_FOV_Stereo` based fulldome stereo camera rig and adds a hemispherical reference grid to the scene.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-stereo-rig.png) Stereo Rig button ##
 
@@ -45,7 +52,7 @@ The **Color + Bump Material** tool creates a `mia_material_x_passes` based menta
 
 The **Color Image Sequence Material** tool creates a `mia_material_x_passes` based mental ray shading network with support for color file textures. The mentalrayTexture node has extra attributes applied that allow you to create image sequences. 
 
-**Note:** This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet/ render slice so a new image is loaded for each frame of the sequence.  
+**Note:** This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence.  
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-starglobe.png) Starglobe Button ##
 
@@ -55,13 +62,13 @@ The **Starglobe** tool creates a `mia_material_x_passes` based starry background
 
 The **FulldomeIBL** tool creates a custom mentalrayTexture based shading network that lets you feed fulldome 180 degree images and image sequences into mentalray IBL's angular texture input.
 
-**Note:** This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet/render slice so a new image is loaded for each frame of the sequence.  The *FulldomeIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system  
+**Note:** The FulldomeIBL  image sequence mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence.  The *FulldomeIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system  
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-hemirect-ibl.png) HemirectIBL Button ##
 
-The new **HemirectIBL** tool creates a custom mentalrayTexture based shading network that lets you feed in an image with the top half of an equirectangular panorama into mentalray IBL's spherical texture input. Hemirect is short for hemi-equirectangular which is a new panoramic format based upon using the top-half of an equirectangular degree image which gives a 360&deg;x90&deg; view of the sky that matches the coverage area of a regular fulldome image.
+The **HemirectIBL** tool creates a custom mentalrayTexture based shading network that lets you feed in an image with the top half of an equirectangular panorama into mentalray IBL's spherical texture input. The word Hemirect is short for hemi-equirectangular which is a new panoramic format based upon using the top 90 degree field of view zone of an equirectangular image which gives a 360&deg; horizontal by 90&deg; vertical part of the "all sky" region that matches the coverage area of a regular fulldome image.
 
-**Note:** This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet/render slice so a new image is loaded for each frame of the sequence. The *HemirectIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system.  
+**Note:** The HemirectIBL image sequence mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence. The *HemirectIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system.  
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domegrid.png) DomeGrid Button ##
 
@@ -73,19 +80,19 @@ The **Galaxy Creator** tool creates dynamic particle based galaxies.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dometext.png) DomeText button ##
 
-The **DomeText button** tool created raster titles and scrolling credits using the Dome Text GUI and ImageMagick.  
+The **DomeText button** tool created raster titles and scrolling credits that can be used in a fulldome 2D or fulldome stereo production setting. This tool uses ImageMagick to render the title graphics using fonts installed in your system.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domeviewer.png) DomeViewer button ##
 
-The **DomeViewer** tool creates an immersive fulldome and panoramic image+movie viewer. 
+The **DomeViewer** tool provides an immersive fulldome and panoramic image / movie viewer. 
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-histogram.png) Histogram Button ##
 
-The **Histogram** tool uses ImageMagick to calculate a histogram analysis for the current image in the render view window. Clicking the "Refresh the Histogram" button updates the plot. 
+The **Histogram** tool uses ImageMagick to calculate a histogram analysis for the current image in the render view. Clicking the "Refresh the Histogram" button updates the plot. 
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-load-mental-ray.png) Load Mental Ray Plugin Button ##
 
-The **Load MentalRay Plugin** tool forces mental ray to reload. This can fix issues if Maya didn't startup correctly.  
+The **Load MentalRay Plugin** tool forces mental ray to reload. This can fix issues if Maya didn't startup correctly or the mental ray plugin isn't set to autoload.  
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-wiki-help.png) Wiki Button ##
 
@@ -116,9 +123,7 @@ The diagnostics output is formatted in plain text format using the "markdown" sy
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-upgrade-nodes.png) Upgrade Domemaster Node IDs button ##
 
-The **Upgr** / "Upgrade Domemaster Node IDs" button will look in your Maya scene for any "unknown" node types that match the names of `domeAFL_FOV`, `domeAFL_FOV_Stereo`, or `domeAFL_WxH` nodes and replace them with newly created nodes using the current Node ID information from the current `domeFL_FOV_Stereo.mi` mental ray include file.
-
-The domeAFL node Extra Attributes settings will be refreshed too, along with the expression linked dome preview shape.
+The **Upgr** / "Upgrade Domemaster Node IDs" button will look in your Maya scene for any "unknown" node types that match the names of `domeAFL_FOV`, `domeAFL_FOV_Stereo`, or `domeAFL_WxH` nodes and replace them with newly created nodes using the current Node ID information from the current `domeFL_FOV_Stereo.mi` mental ray include file. The domeAFL node Extra Attributes settings will be refreshed too, along with the expressions linked dome preview shape.
 
 
 # Domemaster3D Menu #
@@ -127,6 +132,6 @@ The same tools that are in the Domemaster3D shelf are also accessible as menu it
 
 ![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-menu-features.png)
 
-If you want to add the Domemaster3D menu items to your own custom shelves, it is possible to use the "Control + Shift + Menu Item Click" technique. The selected menu item will then appear in the current shelf tab and have the unique icon preset for the specific tool.
+If you want to add the Domemaster3D menu items to your own custom shelves, it is possible to use the "Control + Shift + Menu Item Click" technique. The selected menu item will then appear in the current shelf tab and have the correct icon applied for the specific tool.
 
 Maya 2015 users will notice the Domemaster3D Menu has implemented the new `menuItem -dividerLabel` grouping system to categorize the menu items for clarity.
