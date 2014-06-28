@@ -52,7 +52,7 @@ The **Color + Bump Material** tool creates a `mia_material_x_passes` based menta
 
 The **Color Image Sequence Material** tool creates a `mia_material_x_passes` based mental ray shading network with support for color file textures. The mentalrayTexture node has extra attributes applied that allow you to create image sequences. 
 
-**Note:** This mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence.  
+**Note:** The image sequence mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence.  
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-starglobe.png) Starglobe Button ##
 
@@ -62,7 +62,7 @@ The **Starglobe** tool creates a `mia_material_x_passes` based starry background
 
 The **FulldomeIBL** tool creates a custom mentalrayTexture based shading network that lets you feed fulldome 180 degree images and image sequences into mentalray IBL's angular texture input.
 
-**Note:** The FulldomeIBL  image sequence mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence.  The *FulldomeIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system  
+**Note:** The FulldomeIBL image sequence mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence.  The *FulldomeIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system  
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-hemirect-ibl.png) HemirectIBL Button ##
 
