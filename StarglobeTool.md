@@ -81,9 +81,9 @@ In order to avoid lighting issues on the starglobe mesh a custom light linking m
 
 ## Starglobe Brightness Controls ##
 
-The Domemaster3D v1.5 release adds another component to the starglobe shading network - a remapColor node that can be used to adjust the exposure of the render time starglobe texture map.
+The Domemaster3D v1.5 release adds another component to the starglobe shading network: a remapColor node that can be used to adjust the exposure of the render time starglobe texture map.
 
-![starglobe shading network](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya-starglobe-shading-network.png)
+![starglobe shading network](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya-starglobe-shading-network.png)  
 
 If the starglobe night sky background texture looks dark for your tastes, you can use the starglobe_remapColor node to brighten the texture map at render time.
 
