@@ -17,17 +17,18 @@ The Maya version of the Domemaster3D shader comes with a custom shelf with 29 to
 
 The **AutoMagic** tool creates a `domeAFL_FOV_Stereo` based fulldome stereo camera rig and adds a hemispherical reference grid to the scene.
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-stereo-rig.png) Stereo Rig button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-stereo-rig.png) Stereo Rig button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeAFL_FOV_Stereo) ##
 
 The **Stereo Rig** tool create a stereo fulldome camera rig with the `domeAFL_FOV_Stereo` lens shader applied.
  
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dome-texture.png) Dome Texture Button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dome-texture.png) Dome Texture Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#screen-space-texture) ##
 
 The **Dome Texture** tool creates a screen space file texture. This is useful for loading file textures as control maps for the `domeAFL_FOV_Stereo` shader. 
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dome-ramp.png) DomeRamp Button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dome-ramp.png) Dome Ramp Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#screen-space-ramp) ##
 
-The **DomeRamp** tool creates a screen space ramp texture. This is useful for creating editable gradients that can be used to drive the control maps on the `domeAFL_FOV_Stereo`.
+The **Dome Ramp** tool creates a screen space ramp texture. This is useful for creating editable gradients that can be used to drive the control maps on the `domeAFL_FOV_Stereo`.
+
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domeafl_fov.png) `DomeAFL_FOV` Button ##
 
 The **`DomeAFL_FOV`** tool creates a standard 2D fulldome camera with the `domeAFL_FOV` lens shader applied.
@@ -40,21 +41,21 @@ The **`DomeAFL_WxH`** tool creates a 2D fulldome camera with the `domeAFL_WxH` l
 
 The **LatLong** tool creates a latlong / equirectangular / spherical camera with the `latlong_lens` shader applied.
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-material.png) Color Material Button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-material.png) Color Material Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials) ##
 
 The **Color Material** tool creates a `mia_material_x_passes` based mental ray shading network with support for color file textures.  
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-bump-material.png) Color + Bump Material button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-bump-material.png) Color + Bump Material button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#color--bump-material-node-connections) ##
 
 The **Color + Bump Material** tool creates a `mia_material_x_passes` based mental ray shading network with support for color and bump file textures. 
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-image-sequence-material.png) Color Image Sequence Material Button  ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-image-sequence-material.png) Color Image Sequence Material Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mentalrayTexture-Image-Sequences)  ##
 
 The **Color Image Sequence Material** tool creates a `mia_material_x_passes` based mental ray shading network with support for color file textures. The mentalrayTexture node has extra attributes applied that allow you to create image sequences. 
 
 **Note:** The image sequence mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence.  
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-starglobe.png) Starglobe Button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-starglobe.png) Starglobe Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/StarglobeTool#maya-starglobe) ##
 
 The **Starglobe** tool creates a `mia_material_x_passes` based starry background for your fulldome scenes.  
 
@@ -70,19 +71,19 @@ The **HemirectIBL** tool creates a custom mentalrayTexture based shading network
 
 **Note:** The HemirectIBL image sequence mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence. The *HemirectIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system.  
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domegrid.png) DomeGrid Button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domegrid.png) DomeGrid Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeGrid) ##
 
 The **DomeGrid** tool creates a hemispherical yellow wireframe reference grid.  
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-galaxy-creator.png) Galaxy Creator button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-galaxy-creator.png) Galaxy Creator button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Galaxy-Creator) ##
 
 The **Galaxy Creator** tool creates dynamic particle based galaxies.  
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dometext.png) DomeText button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dometext.png) DomeText button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeText) ##
 
 The **DomeText** tool creates raster titles and scrolling credits that can be used in a fulldome 2D or fulldome stereo production setting. This tool uses ImageMagick to render the title graphics using fonts installed in your system.
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domeviewer.png) DomeViewer button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domeviewer.png) DomeViewer button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/DomeViewer#domeviewer-for-maya-introduction) ##
 
 The **DomeViewer** tool provides an immersive fulldome and panoramic image / movie viewer. 
 
@@ -94,7 +95,7 @@ The **Histogram** tool uses ImageMagick to calculate a histogram analysis for th
 
 The **Load MentalRay Plugin** tool forces mental ray to reload. This can fix issues if Maya didn't startup correctly or the mental ray plugin isn't set to autoload.  
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-wiki-help.png) Wiki Button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-wiki-help.png) Wiki Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/_pages) ##
 
 The **Wiki Help** tool loads the Domemaster Stereo Shader Wiki page in your web browser.  
 
