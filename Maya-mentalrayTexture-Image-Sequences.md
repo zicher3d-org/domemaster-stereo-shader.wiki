@@ -1,7 +1,7 @@
 # Table of Contents#
 - [Introduction](#introduction)
-- [How the Texture Animation Works](#how-the-texture-animation-works)
 - [Image Sequence Attributes](#image-sequence-attributes)
+- [How the Texture Animation Works](#how-the-texture-animation-works)
 - [Image Sequence Expression Code](#image-sequence-expression-code)
 - [Render Farm Software Setup](#render-farm-software-setup)
    - [Mental Ray Standalone Rendering](#mental-ray-standalone-rendering)
@@ -21,37 +21,9 @@ The mentalrayTexture based image sequence is available in three of the Domemaste
 - ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-fulldomeibl.png) **FulldomeIBL Button**  
 - ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-hemirect-ibl.png) **HemirectIBL Button**  
 
-
-# How the Texture Animation Works #
-
-The process starts with the shelf tool's python script creating a mentalrayTexture based mental ray native shading network. 
-
-**Image Sequence Shading Network**
-![The Image Sequence Shading Network](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/mr-texture-animation-shading-network.png)
-
-The 2nd part is where the magic happens with the addition of a custom set of "Extra Attributes" to the mentalrayTexture node and the creation of a new Maya expression node called `sequence_mentalrayTexture1_AnimationExpr`.  
-
-The expression node is linked to the mentalrayTexture node and its responsibility is to builds the animated texture's filename based upon the current set of file naming rules that are stored in the Extra Attributes fields.  
-
-![The Image Sequence Shading Network](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/mentalray-texture-animation-expression.png)
-
-
 ## Image Sequence Attributes ##
 
-A normal `mentalrayTexture` node comes with a fairly plain interface and it lacks any image sequence controls. Here is an image of the default texture node in the Attribute Editor window:  
-![A Stock mentalrayTexture Node](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/stock-mentalray-texture-node.png)
-
-The `Color Image Sequence Material` shelf tool adds a new set of controls that are bolted onto a stock `mentalrayTexture` node. The custom `Extra Attributes` section has settings for the File Name Prefix, the Image Format, the Frame Animation Ext, Frame Padding, and a Frame Offset control. 
-
-When you first run the `Color Image Sequence Material` shelf tool a default texture named "checker.iff" is linked into the mentalrayTexture node. 
-
-![Image Sequence Extra Attributes](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/animated-mentalray-texture-node.png)
-
-A custom note is also added to the node that mentions the need for your render farm software to render the Maya scene using a single frame per render slice rendering mode so the texture will be animated:
-
-> The mentalrayTexture based Extra Attribute image sequence feature requires this scene to be rendered with a single frame job distribution mode in your render farm / render queue software. This means the sequence should be rendered with 1 frame per render slice so Maya's Render.exe program will load a new texture for each frame of the animation.
-
-The custom image sequence controls may seem a bit strange at first but they will become invaluable if you want to be able to render animated textures without the headaches caused by the [mental ray lens shader induced "blurry grey line streak" artifact](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials). 
+As you configure and set up a new image sequences texture you can check the image name output by nudging the timeline frame control forwards then backwards by a frame and the Maya expression node will update and the final "Image Name" field contents will refresh with the current settings.
 
 To disable the image sequence mode you can set the Frame Animation Ext attribute to "Native Image Name (passthrough)". At this point the image sequence attributes will be ignored and the default mentalrayTexture Image Name field contents will be used.
 
@@ -111,6 +83,40 @@ The available options are:
 - name#.ext  
 - name_#.ext  
 - Native Image Name (Passthrough)  
+
+### Frame Padding ###
+
+![Frame Padding Control](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-frame-padding.png)
+
+The **Frame Padding** control can be used to add leading "zero padded" digits to an image sequence frame number component. Setting the Frame Padding to "0" turns off zero padding. Setting the **Frame Padding** to 5 would enable 5 digit zero padding so the numbered frame sequence would always be 5 digits long. With the Frame Padding set to 5, the starting frame 1 of the image sequence name would be translated to "00001" with leading zero characters inserted into the file name.  
+
+The most command **Frame Padding** settings are:
+  > 0  (disabled)  
+  > 4 (short animation clip)  
+  > 5 (longer sequence)  
+ 
+
+### Frame Offset ###
+
+![Frame Offset Control](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-frame-offset.png)
+
+A positive **Frame Offset** value advances the animated texture frame number forward, ahead of the current timeline frame value. 
+
+For example, if the timeline playhead control was on frame 10, and there was a **Frame Offset** value of "220" added, the image sequence frame number would be 234.
+
+  > image sequence frame number (234) = current frame (14) + Frame Offset (220)
+
+You can also use a negative (-) **Frame Offset** value if you are starting your render mid way into an animation sequence and want to shift the image sequence starting point to a frame number below the current timeline playhead value.
+
+For example, if the timeline playhead control was on frame 50, and there was a **Frame Offset** value of "-25" added, the image sequence frame number would be frame 25.
+
+  > image sequence frame number (25) = current frame (50) + Frame Offset (-25)
+
+### Sequence Naming Examples ###
+
+I've created a list of image name loading examples help reduce the confusion of using the mentalrayTexture image sequence tool and make it easier to figure out how to break down a new image sequence file name.
+
+As always, to test a batch of image sequence extra attribute settings, you can get the expression to update by nudging the timeline frame control forwards then backwards by a frame and the final "Image Name" field contents will update based upon the current settings.
 
 #### name (Single Frame) ####
 
@@ -227,33 +233,35 @@ If image was named `texture.exr` and it was in the sourceimages folder the corre
 
 ![name_#.ext](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-native-image-passthrough.png)
 
-### Frame Padding ###
 
-![Frame Padding Control](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-frame-padding.png)
+# How the Texture Animation Works #
 
-The **Frame Padding** control can be used to add leading "zero padded" digits to an image sequence frame number component. Setting the Frame Padding to "0" turns off zero padding. Setting the **Frame Padding** to 5 would enable 5 digit zero padding so the numbered frame sequence would always be 5 digits long. With the Frame Padding set to 5, the starting frame 1 of the image sequence name would be translated to "00001" with leading zero characters inserted into the file name.  
+The process starts with the shelf tool's python script creating a mentalrayTexture based mental ray native shading network. 
 
-The most command **Frame Padding** settings are:
-  > 0  (disabled)  
-  > 4 (short animation clip)  
-  > 5 (longer sequence)  
- 
+**Image Sequence Shading Network**
+![The Image Sequence Shading Network](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/mr-texture-animation-shading-network.png)
 
-### Frame Offset ###
+The 2nd part is where the magic happens with the addition of a custom set of "Extra Attributes" to the mentalrayTexture node and the creation of a new Maya expression node called `sequence_mentalrayTexture1_AnimationExpr`.  
 
-![Frame Offset Control](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-frame-offset.png)
+The expression node is linked to the mentalrayTexture node and its responsibility is to builds the animated texture's filename based upon the current set of file naming rules that are stored in the Extra Attributes fields.  
 
-A positive **Frame Offset** value advances the animated texture frame number forward, ahead of the current timeline frame value. 
+![The Image Sequence Shading Network](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/mentalray-texture-animation-expression.png)
 
-For example, if the timeline playhead control was on frame 10, and there was a **Frame Offset** value of "220" added, the image sequence frame number would be 234.
+A normal `mentalrayTexture` node comes with a fairly plain interface and it lacks any image sequence controls. Here is an image of the default texture node in the Attribute Editor window:  
+![A Stock mentalrayTexture Node](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/stock-mentalray-texture-node.png)
 
-  > image sequence frame number (234) = current frame (14) + Frame Offset (220)
+The `Color Image Sequence Material` shelf tool adds a new set of controls that are bolted onto a stock `mentalrayTexture` node. The custom `Extra Attributes` section has settings for the File Name Prefix, the Image Format, the Frame Animation Ext, Frame Padding, and a Frame Offset control. 
 
-You can also use a negative (-) **Frame Offset** value if you are starting your render mid way into an animation sequence and want to shift the image sequence starting point to a frame number below the current timeline playhead value.
+When you first run the `Color Image Sequence Material` shelf tool a default texture named "checker.iff" is linked into the mentalrayTexture node. 
 
-For example, if the timeline playhead control was on frame 50, and there was a **Frame Offset** value of "-25" added, the image sequence frame number would be frame 25.
+![Image Sequence Extra Attributes](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/animated-mentalray-texture-node.png)
 
-  > image sequence frame number (25) = current frame (50) + Frame Offset (-25)
+A custom note is also added to the node that mentions the need for your render farm software to render the Maya scene using a single frame per render slice rendering mode so the texture will be animated:
+
+> The mentalrayTexture based Extra Attribute image sequence feature requires this scene to be rendered with a single frame job distribution mode in your render farm / render queue software. This means the sequence should be rendered with 1 frame per render slice so Maya's Render.exe program will load a new texture for each frame of the animation.
+
+The custom image sequence controls may seem a bit strange at first but they will become invaluable if you want to be able to render animated textures without the headaches caused by the [mental ray lens shader induced "blurry grey line streak" artifact](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials). 
+
 
 ## Image Sequence Expression Code #
 
