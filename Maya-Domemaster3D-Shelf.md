@@ -7,19 +7,19 @@
 
 # Introduction #
 
-The Maya version of the Domemaster3D shader comes with a custom shelf with 29 tools that help automate the fulldome production process, and features a matching Domemaster3D Menu system.
+The Maya version of the Domemaster3D shader includes a custom shelf with 29 tools that help automate the fulldome production process, and features a matching Domemaster3D Menu system.
 
 ![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-1.5-beta2-shelf.png)
 
 # Domemaster3D Shelf Tools #
 
-##  ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-automagick.png) Automagic Button ##
+##  ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-automagick.png) AutoMagic Button ##
 
 The **AutoMagic** tool creates a `domeAFL_FOV_Stereo` based fulldome stereo camera rig and adds a hemispherical reference grid to the scene.
 
-## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-stereo-rig.png) Stereo Rig button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeAFL_FOV_Stereo) ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-stereo-rig.png) Stereo Rig Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeAFL_FOV_Stereo) ##
 
-The **Stereo Rig** tool create a stereo fulldome camera rig with the `domeAFL_FOV_Stereo` lens shader applied.
+The **Stereo Rig** tool creates a stereo fulldome camera rig with the `domeAFL_FOV_Stereo` lens shader applied.
  
 ## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dome-texture.png) Dome Texture Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#screen-space-texture) ##
 
@@ -43,9 +43,9 @@ The **LatLong** tool creates a latlong / equirectangular / spherical camera with
 
 ## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-material.png) Color Material Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials) ##
 
-The **Color Material** tool creates a `mia_material_x_passes` based mental ray shading network with support for color file textures.  
+The **Color Material** tool creates a `mia_material_x_passes` based mental ray shading network with support for color file textures.
 
-## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-bump-material.png) Color + Bump Material button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#color--bump-material-node-connections) ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-bump-material.png) Color + Bump Material Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#color--bump-material-node-connections) ##
 
 The **Color + Bump Material** tool creates a `mia_material_x_passes` based mental ray shading network with support for color and bump file textures. 
 
@@ -63,13 +63,13 @@ The **Starglobe** tool creates a `mia_material_x_passes` based starry background
 
 The **FulldomeIBL** tool creates a custom mentalrayTexture based shading network that lets you feed fulldome 180 degree images and image sequences into mentalray's IBL node angular texture input.
 
-**Note:** The FulldomeIBL image sequence mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence.  The *FulldomeIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system  
+**Note:** The FulldomeIBL image sequence mode requires your render farm software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence.  The *FulldomeIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system.  
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-hemirect-ibl.png) HemirectIBL Button ##
 
 The **HemirectIBL** tool creates a custom mentalrayTexture based shading network that lets you feed in an image with the top half of an equirectangular panorama into mentalray's IBL node spherical texture input. The word Hemirect is short for hemi-equirectangular which is a new panoramic format based upon using the top 90 degree field of view zone of an equirectangular image which gives a 360&deg; horizontal by 90&deg; vertical part of the "all sky" region that matches the coverage area of a regular fulldome image.
 
-**Note:** The HemirectIBL image sequence mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence. The *HemirectIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system.  
+**Note:** The HemirectIBL image sequence mode requires your render farm software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence. The *HemirectIBL* tool works with Maya 2015's newly improved "emit light" IBL lighting system.  
 
 ## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domegrid.png) DomeGrid Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeGrid) ##
 
@@ -79,11 +79,11 @@ The **DomeGrid** tool creates a hemispherical yellow wireframe reference grid.
 
 The **Galaxy Creator** tool creates dynamic particle based galaxies.  
 
-## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dometext.png) DomeText button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeText) ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-dometext.png) DomeText Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeText) ##
 
 The **DomeText** tool creates raster titles and scrolling credits that can be used in a fulldome 2D or fulldome stereo production setting. This tool uses ImageMagick to render the title graphics using fonts installed in your system.
 
-## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domeviewer.png) DomeViewer button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/DomeViewer#domeviewer-for-maya-introduction) ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-domeviewer.png) DomeViewer Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/DomeViewer#domeviewer-for-maya-introduction) ##
 
 The **DomeViewer** tool provides an immersive fulldome and panoramic image / movie viewer. 
 
@@ -93,7 +93,7 @@ The **Histogram** tool uses ImageMagick to calculate a histogram analysis for th
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-load-mental-ray.png) Load Mental Ray Plugin Button ##
 
-The **Load MentalRay Plugin** tool forces mental ray to reload. This can fix issues if Maya didn't startup correctly or the mental ray plugin isn't set to autoload.  
+The **Load MentalRay Plugin** tool forces mental ray to reload. This button can fix issues if Maya didn't startup correctly or the mental ray plugin isn't set to autoload.  
 
 ## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-wiki-help.png) Wiki Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/_pages) ##
 
