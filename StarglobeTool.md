@@ -1,12 +1,18 @@
+# Table of Contents#
+- [Introduction](#introduction)
+- [3DS Max Starglobe](#3ds-max-starglobe)
+- [Softimage Starglobe](#softimage-starglobe)
+- [Maya Starglobe](#maya-starglobe)
+
 # Introduction #
 
 The starglobe feature makes it easy to create starry sky backgrounds. The starglobe uses a specially prepared spherical shape that uses a unique all polygon quads based geometry. This eliminates the issues caused by pinch points on a typical NURBS or polygon sphere.
 
-Included with the Domemaster3D version 1.4 release are .ma, .max, .fbx, and .obj meshes and a set of custom starglobe texture maps.
+Included with the Domemaster3D version 1.5 release are .ma, .max, .fbx, and .obj meshes and a set of custom starglobe texture maps.
 
 # 3DS Max Starglobe #
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/3ds_max_starglobe.png)
+![3DS Max Starglobe](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/3ds_max_starglobe.png)
 
 The Starglobe has been completely redone for 3DS max in the Domemaster3D 1.4 Beta 9 release. There is a `starglobe_mesh_2K.max` and `starglobe_mesh_8K.max`  version of the starglobe that can be found in the folder: `C:\Program Files\Domemaster3D\sourceimages`
 
@@ -14,7 +20,7 @@ This updated model fixes the self-illuminating texture issue that was present in
 
 # Softimage Starglobe #
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/softimage-starglobe.png)
+![Softimage Starglobe Toolbar](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/softimage-starglobe.png)
 
 A Starglobe is available in the Domemaster3D for Softimage toolbar. 
 
@@ -24,15 +30,15 @@ The default texture applied is a 2K resolution starglobe texture map. You can up
 
 # Maya Starglobe #
 
-The starglobe tool is visible in the Maya shelf and allows a Maya user to create a night sky backdrop with a single click.
+The starglobe tool is visible in the Maya shelf and allows a Maya user to create a night sky backdrop with only a few clicks.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/starglobe-shelf-item.png)
+![Maya Starglobe Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/starglobe-shelf-item.png)
 
 When you run the starglobe tool you can use the *Attach to Camera* options menu to select a camera in your scene. This menu item will cause the starglobe mesh to be point constrained to your fulldome camera rig.
 
 This point constrain technique creates the impression of an infinitely large starry backdrop by causing the starglobe to follow the camera around the scene. The point constraint still allows you to rotate the view freely around the night sky backdrop using the standard Maya view navigation tools.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/starglobe-1.4b7.png)
+![Starglobe tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/starglobe-1.4b7.png)
 
 The new starglobe tool is based upon Jason Fletcher's starglobe texture map that is explained on the blog post "Stars to Surround the Scene":
 
@@ -47,7 +53,7 @@ The model `starglobe.obj` is an all quads based polygon sphere with a custom UV 
 
 The model `starglobe_mesh.ma` has the same geometry as the starglobe.obj model but is stored in a Maya ascii file.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/quadsphere-geometry.png)
+![quadsphere mesh](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/quadsphere-geometry.png)
 
 ## Textures ##
 
@@ -61,12 +67,26 @@ The texure map named `starglobe_equirect_8k.jpg` is a 8192x4096 resolution starg
 
 # Starglobe Texture Mapping #
 
-The Maya Starglobe Shelf tool uses a novel approach to texture mapping where an incandescent Lambert material is used in the realtime viewports and a mental ray native mia_material_x_passes shading network is used at render time.
+The Maya Starglobe Shelf tool uses a novel approach to texture mapping where an incandescent Lambert material is used in the realtime viewports and a mental ray native `mia_material_x_passes` shading network is used at render time.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/Domemaster3D-Maya-Starglobe.jpg)
+![Complete starglobe shading network](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/Domemaster3D-Maya-Starglobe.png)
 
 The benefit of this approach is the 2048x2048 texture map is linked to the realtime version of the Lambert shader and at 8192x8192 texture map is used at render time with the mental ray shader.The mental ray shading nodes have the additional feature of avoiding the common "blurry-line" artifact.
 
+## Light Linking ##
+
 In order to avoid lighting issues on the starglobe mesh a custom light linking mode was used in the `mia_material_x_passes` shader. This should remove the need to manually stop the starglobe from interacting with the lights in your Maya scene.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/mia_material_x_passes_light_linking.png)
+![light linking in mental ray](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/mia_material_x_passes_light_linking.png)
+
+## Starglobe Brightness Controls ##
+
+Domemaster3D v1.5 release adds another component to the starglobe shading network - a remapColor node that can be used to adjust the exposure of the render time starglobe texture map.
+
+![starglobe shading network](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya-starglobe-shading-network.png)
+
+If the starglobe night sky background texture looks dark for your tastes, you can use the starglobe_remapColor node to brighten the texture map at render time.
+
+To adjust the overall night sky image exposure, select the starglobe_remapColor node in the hypershade and expand the remapColor node's **Input and Output Ranges** section. The **Output Max** attribute is a direct multiplier for the image brightness. A value of 2.0 will make the image 200% brighter, a value of 4.0 will make the image 400% brighter, and a value of 0.5 will make the image 50% as bright.
+
+![starglobe_remapColor brightness adjustments](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya-starglobe-remapcolor-brightness.png)
