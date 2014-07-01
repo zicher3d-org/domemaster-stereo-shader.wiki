@@ -110,6 +110,7 @@ The **Version Info** tool shows the current version number for the Domemaster St
 - The **2k** button sets the render resolution to 2048x2048 pixels.  
 - The **4k** button sets the render resolution to 4096x4096 pixels.  
 - The **8k** button sets the render resolution to 8192x8192 pixels.
+
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-open-scenes.png) Open Scenes Folder Button ##
 
 The **SCN** button opens the `scenes` folder for the current project.
