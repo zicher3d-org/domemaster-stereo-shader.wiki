@@ -10,11 +10,11 @@
 
 # Introduction #
 
-The new Domemaster3D for Maya mentalrayTexture Image Sequence add-on makes it possible to create animated file textures using a mental ray native shading network and a custom expression. 
+The new Domemaster3D for Maya Image Sequence add-on makes it possible to create animated file textures using a mental ray native shading network with a mentalrayTexture node and a custom expression. 
 
-The reason this technique is useful is avoiding the use of a stock Maya file texture node will reduce the risk of a [mental ray lens shader induced "blurry grey line streak" artifact](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials) happening in your mental ray fulldome or latlong renderings.
+The reason this technique is so useful is that avoiding stock Maya file texture nodes during a fulldome Maya/mental ray production will reduce the risk of [mental ray lens shader induced "blurry grey line streak" artifacts](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials) happening in your mental ray fulldome or latlong renderings.
 
-The mentalrayTexture based image sequence is available in three of the Domemaster3D shelf tools:
+The mentalrayTexture based image sequence feature is available in three of the Domemaster3D shelf tools:
 
 - ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-image-sequence-material.png) **Color Image Sequence Material Button**  
 - ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-fulldomeibl.png) **FulldomeIBL Button**  
@@ -22,7 +22,7 @@ The mentalrayTexture based image sequence is available in three of the Domemaste
 
 ## Image Sequence Attributes ##
 
-As you configure and set up a new image sequences texture you can check the image name output by nudging the timeline frame control forwards then backwards by a frame and the Maya expression node will update and the final "Image Name" field contents will refresh with the current settings.
+Tips: As you configure and set up a new image sequences texture you can check the image name output by the expression by nudging the timeline frame control forwards and then backwards by a frame and the mentalrayTexture node will update the final "Image Name" field contents with the refreshed "sequence name" formatted settings.
 
 To disable the image sequence mode you can set the Frame Animation Ext attribute to "Native Image Name (passthrough)". At this point the image sequence attributes will be ignored and the default mentalrayTexture Image Name field contents will be used.
 
@@ -34,10 +34,10 @@ Let's review each of the available Extra Attribute controls:
 
 This control allows you to write in the first "name" part of an image sequence filename. 
 
-In Maya 2013 and higher there is a folder icon next to the File Name Prefix attribute that allows you to use a file dialog to select an image file from your hard disk. If you use the file dialog to select an image you will have to shorten the file name manually and transfer the frame number, and image extension information into the Extra Attribute `Image Format` and `Frame Animation Ext`, and `Frame Padding` controls.
+In Maya 2013 and higher there is a folder icon next to the File Name Prefix attribute that allows you to use a file dialog to select an image file from your hard disk. If you use the file dialog to select an image you will have to shorten the file name manually and transfer the frame number, and image extension information into the `Image Format`, `Frame Animation Ext`, and `Frame Padding` controls.
 
 **Usage Example:**  
-If image sequence was named `texture.00001.exr` and it was in the sourceimages the correct Extra Attribute settings would be:
+If the image sequence was named `texture.00001.exr` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
 
   > The **Frame Animation Ext** mode would be set to "`name.#.ext`".  
   > The **File Name Prefix** would be set to "`sourceimages\texture`".  
@@ -87,43 +87,47 @@ The available options are:
 
 ![Frame Padding Control](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-frame-padding.png)
 
-The **Frame Padding** control can be used to add leading "zero padded" digits to an image sequence frame number component. Setting the Frame Padding to "0" turns off zero padding. Setting the **Frame Padding** to 5 would enable 5 digit zero padding so the numbered frame sequence would always be 5 digits long. With the Frame Padding set to 5, the starting frame 1 of the image sequence name would be translated to "00001" with leading zero characters inserted into the file name.  
+The **Frame Padding** control can be used to add leading "zero padded" digits to an image sequence frame number component. 
+
+Setting the Frame Padding to "0" turns off the padding.  Setting the **Frame Padding** to 5 would enable 5 digit zero padding so the numbered frame sequence would always be 5 digits long. With the Frame Padding set to "5", frame 1 of the sequence would be translated as "00001" with leading zero characters inserted into the file name.  
 
 The most command **Frame Padding** settings are:
-  > 0  (disabled)  
-  > 4 (short animation clip)  
-  > 5 (longer sequence)  
+  > 0 (Frame Padding Disabled)  
+  > 4 (A Short Animation Clip)  
+  > 5 (A Longer Sequence)  
  
 
 ### Frame Offset ###
 
 ![Frame Offset Control](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-frame-offset.png)
 
-A positive **Frame Offset** value advances the animated texture frame number forward, ahead of the current timeline frame value. 
+A positive **Frame Offset** value advances the current image sequence frame number forward, ahead of the current timeline frame value. 
 
 For example, if the timeline playhead control was on frame 10, and there was a **Frame Offset** value of "220" added, the image sequence frame number would be 234.
 
-  > image sequence frame number (234) = current frame (14) + Frame Offset (220)
+  > Image Sequence Frame Number (234) = Current Frame (14) + Frame Offset (220)
 
 You can also use a negative (-) **Frame Offset** value if you are starting your render mid way into an animation sequence and want to shift the image sequence starting point to a frame number below the current timeline playhead value.
 
 For example, if the timeline playhead control was on frame 50, and there was a **Frame Offset** value of "-25" added, the image sequence frame number would be frame 25.
 
-  > image sequence frame number (25) = current frame (50) + Frame Offset (-25)
+  > Image Sequence Frame Number (25) = Current Frame (50) + Frame Offset (-25)
 
 ### Sequence Naming Examples ###
 
-I've created a list of image name loading examples help reduce the confusion of using the mentalrayTexture image sequence tool and make it easier to figure out how to break down a new image sequence file name.
+I've created a list of image name loading examples to help reduce the confusion of using the mentalrayTexture image sequence tool and to try and make it easier for users to figure out how to break down a new image sequence file name.
 
-As always, to test a batch of image sequence extra attribute settings, you can get the expression to update by nudging the timeline frame control forwards then backwards by a frame and the final "Image Name" field contents will update based upon the current settings.
+As always, to test a batch of image sequence `Extra Attribute` settings, you can get the expression to update by nudging the timeline frame control forwards then backwards by a frame and the final "Image Name" field contents will update based upon the current settings.
 
 #### name (Single Frame) ####
 
-If you select the "name (Single Frame)" option the only attribute used is the raw value that is in the `File Name Prefix` field. This setting assumes the image format extension has been written into the `File Name Prefix` field like "texture.exr". No texture animation is possible with this setting.
+If you select the "name (Single Frame)" option the only attribute used is the raw value that is in the `File Name Prefix` field. 
+
+This setting assumes the image format three letter ".ext" extension has been written into the `File Name Prefix` field like "texture.exr". No texture animation is possible with this setting.
 
 Usage Example:  
 
-If file texture was named `texture.exr` and it was in the sourceimages folder the correct Extra Attribute settings would be:
+If the file texture was named `texture.exr` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
 
   > The **Frame Animation Ext** mode would be set to "`name (Single Frame)`".  
   > The **File Name Prefix** would be set to "`sourceimages\texture.exr`".  
@@ -133,10 +137,10 @@ If file texture was named `texture.exr` and it was in the sourceimages folder th
 
 #### name.ext (Single Frame) ####
 
-If you select the "name.ext (Single Frame)" option the only attributes used are the current settings for the `File Name Prefix` and the `Image Format` ".ext" setting. No texture animation is possible with this setting.
+If you select the "name.ext (Single Frame)" option, the only attributes used are the current settings for the `File Name Prefix` and the `Image Format` ".ext" setting. No texture animation is possible with this setting.
 
 Usage Example:  
-If file texture was named `texture.exr` and it was in the sourceimages folder the correct Extra Attribute settings would be:
+If the file texture was named `texture.exr` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
 
   > The **Frame Animation Ext** mode would be set to "`name.ext (Single Frame)`".  
   > The **File Name Prefix** would be set to "`sourceimages\texture`".  
@@ -147,10 +151,10 @@ If file texture was named `texture.exr` and it was in the sourceimages folder th
 
 #### name.#.ext ####
 
-If you select the "name.#.ext" option all of the Extra Attribute setting are active and animated image sequences are supported.
+The "name.#.ext" option enables all of the Extra Attribute settings, and animated image sequences are supported.
 
 Usage Example:  
-If image sequence was named `texture.00001.exr` and it was in the sourceimages folder the correct Extra Attribute settings would be:
+If the image sequence was named `texture.00001.exr` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
 
   > The **Frame Animation Ext** mode would be set to "`name.#.ext`".  
   > The **File Name Prefix** would be set to "`sourceimages\texture`".  
@@ -162,10 +166,10 @@ If image sequence was named `texture.00001.exr` and it was in the sourceimages f
 
 #### name.ext.# ####
 
-If you select the "name.ext.#" option all of the Extra Attribute setting are active and animated image sequences are supported.
+The "name.ext.#" option enables all of the Extra Attribute settings and animated image sequences are supported.
 
 Usage Example:  
-If image sequence was named `texture.exr.00001` and it was in the sourceimages folder the correct Extra Attribute settings would be:
+If the image sequence was named `texture.exr.00001` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
 
   > The **Frame Animation Ext** mode would be set to "`name.ext.#`".  
   > The **File Name Prefix** would be set to "`sourceimages\texture`".  
@@ -177,10 +181,12 @@ If image sequence was named `texture.exr.00001` and it was in the sourceimages f
 
 #### name.# ####
 
-If you select the "name.#" option most of the Extra Attribute setting are active and animated image sequences are supported. This setting assumes mental ray can correctly auto-detect the image format used in the image file since no file extension is specified.
+If you select the "name.#" option, most of the Extra Attribute setting are active and animated image sequences are supported. 
+
+This setting assumes mental ray can correctly auto-detect the image format used in the image file since no file extension is specified.
 
 Usage Example:  
-If image sequence was named `texture.00001` and it was in the sourceimages folder the correct Extra Attribute settings would be:
+If the image sequence was named `texture.00001` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
 
   > The **Frame Animation Ext** mode would be set to "`name.#`".  
   > The **File Name Prefix** would be set to "`sourceimages\texture`".  
@@ -192,10 +198,12 @@ If image sequence was named `texture.00001` and it was in the sourceimages folde
 
 #### name# ####
 
-If you select the "name#" option most of the Extra Attribute setting are active and animated image sequences are supported. There is no separator added between the "name" and the frame number section of the images filename. This setting assumes mental ray can correctly auto-detect the image format used in the image file.
+If you select the "name#" option, most of the Extra Attribute setting are active and animated image sequences are supported. 
+
+There is no separator added between the "name" and the frame number section of the images filename. This setting assumes mental ray can correctly auto-detect the image format used in the image file.
 
 Usage Example:  
-If image sequence was named `texture00001` and it was in the sourceimages folder the correct Extra Attribute settings would be:
+If the image sequence was named `texture00001` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
 
   > The **Frame Animation Ext** mode would be set to "`name#`".  
   > The **File Name Prefix** would be set to "`sourceimages\texture`".  
@@ -207,10 +215,12 @@ If image sequence was named `texture00001` and it was in the sourceimages folder
 
 #### name_#.ext ####
 
-If you select the "name_#.ext" option all of the Extra Attribute setting are active and animated image sequences are supported. This format uses an underscore character `_` as the name and frame number separator. The name_#.ext sequence naming system is often used by After Effects when rendering out animations and movies as image sequences.
+The "name_#.ext" option enables all of the Extra Attribute settings, and animated image sequences are supported. 
+
+This format uses an underscore character `_` as the name and frame number separator. The name_#.ext sequence naming system is often used by After Effects when rendering out animations and movies as image sequences.
 
 Usage Example:  
-If image sequence was named `texture_00001.exr` and it was in the sourceimages folder the correct Extra Attribute settings would be:
+If the image sequence was named `texture_00001.exr` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
 
   > The **Frame Animation Ext** mode would be set to "`name_#.ext`".  
   > The **File Name Prefix** would be set to "`sourceimages\texture`".  
@@ -222,10 +232,10 @@ If image sequence was named `texture_00001.exr` and it was in the sourceimages f
 
 #### Native Image Name (Passthrough) ####
 
-If you select the "Native Image Name (Passthrough)" option no extra attribute settings are used and the native mentalrayTexture node's Image Name field is used. No texture animation is possible with this setting.
+If you select the "Native Image Name (Passthrough)" option, no extra attribute settings are used and the native mentalrayTexture node's Image Name field is used. No texture animation is possible with this setting.
 
 Usage Example:  
-If image was named `texture.exr` and it was in the sourceimages folder the correct Extra Attribute settings would be:
+If the image was named `texture.exr` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
 
   > The **Image Name** attribute would be set to "`sourceimages\texture.exr`". 
   > All of the file name expression options in the Extra Attributes field are ignored.
@@ -334,3 +344,6 @@ In the **Smedge Render** submission window set the **Packet Size** to "1" and th
 # Other Render Farm Tools#
 
 In other render farm programs you would similarity set each rendering job task to be 1 frame in size. This causes the mental ray render to be broken into individual frame sized jobs across the render farm nodes.
+
+
+
