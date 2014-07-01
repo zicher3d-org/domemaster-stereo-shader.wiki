@@ -351,7 +351,7 @@ From the **Render** Menu, select **Smedge Render[ ]** with options.
 
 In the **Smedge Render** submission window set the **Packet Size** to "1" and then click the **Submit** button.
 
-![Semdge Render Submit GUI](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/maya-smedge-render-packet-size.png)
+![Smedge Render Submit GUI](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/maya-smedge-render-packet-size.png)
 
 This will submit the rendering job to Smedge and cause the rendering task to be broken into single frame bundles that are distributed to each of the render nodes. Each time a new frame is rendered on a node, the image sequence expression is updated and the correct frame is loaded for the animated mentalrayTexture.
 
