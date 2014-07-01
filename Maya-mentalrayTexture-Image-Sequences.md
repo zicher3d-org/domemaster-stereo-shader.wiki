@@ -103,19 +103,19 @@ The most command **Frame Padding** settings are:
 
 A positive **Frame Offset** value advances the current image sequence frame number forward, ahead of the current timeline frame value. 
 
-For example, if the timeline playhead control was on frame 10, and there was a **Frame Offset** value of "220" added, the image sequence frame number would be 234.
+For example, if the timeline playhead control was on frame 14, and there was a **Frame Offset** value of "220" added, the image sequence frame number would be 234.
 
   > Image Sequence Frame Number (234) = Current Frame (14) + Frame Offset (220)
 
 You can also use a negative (-) **Frame Offset** value if you are starting your render mid way into an animation sequence and want to shift the image sequence starting point to a frame number below the current timeline playhead value.
 
-For example, if the timeline playhead control was on frame 50, and there was a **Frame Offset** value of "-25" added, the image sequence frame number would be frame 25.
+For example, if the timeline playhead control was on frame 50, and there was a **Frame Offset** value of "-35" added, the image sequence frame number would be frame 15.
 
-  > Image Sequence Frame Number (25) = Current Frame (50) + Frame Offset (-25)
+  > Image Sequence Frame Number (15) = Current Frame (50) + Frame Offset (-35)
 
 ### Sequence Naming Examples ###
 
-I've created a list of image name loading examples to help reduce the confusion of using the mentalrayTexture image sequence tool and to try and make it easier for users to figure out how to break down a new image sequence file name.
+I've created a list of image name examples to help reduce the confusion of using the mentalrayTexture image sequence tool. Hopefully it will make it easier for users to figure out how to break down a new image sequence file name.
 
 As always, to test a batch of image sequence `Extra Attribute` settings, you can get the expression to update by nudging the timeline frame control forwards then backwards by a frame and the final "Image Name" field contents will update based upon the current settings.
 
@@ -151,7 +151,7 @@ If the file texture was named `texture.exr` and it was in the sourceimages folde
 
 #### name.#.ext ####
 
-The "name.#.ext" option enables all of the Extra Attribute settings, and animated image sequences are supported.
+The "name.#.ext" option enables all of the Extra Attribute settings. Animated image sequences are supported.
 
 Usage Example:  
 If the image sequence was named `texture.00001.exr` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
@@ -166,7 +166,7 @@ If the image sequence was named `texture.00001.exr` and it was in the sourceimag
 
 #### name.ext.# ####
 
-The "name.ext.#" option enables all of the Extra Attribute settings and animated image sequences are supported.
+The "name.ext.#" option enables all of the Extra Attribute settings. Animated image sequences are supported.
 
 Usage Example:  
 If the image sequence was named `texture.exr.00001` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
@@ -181,7 +181,7 @@ If the image sequence was named `texture.exr.00001` and it was in the sourceimag
 
 #### name.# ####
 
-If you select the "name.#" option, most of the Extra Attribute setting are active and animated image sequences are supported. 
+If you select the "name.#" option, most of the Extra Attribute setting are active. Animated image sequences are supported. 
 
 This setting assumes mental ray can correctly auto-detect the image format used in the image file since no file extension is specified.
 
@@ -200,7 +200,7 @@ If the image sequence was named `texture.00001` and it was in the sourceimages f
 
 If you select the "name#" option, most of the Extra Attribute setting are active and animated image sequences are supported. 
 
-There is no separator added between the "name" and the frame number section of the images filename. This setting assumes mental ray can correctly auto-detect the image format used in the image file.
+There is no separator added between the "name" and the frame number section of the images filename. This setting assumes mental ray can correctly auto-detect the image format used in the image file since there is no file type extension in the filename.
 
 Usage Example:  
 If the image sequence was named `texture00001` and it was in the sourceimages folder, the correct Extra Attribute settings would be:
@@ -215,7 +215,7 @@ If the image sequence was named `texture00001` and it was in the sourceimages fo
 
 #### name_#.ext ####
 
-The "name_#.ext" option enables all of the Extra Attribute settings, and animated image sequences are supported. 
+The "name_#.ext" option enables all of the Extra Attribute settings. Animated image sequences are supported. 
 
 This format uses an underscore character `_` as the name and frame number separator. The name_#.ext sequence naming system is often used by After Effects when rendering out animations and movies as image sequences.
 
@@ -250,9 +250,9 @@ The process starts with the shelf tool's python script creating a mentalrayTextu
 **Image Sequence Shading Network**
 ![The Image Sequence Shading Network](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/mr-texture-animation-shading-network.png)
 
-The 2nd part is where the magic happens with the addition of a custom set of "Extra Attributes" to the mentalrayTexture node and the creation of a new Maya expression node called `sequence_mentalrayTexture1_AnimationExpr`.  
+The 2nd part is where the magic happens with the addition of a custom set of "Extra Attributes" to the mentalrayTexture node and the creation of a new Maya expression node called `sequence_mentalrayTexture1_AnimationExpr`.
 
-The expression node is linked to the mentalrayTexture node and its responsibility is to builds the animated texture's filename based upon the current set of file naming rules that are stored in the Extra Attributes fields.  
+The expression node is linked to the mentalrayTexture node and its responsibility is to build the animated texture's filename based upon the current set of file naming rules that are stored in the Extra Attributes fields. The expression is also has a connection to the time node since it uses the current frame value from the Maya timeline.
 
 ![The Image Sequence Shading Network](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/mentalray-texture-animation-expression.png)
 
@@ -280,7 +280,7 @@ When the rendering process is started by the each render node the image name fie
 
 If you have an issue with the animated frames loading during rendering you should check the mayaRenderLog.txt file for the image loading line near the top of the jobs output.
 
-Here is an example line from one of my mentalrayTexture based image sequence renders where the current frame for the render frame 434:
+Here is an example line from one of my mentalrayTexture based image sequence renders where the texture filename "MOS_dome_video.00435.jpg" shows frame 435 is active:
 
 > IMG  0.3     12 MB progr: opening texture `R:/Fulldome/MOS_fulldome_dinosaur_tracking_project/sourceimages/MOS_dome_video.00435.jpg`, for reading  
 > JOB  0.n     14 MB progr:     0.7%    rendered on 192.168.1.4:7415.14  
@@ -299,7 +299,9 @@ A good starting point for the mental ray output per frame export options would b
 
 # RenderPal Render Farm Software #
 
-In the [RenderPal render farm software](http://www.renderpal.com/) you can specify a **Frame List** which has an incrementing sequence of frame numbers that counts by 1 frame at a time. This will cause RenderPal to break the rendering task into single frame sized rendering operations that are distributed to the render farm nodes.
+Let's explore how to use a Domemaster3D for Maya Image Sequence texture with the [RenderPal](http://www.renderpal.com/) Rendering software.
+
+In the [RenderPal render farm software](http://www.renderpal.com/) you can specify a **Frame List** which has an incrementing sequence of frame numbers with one number per line. Each frame number should increment by 1 frame at a time. This will cause RenderPal to break the rendering task into single frame sized rendering operations that are distributed to the render farm nodes.
 
 ![RenderPal Render Farm Software](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/renderpal-frame-list.png)
 
@@ -311,25 +313,35 @@ Open the RenderPal Submitter window and scroll down to the **Frame Splitting** s
 
 ![RenderPal Submitter](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/maya-renderpal-frame-splitting.png)
 
-Set the **Mode** to: "into X frames per Job".
+In the Frame Splitting preferences, set the **Mode** to: "into X frames per Job".
 
 Then set the **Count** to "1". This will tell each render node to render the animation using a job size of 1 frame per rendering task.
 
 ## RenderPal Output Logs ##
 
-If you have issues with the image sequence rendering, you can check in the RenderPal Remote Controller window to look the Maya Output Log statistics. 
+If you have issues with the image sequence rendering, you can check in the RenderPal Remote Controller window for more details. 
 
-In RenderPal, click on the Job name and then switch to the Output Logs tab.
+In RenderPal, click on the Job name and then switch to the "Output Logs" tab. You should see each render task as having a single frame size. For example, Frame 1 will be listed as 1.00 - 1.00
 
-You should see each render task as having a single frame size. For Example: Frame 1 will be listed as 1.00 - 1.00 . Then a few lines beneath the line  `info: Mayabase version ...` you will see a IMG task listed. This will show if the texture was found and if it was loaded correctly. You can use this to compare the current frame number to the final results of the mentalrayTexture Extra Attribute's "frame offset" command.
+Then a few lines beneath the line  `info: Mayabase version ...` you will see an IMG task listed. This will show if the texture was found and if it was loaded correctly. You can use this information to compare the current frame number to the final results of the mentalrayTexture Extra Attribute's "frame offset" command.
 
 ![RenderPal Submitter](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/renderpal-output-logs.png)
 
 # Smedge Render Farm Software #
 
-In the [Smedge render farm software](http://uberware.net/) you need to open the New Job window. Scroll down in the **Type Specific Parameters** section and change the **Packet Size** to 1. This will cause Smedge to break the rendering task into single frame sized rendering operations that are distributed to the render farm nodes.
+Let's explore how to use a Domemaster3D for Maya Image Sequence texture with the [Smedge](http://uberware.net/) Rendering tool.
+
+## Adding a New Job in the Smedge GUI ##
+
+In the [Smedge render farm software](http://uberware.net/) you need to open the New Job window. 
+
+Set the **Type** to "Maya" so Smedge knows we want to render the Scene file using Maya's `Render.exe` program.
+
+Scroll down in the **Type Specific Parameters** section and change the **Packet Size** to 1. This will cause Smedge to break the rendering task into single frame sized rendering operations that are distributed to the render farm nodes.
 
 ![Smedge Render Farm Software](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/smedge-packet-size.png)
+
+## Submitting a Render from Inside Maya ##
 
 To adjust the Packet Size when launching a new Smedge Render in Maya you would use the following process:
 
@@ -341,9 +353,8 @@ In the **Smedge Render** submission window set the **Packet Size** to "1" and th
 
 ![Semdge Render Submit GUI](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/maya-smedge-render-packet-size.png)
 
+This will submit the rendering job to Smedge and cause the rendering task to be broken into single frame bundles that are distributed to each of the render nodes. Each time a new frame is rendered on a node, the image sequence expression is updated and the correct frame is loaded for the animated mentalrayTexture.
+
 # Other Render Farm Tools#
 
 In other render farm programs you would similarity set each rendering job task to be 1 frame in size. This causes the mental ray render to be broken into individual frame sized jobs across the render farm nodes.
-
-
-
