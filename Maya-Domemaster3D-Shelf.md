@@ -9,7 +9,7 @@
 
 The Maya version of the Domemaster3D shader includes a custom shelf with 29 tools that help automate the fulldome production process, and features a matching Domemaster3D Menu system.
 
-![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-1.5-beta2-shelf.png)
+![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-1.5.3-shelf.png)
 
 # Domemaster3D Shelf Tools #
 
@@ -110,16 +110,23 @@ The **Version Info** tool shows the current version number for the Domemaster St
 - The **2k** button sets the render resolution to 2048x2048 pixels.  
 - The **4k** button sets the render resolution to 4096x4096 pixels.  
 - The **8k** button sets the render resolution to 8192x8192 pixels.
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-open-scenes.png) Open Scenes Folder Button ##
+
+The **SCN** button opens the `scenes` folder for the current project.
+
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-open-images.png) Open Images Folder Button ##
+
+The **IMG** button opens the `images` folder for the current project.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-mayarenderlog.png) Display Render Log Button ##
 
-The **rLog** button opens the current *MayaRenderLog.txt* file to show the render statistics.
+The **rLog** button opens the current `MayaRenderLog.txt` file to show the render statistics.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-diagnostics.png) Diagnostics Button ##
 
 The **Diag** button generates a Maya Diagnostics Report and saves it to your desktop. This is helpful for detecting issues with Maya and the Domemaster3D shader. 
 
-The diagnostics output is formatted in plain text format using the "markdown" syntax and can be opened in Notepad / [Notepad++](http://www.notepad-plus-plus.org/)  /[TextWrangler](http://www.barebones.com/products/textwrangler/)  / [BBedit](http://www.barebones.com/products/bbedit/) / [Gedit](https://wiki.gnome.org/Apps/Gedit) / [VIM](http://www.vim.org/) / [Markdown Pad](http://www.markdownpad.com/) / [StackEdit](https://stackedit.io/) or any other plain text editor.
+The diagnostics output is formatted in plain text format using the "markdown" syntax and can be opened in [Markdown Pad](http://www.markdownpad.com/) / [StackEdit](https://stackedit.io/) /  [Notepad++](http://www.notepad-plus-plus.org/) / [TextWrangler](http://www.barebones.com/products/textwrangler/)  / [BBedit](http://www.barebones.com/products/bbedit/) or any other plain text editor.
 
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-upgrade-nodes.png) Upgrade Domemaster Node IDs button ##
