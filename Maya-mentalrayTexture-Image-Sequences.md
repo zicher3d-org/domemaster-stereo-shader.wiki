@@ -16,9 +16,9 @@ The reason this technique is so useful is that avoiding stock Maya file texture 
 
 The mentalrayTexture based image sequence feature is available in three of the Domemaster3D shelf tools:
 
-- ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-color-image-sequence-material.png) **Color Image Sequence Material Button**  
-- ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-fulldomeibl.png) **FulldomeIBL Button**  
-- ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-hemirect-ibl.png) **HemirectIBL Button**  
+- ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-color-image-sequence-material.png) **Color Image Sequence Material Button**  
+- ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-fulldomeibl.png) **FulldomeIBL Button**  
+- ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-hemirect-ibl.png) **HemirectIBL Button**  
 
 ## Image Sequence Attributes ##
 
