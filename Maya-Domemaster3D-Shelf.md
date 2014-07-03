@@ -59,7 +59,7 @@ The **Color Image Sequence Material** tool creates a `mia_material_x_passes` bas
 
 The **Starglobe** tool creates a `mia_material_x_passes` based starry background for your fulldome scenes.  
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-fulldomeibl.png) FulldomeIBL Button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-fulldomeibl.png) FulldomeIBL Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-FulldomeIBL) ##
 
 The **FulldomeIBL** tool creates a custom mentalrayTexture based shading network that lets you feed fulldome 180 degree images and image sequences into mentalray's IBL node angular texture input.
 
