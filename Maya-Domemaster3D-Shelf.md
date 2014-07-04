@@ -87,7 +87,7 @@ The **DomeText** tool creates raster titles and scrolling credits that can be us
 
 The **DomeViewer** tool provides an immersive fulldome and panoramic image / movie viewer. 
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-histogram.png) Histogram Button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-histogram.png) Histogram Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Histogram) ##
 
 The **Histogram** tool uses ImageMagick to calculate a histogram analysis for the current image in the render view. Clicking the "Refresh the Histogram" button updates the plot. 
 
