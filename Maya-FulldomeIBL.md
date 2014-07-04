@@ -1,16 +1,17 @@
 # Table of Contents#
 - [Introduction](#introduction)
 - [Using the FulldomeIBL Tool](#using-the-fulldomeibl-tool)  
-	- [Applying FulldomeIBL Presets](#[applying-fulldomeibl-presets)
-	- [Adjusting the Image Brightness](#adjusting-the-image-brightness)
-    - [Using Animated Fulldome Texture Maps](#using-animated-fulldome-texture-maps)
+  - [Default Fulldome Texture Map](#default-fulldome-texture-map)
+  - [Applying FulldomeIBL Presets](#[applying-fulldomeibl-presets)
+  - [Adjusting the Image Brightness](#adjusting-the-image-brightness)
+  - [Using Animated Fulldome Texture Maps](#using-animated-fulldome-texture-maps)
 - [Rendering FulldomeIBL Scenes](#rendering-fulldomeibl-scenes)
 
 # Introduction #
 
 The **FulldomeIBL** tool creates a custom mentalrayTexture based shading network that lets you feed fulldome 180 degree images and image sequences into mentalray's IBL node angular texture input. The FulldomeIBL tool works with Maya 2015's newly improved "emit light" IBL lighting system. 
 
-## Using the FulldomeIBL Tool ##
+# Using the FulldomeIBL Tool #
 
 To add a FulldomeIBL image to your scene you can use either the Domemaster3D Menu item (found in the Rendering menu set) or the shelf tool.
 
@@ -46,7 +47,29 @@ A common issue with the mental ray IBL shape is that the texture can appear reve
 
 ![Flipping the Texture Direction](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/fulldomeibl_mib_texture_remap-flipping.png)
 
-### Applying FulldomeIBL Presets ###
+## Default Fulldome Texture Map ##
+
+A 4K resolution version of [Aaron Bradbury's fulldome alignment pattern](http://www.luniere.com/2013/03/07/hi-res-fulldome-alignment-grid/) is used as the default texture on newly created FulldomeIBL environments. This pattern can be useful as a starting point as it provides dome theater screen coordinates that can be used to help with the placement of objects in your scene. 
+
+![Fulldome Alignment Patterns](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/fulldome_alignment_grid.png)
+
+The fulldomeAlignmentGrid_4k.png texture map is stored in the following Domemaster3D folder locations:
+
+Windows:   
+
+    C:\Program Files\Domemaster3D\sourceimages\fulldomeAlignmentGrid_4k.png
+
+Mac:  
+
+    /Applications/Domemaster3D/sourceimages/fulldomeAlignmentGrid_4k.png
+
+Linux:  
+
+    /opt/Domemaster3D/sourceimages/fulldomeAlignmentGrid_4k.png
+
+
+
+## Applying FulldomeIBL Presets ##
 
 We aren't limited to using just 180° fulldome images in the FulldomeIBL tool. There are several presets that make it easy to load 180°, 220°, 270°, and 360° angular imagery.
 
@@ -65,7 +88,7 @@ The angular/fulldome presets are named:
 
 **Note:** *The HemirectIBL tool presets are also listed in the same window since the hemirect image based lighting tool uses the same mib_texture_remap node to prepare the image framing. The main difference between the FulldomeIBL and HemirectIBL tools is that the FulldomeIBL tool applies the imagery to the mentalrayIBLshape node using an angular mapping and the hemirectIBL tool uses a spherical mapping.*
 
-### Adjusting the Image Brightness ###
+## Adjusting the Image Brightness ##
 
 The FulldomeIBL shading network has a remapColor node that can be used to adjust the brightness of the environment map imagery. If the FulldomeIBL texture looks too dark for your tastes, you can use the dome_remapColor node to brighten the texture map up at render time.
 
@@ -94,7 +117,7 @@ The last part of the preset name, like the `_10x` part of the `ldr_to_hdr_boost_
 
 If you have an image that is already an HDRI file you, can use the `default_settings` mode to reset the color profile curves and then adjust the overall image brightness using only the standard colorRemap node's **Output Max** attribute.
 
-### Using Animated Fulldome Texture Maps ###
+## Using Animated Fulldome Texture Maps ##
 
 Since it's handy to be able to use moving image sequences in the background of your fulldome renderings, I've extended the features available in the mentalrayTexture node so it can handle image sequence based file textures.To do this, the FulldomeIBL tool uses the same "image sequence" add-on expression and Extra Attributes as the "color image sequence" tool in the Domemaster3D shelf.  
 
@@ -112,7 +135,7 @@ You can read more about the image sequence feature on the [Maya mentalrayTexture
 ![Fulldome mentalrayTexture image sequences](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/fulldome-animated-mentalraytexture-node.png)
 
 
-## Rendering FulldomeIBL Scenes ##
+# Rendering FulldomeIBL Scenes #
 
 The FulldomeIBL image sequence mode requires your render farm software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence. 
 
