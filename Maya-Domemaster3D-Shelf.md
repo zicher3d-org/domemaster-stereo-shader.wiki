@@ -132,8 +132,9 @@ The diagnostics output is formatted in plain text format using the "markdown" sy
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-upgrade-nodes.png) Upgrade Domemaster Node IDs button ##
 
-The **Upgr** / "Upgrade Domemaster Node IDs" button will look in your Maya scene for any "unknown" node types that match the names of `domeAFL_FOV`, `domeAFL_FOV_Stereo`, or `domeAFL_WxH` nodes and replace them with newly created nodes using the current Node ID information from the current `domeFL_FOV_Stereo.mi` mental ray include file. The domeAFL node Extra Attributes settings will be refreshed too, along with the expressions linked dome preview shape.
+The **Upgr** / "Upgrade Domemaster Node IDs" button will look in your .mb Maya Binary scenes for any legacy `latlong_lens`, `domeAFL_FOV`, `domeAFL_FOV_Stereo`, or `domeAFL_WxH` nodes and replace them with newly created nodes using the current Node ID information from the current `domeFL_FOV_Stereo.mi` & `latlong_lens.mi` mental ray include files. The domeAFL node Extra Attributes settings will be refreshed too, along with the expressions linked dome preview shape.
 
+Lens shader nodes that need to be updated will have their icons replaced in the Hypershade with the red text that reads "NodeID Upgrade Required."
 
 # Domemaster3D Menu #
 
