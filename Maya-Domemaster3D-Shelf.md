@@ -113,15 +113,15 @@ The **Version Info** tool shows the current version number for the Domemaster St
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-open-scenes.png) Open Scenes Folder Button ##
 
-The **SCN** button opens the `scenes` folder for the current project.
+The **SCN** button opens the `scenes` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilis (Linux)
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-open-images.png) Open Images Folder Button ##
 
-The **IMG** button opens the `images` folder for the current project.
+The **IMG** button opens the `images` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilis (Linux)
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-mayarenderlog.png) Display Render Log Button ##
 
-The **rLog** button opens the current `MayaRenderLog.txt` file to show the render statistics.
+The **rLog** button opens the current `MayaRenderLog.txt` file in a text editor to show the render statistics.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-diagnostics.png) Diagnostics Button ##
 
