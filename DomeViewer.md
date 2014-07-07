@@ -59,7 +59,7 @@ The dome viewer tool supports the following media formats:
 
 This is a screenshot of the DomeViewer GUI. The window is dockable so you can have the window floating or stuck to the left or right side of your Maya user interface.
 
-![DomeViewer Window](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeViewer.png)
+![DomeViewer Window](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-v1.5.png)
 
 ## Panorama Options ##
 
@@ -95,9 +95,11 @@ The *Color Tint* swatch allows you to apply a subtle color correction / color ga
 
 ## Time Controls ##
 
-![Time Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/time-controls.png)
+![Time Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/enhanced-time-controls.png)
 
-The time controls are needed if you choose either the *Image Sequence* or the *Movie File* setting in the *Media Type* options menu.
+The "Time Controls" section is needed if you choose either the *Image Sequence* or the *Movie File* setting in the *Media Type* options menu.
+
+The *Time* options menu lets you adjust the native frame rate used in Maya. This will allow you to control the speed of the movie and image sequence playback. The default time value is 30 fps. Internally, the *Time* options menu adjusts both the Maya `workingUnitTimeDefault` and `workingUnitTime` optionsVars in the Maya preferences.
 
 The *Start Frame* and *End Frame* allow you to choose what part of the animated sequence will be displayed.
 
