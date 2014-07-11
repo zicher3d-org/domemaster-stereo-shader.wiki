@@ -1,24 +1,60 @@
 # Introduction #
 
-The Softimage version of the Domemaster3D shader comes with a toolbar that automates the fulldome production process.
+The Softimage version of the Domemaster3D shader includes a custom shelf with 21 tools that help automate the fulldome production process.
 
-![Softimage Domemaster3D Toolbar](http://www.andrewhazelden.com/projects/domemaster3D/softimage/domemaster3d-1.4-beta4-softimage-toolbar.png)
+![Softimage Domemaster3D Toolbar](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar.png)
 
-# Toolbar Details #
+# Domemaster3D Toolbar Details #
 
 The Softimage Domemaster3D toolbar has buttons for the following features:
 
-- The **AutoMagic** tool creates a Domemaster3D fulldome stereo camera rig and a hemispherical yellow wireframe test scene
-- The **Stereo Rig** tool creates a standard Domemaster3D stereo camera rig
-- The **Dome Texture** tool creates a screen space file texture
-- The **DomeAFL_FOV** tool creates a standard 2D `domeAFL_FOV` node + camera
-- The **DomeAFL_WxH** tool creates a standard 2D `domeAFL_WxH` node + camera
-- The **LatLong** tool creates a 2D latlong_lens node + camera
-- The **Starglobe** tool creates a starry background for your fulldome scenes.
-- The **DomeGrid** tool creates a hemispherical yellow wireframe reference grid.
-- The **DomeViewer** tool creates an immersive fulldome viewer.
-- The **Wiki Help** tool loads the Domemaster Stereo Shader Wiki page in your web browser.
-- The **Version Info** tool shows the current version number for the Domemaster Stereo Shader.
+##  ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-automagick.png) AutoMagic Button ##
+
+The **AutoMagic** tool creates a `domeAFL_FOV_Stereo` based fulldome stereo camera rig and adds a hemispherical reference grid to the scene.
+
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-stereo-rig.png) Stereo Rig Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Softimage-Domemaster3D-Install) ##
+
+The **Stereo Rig** tool creates a stereo fulldome camera rig with the `domeAFL_FOV_Stereo` lens shader applied.
+
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-dome-texture.png) Dome Texture Button ##
+
+The **Dome Texture** tool creates a screen space file texture. 
+
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-domeafl_fov.png) `DomeAFL_FOV` Button ##
+
+The **DomeAFL_FOV** tool creates a standard 2D `domeAFL_FOV` node + camera. 
+
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-domeafl_wxh.png) `DomeAFL_WxH` Button ##
+
+The **DomeAFL_WxH** tool creates a standard 2D `domeAFL_WxH` node + camera.  This shader uses a diameter and height setting instead of a field of view control.
+
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-latlong.png) LatLong Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Softimage-LatLong) ##
+
+The **LatLong** tool creates a latlong / equirectangular / spherical camera with the `latlong_lens` shader applied.
+
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-starglobe.png) Starglobe Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/StarglobeTool) ##
+
+The **Starglobe** tool creates a starry background for your fulldome scenes.
+
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-dome-grid.png) DomeGrid Button ##
+
+The **DomeGrid** tool creates a hemispherical yellow wireframe reference grid.
+
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-domeviewer.png) DomeViewer Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/DomeViewer) ##
+
+The **DomeViewer** tool creates an immersive fulldome viewer.
+
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-wiki-help.png) Wiki Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/_pages) ##
+
+The **Wiki Help** tool loads the Domemaster Stereo Shader Wiki page in your web browser.
+
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-version-info.png) Version Button ##
+
+The **Version Info** tool shows the current version number for the Domemaster Stereo Shader.
+
+
+## ![Toolbar Item](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-render-icons.png)  Render Rez Buttons ##
+ 
 - The **0.5k** button sets the render resolution to 512x512 pixels.
 - The **1k** button sets the render resolution to 1024x1024 pixels.
 - The **2k** button sets the render resolution to 2048x2048 pixels.
