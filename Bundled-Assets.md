@@ -7,7 +7,7 @@
 
 # Introduction #
 
-The Domemaster3D shader includes a variety of bundled assets to help with fulldome production. The Domemaster3D assets provide a collection of texture maps, alignment grid images, and 3D models.
+The Domemaster3D shader includes a variety of bundled assets to help with fulldome production. The Domemaster3D assets are stored in a sourceimages directory on each Domemaster3D equipped render node and workstation and provide a collection of texture maps, alignment grid images, and 3D models.
 
 
 # Where is the Sourceimages Directory? #
