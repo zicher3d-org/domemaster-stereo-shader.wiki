@@ -1,8 +1,6 @@
 ## Welcome to the domemaster-stereo-shader wiki ##
 
-Click the **[Pages Tab](_pages)** to start browsing the fulldome stereo wiki contents.
-
-If you are new you should check out one of the following wiki topics:
+Click the **[Pages Tab](_pages)** to start browsing the fulldome stereo wiki contents. If you are new to Domemaster3D based fulldome production, you should check out the following wiki topics:
 
 ## Installation ##
 -  [3DS Max Domemaster3D Install](3DS-Max-Domemaster3D-Install)  
