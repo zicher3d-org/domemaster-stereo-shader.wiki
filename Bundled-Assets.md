@@ -25,13 +25,21 @@ On Linux the sourceimages folder is located at:
 	/opt/Domemaster3D/sourceimages
 
 
-# What assets are included? #
+# What Assets Are Included? #
 
 ## 3D Models ##
 
 The majority of the 3D models in the sourceimages folder are used with the DomeViewer tool to display panoramic texture maps on globes, cubes, cylinders, and dome shapes. 
 
 There is a `spiralTorus.obj` mesh which provides a simple test shape for renderings. The shape is a polygon torus mesh which has a tubular coil wrapped around the edge of the torus. 
+
+The `starglobe_mesh.obj` and `starglobe_mesh.ma` meshes use an all quads based spherical geometry that avoids any pinch pole artifacts at the nadir and zenith points. This shape is similar to the spherical mesh used in Mudbox. You can use mental ray texture baking with the starglobe_mesh model to apply equirectangular / latlong imagery onto the unique starglobe UV mesh layout.
+
+The `fulldome_quads_mesh.obj` file has an all quads based hemispherical dome shape with a domemaster based UV layout. 
+
+The `fulldome_quads_4_3_mesh.obj` mesh has a  hemispherical dome shape but uses a domemaster based UV layout that has been centered inside a 4:3 aspect ratio texture space. This is useful for looking at fulldome movies or images that have been placed inside an NTSC or 1920x1440 sized video frame.
+ 
+The `fulldome_quads_16_9_mesh.obj` mesh has a hemispherical dome shape but uses a domemaster based UV layout that has been centered inside a 16:9 aspect ratio texture space. This is useful for looking at fulldome movies that have been placed inside a 720p or 1080p video frame.
 
 ### OBJ Meshes ###
 
