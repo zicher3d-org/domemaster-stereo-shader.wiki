@@ -28,7 +28,7 @@ This is a screenshot of the 3DS Max Material Browser after the Domemaster Stereo
 
 When you start 3D Studio Max, you will have 5 new mental ray lens shaders:
 
-- Domemaster Stereo Shader
+- `Domemaster Stereo Shader`
 - `domeAFL_FOV`
 - `domeAFL_WxH`
 - `latlong_lens`
