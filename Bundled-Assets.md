@@ -105,6 +105,7 @@ The `fulldome_quads_16_9_mesh.obj` mesh has a hemispherical dome shape but uses 
 
 The Domemaster3D control maps are the default images used with the `domeAFL_FOV_Stereo` shader.
 	
+![Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/domemaster-control-maps.png)
 
 ### Grid Test Patterns ###
 	
@@ -112,6 +113,8 @@ The Domemaster3D control maps are the default images used with the `domeAFL_FOV_
 	hemirectAlignmentGrid_4x2k.png
 
 The test patterns are used to display an accurate grid shape in your scene and are the default texture maps used with the Maya Domemaster3D shelf's `FulldomeIBL` and `HemirectIBL` tools.
+
+![Grid Test Patterns](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/grid-test-patterns.png)
 
 ### Misc Textures ###
 	
