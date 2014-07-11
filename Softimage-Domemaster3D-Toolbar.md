@@ -53,7 +53,7 @@ The **Wiki Help** tool loads the Domemaster Stereo Shader Wiki page in your web 
 The **Version Info** tool shows the current version number for the Domemaster Stereo Shader.
 
 
-## ![Toolbar Item](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-render-icons.png)  Render Rez Buttons ##
+## ![Toolbar Item](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar-render-icons-block.png)  Render Rez Buttons ##
  
 - The **0.5k** button sets the render resolution to 512x512 pixels.
 - The **1k** button sets the render resolution to 1024x1024 pixels.
