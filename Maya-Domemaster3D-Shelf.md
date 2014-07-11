@@ -123,7 +123,7 @@ The **IMG** button opens the `images` folder for the current project in a new wi
 
 The **rLog** button opens the current `MayaRenderLog.txt` file in a text editor to show the render statistics.
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-diagnostics.png) Diagnostics Button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-diagnostics.png) Diagnostics Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Dome-Diagnostics-Tool) ##
 
 The **Diag** button generates a Maya Diagnostics Report and saves it to your desktop. This is helpful for detecting issues with Maya and the Domemaster3D shader. 
 
