@@ -8,6 +8,7 @@
 	- [mib_texture_vector](#mib_texture_vector)
 	- [pfxToon](#pfxtoon)
 	- [remapColor](#remapcolor)
+		- [mentalrayIblShape Brightness Adjustments](#mentalrayiblshape-brightness-adjustments)
 	- [surfaceShader](#surfaceshader)
 	- [viewColorManager](#viewcolormanager)
 
