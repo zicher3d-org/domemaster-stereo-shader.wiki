@@ -8,17 +8,21 @@
 
 The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with 3DS Max 2009-2015. The installer allows you to choose which version of Max you want to use with the fulldome rendering shader.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3D_version_1.3.3/max_2014_support_added.png)
+![3DS Max Install Options](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/3dsmax-installer-options.png)
 
 If you customized the location of your of 3DS Max program folder, you can specify which folder you want to use for your 3DS Max mental ray shader & include files. This is useful if you moved your copy of 3DS Max from the default `C:\Program Files\Autodesk` folder.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3D_version_1.3.3/custom_max_folder_selection.png)
+![3DS Max Custom Shaders Path Selection](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/3dsmax-installer-shaders-directory.png)
 
 The Domemaster3D installer creates a new folder on your hard drive to hold the Domemaster3D documentation, texture maps, source code, and the uninstaller program. 
 
 The folder is located at:  
 
 `C:\Program Files\Domemaster3D`
+
+A copy of the Domemaster3D mental ray shader lib & include files are stored in the following folder so you have the option to manually install them on 3DS Max based render nodes:  
+
+`C:\Program Files\Domemaster3D\max\shaders`
 
 # Using the Map Browser #
 
