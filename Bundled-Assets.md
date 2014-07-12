@@ -1,7 +1,7 @@
 # Table of Contents#
 - [Introduction](#introduction)
 - [Where is the Sourceimages Directory?](#where-is-the-sourceimages-directory)
-- [What assets are included?](#what-assets-are-included)
+- [What Assets are Included?](#what-assets-are-included)
 	- [3D Models](#3d-models)
 		- [OBJ Meshes](#obj-meshes)
 	    - [Maya ASCII Meshes](#maya-ascii-meshes)
@@ -36,7 +36,7 @@ On Linux the sourceimages folder is located at:
 	/opt/Domemaster3D/sourceimages
 
 
-# What Assets Are Included? #
+# What Assets are Included? #
 
 ## 3D Models ##
 
