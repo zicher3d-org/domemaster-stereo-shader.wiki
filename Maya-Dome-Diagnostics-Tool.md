@@ -36,7 +36,7 @@ Here is an example using Maya Batch with the domeDiagnostics() MEL function on W
 
 ### Mac Diagnostics ###
 
-Here is an example using Maya Batch with the domeDiagnostics() MEL function on Mac OS X. The Mac example assumes you are using the Autodesk Maya provided terminal file, or you have added the mayabatch program folder to your system path variable using your ~/.bash_profile document.
+Here is an example using Maya Batch with the domeDiagnostics() MEL function on Mac OS X. The Mac example assumes you are using the Autodesk Maya provided terminal file "Maya Terminal.term", or you have added the mayabatch program folder to your system path variable using your ~/.bash_profile document.
 
     mayabatch -script "/Applications/Domemaster3D/maya/common/scripts/domeDiagnostics.mel" -command "domeDiagnostics();"
 
