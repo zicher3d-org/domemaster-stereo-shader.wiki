@@ -185,7 +185,7 @@ The new "all quads" based fulldome mesh is located at:
 - `C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_mesh.ma`
 - `C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_mesh.obj`
 
-This `fulldome_quads_mesh` shape is designed to eliminate the pinch point zone that would exist with a regular poygon sphere based dome mesh that has triangle points meeting at the pole.
+This `fulldome_quads_mesh` shape is designed to eliminate the pinch point zone that would exist with a regular polygon sphere based dome mesh that has triangle points meeting at the pole.
 
 There is a version of the "all quads" fulldome mesh that has the UV space adjusted for fulldome video texture maps that have been composited over a 4:3 ratio and 16:9 ratio background. These were included for the DomeViewer tool so it would be possible to playback fulldome footage that was composited into a 1280x720 or 1920x1080 frame size.
 
