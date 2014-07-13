@@ -2,7 +2,6 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
-
 ## Version 1.5 - Released July 12, 2014 ##
 
 ### 3DS Max Changes ###
@@ -73,7 +72,7 @@ Updated the starglobe tool to add a remapColor node to the Starglobe mentalrayTe
 
 #### Maya Domemaster3D Shelf Updated  ####
 
-![Domemaster3D Shelf](https://cloud.githubusercontent.com/assets/909728/3563409/48aec99a-0a32-11e4-843f-56121c2cb75d.png)
+![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-1.5-shelf.png)
 
 - The Version tool & Wiki tool URLs point at the Domemaster Stereo shader page on GitHub  
 - New Color Image Sequence Material" tool added.  
