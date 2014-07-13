@@ -16,7 +16,7 @@ Updated the Domemaster3D installer for Maya to place the scripts, shelves, and i
 
 The Domemaster3D Menu (that is located in the Rendering Menu Set) has been updated to include the new tools. 
 
-![Windows Domemaster3D Menu](https://cloud.githubusercontent.com/assets/909728/3563424/3d44a5dc-0a34-11e4-9a4e-35b2f14adf83.png)
+![Windows Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-v1.5-menu-features.png)
 
 If you want to add the Domemaster3D menu items to your own custom shelves, it is possible to use the "Control + Shift + Menu Item Click" technique. The selected menu item will then appear in the current shelf tab and have the unique icon preset for the specific tool.
 
