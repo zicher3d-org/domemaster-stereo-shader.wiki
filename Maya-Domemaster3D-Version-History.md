@@ -171,8 +171,8 @@ The Domemaster3D shader folder now has the following directory structure:
 
 The domeAFL mental ray shader files are stored in the following folders:
 
-`C:\Program Files\Domemaster3D\maya\shaders`  
-`C:\Program Files\Domemaster3D\maya\shaders\include`  
+- `C:\Program Files\Domemaster3D\maya\shaders`  
+- `C:\Program Files\Domemaster3D\maya\shaders\include`  
 
 The Maya files for the Domemaster3D shader are stored using the following hierarchy:
 
@@ -183,26 +183,26 @@ The Maya and Max supporting images and meshes are stored in the folder:
 #### Sourceimages Assets Updated ####
 
 The new "all quads" based fulldome mesh is located at:
-`C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_mesh.ma`
-`C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_mesh.obj`
+- `C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_mesh.ma`
+- `C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_mesh.obj`
 
 This `fulldome_quads_mesh` shape is designed to eliminate the pinch point zone that would exist with a regular poygon sphere based dome mesh that has triangle points meeting at the pole.
 
 There is a version of the "all quads" fulldome mesh that has the UV space adjusted for fulldome video texture maps that have been composited over a 4:3 ratio and 16:9 ratio background. These were included for the DomeViewer tool so it would be possible to playback fulldome footage that was composited into a 1280x720 or 1920x1080 frame size.
 
-`C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_4_3_mesh.ma`  
-`C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_16_9_mesh.ma`  
-
-`C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_4_3_mesh.obj`  
-`C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_16_9_mesh.obj`  
+- `C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_4_3_mesh.ma`  
+- `C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_16_9_mesh.ma`  
+- `C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_4_3_mesh.obj`  
+- `C:\Program Files\Domemaster3D\sourceimages\fulldome_quads_16_9_mesh.obj`  
 
 
 ## Version 1.4 Beta 10 - Released Dec 27, 2013 ##
 
 Added the latlong_lens shader for rendering spherical/equirectangular imagery.
 
-DomeViewer
-  Added Double sided rendering controls
+### DomeViewer ###
+
+-   Added Double-sided rendering controls
 
 
 ## Version 1.4 Beta 9 - Released Dec 9, 2013 ##
