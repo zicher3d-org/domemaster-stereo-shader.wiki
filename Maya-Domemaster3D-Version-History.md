@@ -127,8 +127,8 @@ When you apply the "mib_texture_remap" texture presets the IBL texture maps will
 
 ##### pfxToon #####
 
-- wireframeGridToon
-- wireframeGridToonTiny
+- `wireframeGridToon`
+- `wireframeGridToonTiny`
 
 Note: wireframeGridToon is a simple preset that applies a wireframe style shader outline to a polygon mesh using the paintFX toon shader system. This can be used to render a fulldome compatible wireframe shape with the `DomeAFL_FOV` shader.
 
