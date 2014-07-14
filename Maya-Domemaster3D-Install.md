@@ -26,9 +26,9 @@ On Windows the Domemaster3D folder is located at:
 On Mac OS X the Domemaster3D folder is located at:
 `/Applications/Domemaster3D`
 
-## Mac OS X 10.8 and 10.9 Tip ##
+## Mac OS X 10.8, 10.9, and 10.10 Tip ##
 
-If you are running Mac OS X 10.8 or 10.9 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run.
+If you are running Mac OS X 10.8, 10.9, and 10.10 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run.
 
 This will allow the unsigned Domemaster3D installer to copy the lens shader library into the Mental Ray shaders folder, and create the `/Applications/Domemaster3D` resource folder.
 
