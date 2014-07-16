@@ -4,6 +4,7 @@
   - [Default Fulldome Texture Map](#default-fulldome-texture-map)
   - [Applying FulldomeIBL Presets](#[applying-fulldomeibl-presets)
   - [Adjusting the Image Brightness](#adjusting-the-image-brightness)
+  - [Navigating the Attribute Editor](#navigating-the-attribute-editor)
   - [Using Animated Fulldome Texture Maps](#using-animated-fulldome-texture-maps)
 - [Rendering FulldomeIBL Scenes](#rendering-fulldomeibl-scenes)
 
@@ -110,12 +111,50 @@ The remapColor presets are named:
 - `ldr_to_hdr_boost_25x`
 - `ldr_to_hdr_boost_30x`
 
-
 ![Choosing the Right remapColor Preset](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/remap-color-presets.png)
 
 The last part of the preset name, like the `_10x` part of the `ldr_to_hdr_boost_10x` preset indicates how many times brighter the highlights will be lifted in the image.
 
 If you have an image that is already an HDRI file you, can use the `default_settings` mode to reset the color profile curves and then adjust the overall image brightness using only the standard colorRemap node's **Output Max** attribute.
+
+## Navigating the Attribute Editor ##
+
+Usually a shading network is browsed using the Maya Hypershade or the Node Editor views. This chapter will help you navigate the FulldomeIBL shading network connections using the Attribute Editor. 
+
+As a tip, you should start the process by selecting the "mentalrayIblShape1" node in the outliner.
+
+### FulldomeIBL With No Masking ###
+
+![FulldomeIBL With No Alpha Mask](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/fulldomeibl-no-mask-attribute-editor-nav.png)
+
+**Step 1.** With the `mentalrayIblShape1` node visible in the Attribute Editor, click on the **Texture** attribute ![navigation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/nav-arrow.png) arrow.
+
+**Step 2.** With the **`remapColor`** node visible in the Attribute Editor, click on the **Color** attribute ![navigation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/nav-arrow.png) arrow.
+
+**Step 3.** With the **`mib_texture_lookup`** node visible in the Attribute Editor you have two choices:
+
+If you click on the **`mib_texture_lookup`** node **tex** attribute ![navigation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/nav-arrow.png) arrow you will arrive at the **`mentalrayTexture`** node which allows you to load a texture map. The **`mentalrayTexture`** node has the Extra Attribute based image sequence tools.
+
+If you click on the **`mib_texture_lookup`** node **coord** attribute ![navigation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/nav-arrow.png) arrow you will arrive at the **`mib_texture_remap`** node which has the texture placement controls that can be used to adjust the "field of view" settings for the FulldomeIBL environment map texture. You can use this node to apply an attribute preset like `angular_180_degree_remap` or `angular_220_degree_remap`.
+
+
+### FulldomeIBL With Alpha Masking ###
+
+![FulldomeIBL With An Alpha Mask](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/fulldomeibl-with-mask-attribute-editor-nav.png)
+
+**Step 1.** With the `mentalrayIblShape1` node visible in the Attribute Editor, click on the **Texture** attribute ![navigation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/nav-arrow.png) arrow.
+
+**Step 2.** With the **`remapColor`** node visible in the Attribute Editor, click on the **Color** attribute ![navigation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/nav-arrow.png) arrow.
+
+**Step 3.** With the **`multiplyDivide`** node visible in the Attribute Editor, click on the **Input 2** attribute ![navigation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/nav-arrow.png) arrow. 
+
+*Note: The multiplyDivide node is used to mask out the fulldome frame boundary labels. Input 1 is used for loading the circular alpha mask texture that crops out writing around the fulldome frame. Input 2 is used to access the regular fulldomeIBL color texture map.*
+
+**Step 4.**  With the **`mib_texture_lookup`** node visible in the Attribute Editor you have two choices:
+
+If you click on the **`mib_texture_lookup`** node **tex** attribute ![navigation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/nav-arrow.png) arrow you will arrive at the **`mentalrayTexture`** node which allows you to load a texture map. The **`mentalrayTexture`** node has the Extra Attribute based image sequence tools.
+
+If you click on the **`mib_texture_lookup`** node **coord** attribute ![navigation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/nav-arrow.png) arrow you will arrive at the **`mib_texture_remap`** node which has the texture placement controls that can be used to adjust the "field of view" settings for the FulldomeIBL environment map texture. You can use this node to apply an attribute preset like `angular_180_degree_remap` or `angular_220_degree_remap`.
 
 ## Using Animated Fulldome Texture Maps ##
 
