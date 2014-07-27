@@ -2,6 +2,16 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+
+## Version 1.5.0.1 - Released July 27, 2014 ##
+
+### Maya Changes ###
+
+  Added a "Task" shelf tool that allows you to quickly open the Mac OS X Activity Monitor, or the Windows Task Manager
+
+  Updated the "diag" domeDiagnostics tool to profile more rendering engines, and improved the mental ray shader folder scanning
+
+
 ## Version 1.5 - Released July 12, 2014 ##
 
 ### 3DS Max Changes ###
