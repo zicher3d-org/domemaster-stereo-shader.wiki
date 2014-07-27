@@ -7,9 +7,9 @@
 
 # Introduction #
 
-The Maya version of the Domemaster3D shader includes a custom shelf with 29 tools that help automate the fulldome production process, and features a matching Domemaster3D Menu system.
+The Maya version of the Domemaster3D shader includes a custom shelf with 32 tools that help automate the fulldome production process, and features a matching Domemaster3D Menu system.
 
-![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-1.5-shelf.png)
+![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-v1.5.0.1-shelf.png)
 
 # Domemaster3D Shelf Tools #
 
@@ -91,18 +91,6 @@ The **DomeViewer** tool provides an immersive fulldome and panoramic image / mov
 
 The **Histogram** tool uses ImageMagick to calculate a histogram analysis for the current image in the render view. Clicking the "Refresh the Histogram" button updates the plot. 
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-load-mental-ray.png) Load Mental Ray Plugin Button ##
-
-The **Load MentalRay Plugin** tool forces mental ray to reload. This button can fix issues if Maya didn't startup correctly or the mental ray plugin isn't set to autoload.  
-
-## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-wiki-help.png) Wiki Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/_pages) ##
-
-The **Wiki Help** tool loads the Domemaster Stereo Shader Wiki page in your web browser.  
-
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-version-info.png) Version Button ##
-
-The **Version Info** tool shows the current version number for the Domemaster Stereo Shader and provides links to the download page, and the NING group. 
-
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-render-512px.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-render-1k.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-render-2k.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-render-4k.png) ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-render-8k.png) Render Rez Buttons ##
  
 - The **0.5k** button sets the render resolution to 512x512 pixels.  
@@ -129,18 +117,33 @@ The **Diag** button generates a Maya Diagnostics Report and saves it to your des
 
 The diagnostics output is formatted in plain text format using the "markdown" syntax and can be opened in [Markdown Pad](http://www.markdownpad.com/) / [StackEdit](https://stackedit.io/) /  [Notepad++](http://www.notepad-plus-plus.org/) / [TextWrangler](http://www.barebones.com/products/textwrangler/)  / [BBedit](http://www.barebones.com/products/bbedit/) or any other plain text editor.
 
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-task.png) Task Manager Button ##
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-upgrade-nodes.png) Upgrade Domemaster Node IDs button ##
+This button will open the Mac OS X Activity Monitor, or the Windows Task Manager. This is useful to check the efficiency of the renderer by inspecting the memory usage and the processor utilization.
+
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-upgrade-nodes.png) Upgrade Domemaster Node IDs Button ##
 
 The **Upgr** / "Upgrade Domemaster Node IDs" button will look in your .mb Maya Binary scenes for any legacy `latlong_lens`, `domeAFL_FOV`, `domeAFL_FOV_Stereo`, or `domeAFL_WxH` nodes and replace them with newly created nodes using the current Node ID information from the current `domeFL_FOV_Stereo.mi` & `latlong_lens.mi` mental ray include files. The domeAFL node Extra Attributes settings will be refreshed too, along with the expressions linked dome preview shape.
 
 Lens shader nodes that need to be updated will have their icons replaced in the Hypershade with the red text that reads "NodeID Upgrade Required."
 
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-load-mental-ray.png) Load Mental Ray Plugin Button ##
+
+The **Load MentalRay Plugin** tool forces mental ray to reload. This button can fix issues if Maya didn't startup correctly or the mental ray plugin isn't set to autoload.  
+
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-wiki-help.png) Wiki Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/_pages) ##
+
+The **Wiki Help** tool loads the Domemaster Stereo Shader Wiki page in your web browser.  
+
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-version-info.png) Version Button ##
+
+The **Version Info** tool shows the current version number for the Domemaster Stereo Shader and provides links to the download page, and the NING group. 
+
 # Domemaster3D Menu #
 
 The same tools that are in the Domemaster3D shelf are also accessible as menu items. To access the Domemaster3D Menu you need to be in the Rendering Menu Set.
 
-![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-v1.5-menu-features.png)
+![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/domemaster3d-v1.5.0.1-menu-features.png)
 
 If you want to add the Domemaster3D menu items to your own custom shelves, it is possible to use the "Control + Shift + Menu Item Click" technique. The selected menu item will then appear in the current shelf tab and have the correct icon applied for the specific tool.
 
