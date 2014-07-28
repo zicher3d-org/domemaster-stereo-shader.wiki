@@ -33,13 +33,13 @@ This will allow the unsigned Domemaster3D installer to create the `/Applications
 
 The Domemaster3D installer creates a new folder on your hard drive to hold the Domemaster3D shader, scripts, documentation, texture maps, source code, and the uninstaller program. 
 
-On Windows the Domemaster3D folder is located in:
+On Windows the Domemaster3D folder is located in:  
 `C:\Program Files\Domemaster3D`
 
-On Mac OS X the Domemaster3D folder is located in:
+On Mac OS X the Domemaster3D folder is located in:  
 `/Applications/Domemaster3D`
 
-On Linux the Domemaster3D folder is located in:
+On Linux the Domemaster3D folder is located in:  
 `/opt/Domemaster3D`
 
 Check out the **[Bundled Assets wiki page](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Bundled-Assets)** for more details on the models and textures included in the Domemaster3D folder.
@@ -50,13 +50,13 @@ Check out the **[Maya Domemaster3D Presets wiki page](https://github.com/zicher3
 
 The Domemaster3D for Maya v1.5 installer also places a **Maya.env** file in your user account's Maya Preference folder. If you have a pre-existing Maya.env file it is backed up with the name Maya.env.bak .
 
-On Windows the Maya.env file is located in:
+On Windows the Maya.env file is located in:  
 `C:\Users\<User Account>\Documents\maya\<Maya Version Number>-x64\Maya.env`
 
-On Mac OS X the Maya.Env file is located in:
+On Mac OS X the Maya.Env file is located in:  
 `~/Library/Preferences/Autodesk/maya/<Maya Version Number>-x64/Maya.env`
 
-On Linux the Maya.Env file is located in:
+On Linux the Maya.Env file is located in:  
 `~/maya/<Maya Version Number>-x64/Maya.env`
 
 The Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and  the icons folders.
@@ -87,13 +87,13 @@ As an example, here is the contents of the Domemaster3D Maya.env file that is in
     
 If you accidentally delete the Maya.env file there is a backup copy stored in the Domemaster3D folder.
 
-On Windows the backup Maya.env files are located in:
+On Windows the backup Maya.env files are located in:  
 `C:\Program Files\Domemaster3D\maya\<Maya Version Number>\`
 
-On Mac OS X the backup Maya.env files are located in:
+On Mac OS X the backup Maya.env files are located in:  
 `/Applications/Domemaster3D/<Maya Version Number>/`
 
-On Linux the backup Maya.env files are located in:
+On Linux the backup Maya.env files are located in:  
 `/opt/Domemaster3D/maya/<Maya Version Number>/`
 
 There are three Maya.env files included for each Maya version. You should select the appropriate environment file for your platform, rename it to Maya.env and copy it to your User Account's Maya preference folder.
