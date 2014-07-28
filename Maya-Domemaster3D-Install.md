@@ -4,7 +4,7 @@
 
 -  [Maya Installation Instructions](#maya-installation-instructions)
    *  [Mac OS X 10.8 and 10.9 Tip](#mac-os-x-108-and-109-tip)
-   *  [Domemaster3D File Path](#domemaster3d-file-path)
+   *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Environment File](#maya-environment-file)
 -  [Uninstaller Details](#uninstaller-details)
    *  [Uninstall Start Menu Item](#uninstall-start-menu-item)
@@ -29,7 +29,7 @@ This will allow the unsigned Domemaster3D installer to create the `/Applications
 
 ![Mac System Preferences](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/disable_gatekeeper_on_mac_os_x.png)
 
-## Domemaster3D File Path ##
+## Domemaster3D Folder ##
 
 The Domemaster3D installer creates a new folder on your hard drive to hold the Domemaster3D shader, scripts, documentation, texture maps, source code, and the uninstaller program. 
 
