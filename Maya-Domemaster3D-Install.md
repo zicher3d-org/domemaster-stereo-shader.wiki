@@ -251,13 +251,13 @@ Mac OS X include Path:
 
 Copy the include files to your mrsat or ray directories:
 
-Windows Mental Ray Satellite include Install Path:
+Windows Mental Ray Satellite include Install Path:  
 `C:\Program Files\Autodesk\mrsat<version Number>-maya<version Number>\include\`
 
-Mac OS X Mental Ray Satellite include Install Path:
+Mac OS X Mental Ray Satellite include Install Path:  
 `/Applications/Autodesk/mrsat<version Number>-maya<version Number>/include/`
 
-Linux Mental Ray Standalone include Install Path:
+Linux Mental Ray Standalone include Install Path:  
 `/usr/local/mi/ray-3.8.1.28/include/`
 
 
@@ -276,13 +276,13 @@ Mac OS X Shader Lib Path:
 
 Copy the library files to your mrsat or ray directories:
 
-Windows Mental Ray Satellite Lib Install Path:
+Windows Mental Ray Satellite Lib Install Path:  
 `C:\Program Files\Autodesk\mrsat<version Number>-maya<version Number>\lib\`
 
-Mac OS X Mental Ray Satellite Lib Install Path:
+Mac OS X Mental Ray Satellite Lib Install Path:  
 `/Applications/Autodesk/mrsat<version Number>-maya<version Number>/lib/`
 
-Linux Mental Ray Standalone Lib Install Path:
+Linux Mental Ray Standalone Lib Install Path:  
 `/usr/local/mi/ray-3.8.1.28/lib/`
 
 # Uninstaller Details #
