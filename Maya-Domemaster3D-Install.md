@@ -6,11 +6,11 @@
    *  [Mac OS X 10.8 and 10.9 Tip](#mac-os-x-108-and-109-tip)
    *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Environment File](#maya-environment-file)
-   *  [Render Farm Note]
-   *  [Manual Install for Maya 2010 to 2015 on Linux]
-   *  [Manual Install for Maya 2011 to 2015 x64 on Mac OS X]
-   *  [Manual Install for Maya 2010 to 2015 x64 on Windows]
-   *  [Manual Install for Mental Ray Standalone and Maya Satellite]
+   *  [Render Farm Note](#render-farm-note)
+   *  [Manual Install for Maya 2010 to 2015 on Linux](#manual-install-for-maya-2010-to-2015-on-linux)
+   *  [Manual Install for Maya 2011 to 2015 x64 on Mac OS X](#manual-install-for-maya-2011-to-2015-x64-on-mac-os-x)
+   *  [Manual Install for Maya 2010 to 2015 x64 on Windows](#manual-install-for-maya-2010-to-2015-x64-on-windows)
+   *  [Manual Install for Mental Ray Standalone and Maya Satellite](#manual-install-for-mental-ray-standalone-and-maya-satellite)
 
 -  [Uninstaller Details](#uninstaller-details)
    *  [Uninstall Start Menu Item](#uninstall-start-menu-item)
@@ -112,6 +112,18 @@ The backup Maya.env files are named:
 
 ## Render Farm Note ##
 If you are running a commercial render farm service that offers Domemaster3D rendering for Maya, 3DS Max, or XSI, contact Andrew Hazelden ( andrew@andrewhazelden.com) and he will include you on the public list of Domemaster3D enabled render farms.
+
+The Domemaster3D shader typically uses a Pre-render and Post-render MEL scripts to control the stereoscopic settings on the domeAFL_FOV_Stereo fulldome camera rig at render time.
+
+If the Domemaster3D shader is installed on a render farm that does not allow jobs to be submitted with Pre-render and Post-render MEL scripts in the Render Settings window, render farm customers should remove any Pre-render or Post-render MEL script commands in their Maya render settings.
+
+If the render farm customer is rendering a 2D fulldome Maya scene everything is ready.
+
+If the render farm customer is rendering a 3D fulldome scene have them run the following MEL command on their personal workstation before sending you the maya scene file:  
+    source "domeRender.mel"; domemaster3DPreRenderMEL();
+
+This will make sure the camera's field of view is correct and the stereo rig is ready to render.
+
 
 ## Manual Install for Maya 2010 to 2015 on Linux ##
 
@@ -250,22 +262,6 @@ Windows Shader Lib Path:
 
 Mac OS X Shader Lib Path:  
 `/Applications/Domemaster3D/mr-standalone/mac-x64/`
-
-
-
-## Domemaster3D Maya RenderFarm Notes ##
-
-The Domemaster3D shader typically uses a Pre-render and Post-render MEL scripts to control the stereoscopic settings on the domeAFL_FOV_Stereo fulldome camera rig at render time.
-
-If the Domemaster3D shader is installed on a render farm that does not allow jobs to be submitted with Pre-render and Post-render MEL scripts in the Render Settings window, render farm customers should remove any Pre-render or Post-render MEL script commands in their Maya render settings.
-
-If the render farm customer is rendering a 2D fulldome Maya scene everything is ready.
-
-If the render farm customer is rendering a 3D fulldome scene have them run the following MEL command on their personal workstation before sending you the maya scene file:  
-    source "domeRender.mel"; domemaster3DPreRenderMEL();
-
-This will make sure the camera's field of view is correct and the stereo rig is ready to render.
-
 
 # Uninstaller Details #
 
