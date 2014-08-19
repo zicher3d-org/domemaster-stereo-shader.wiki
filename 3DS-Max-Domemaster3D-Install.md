@@ -88,6 +88,7 @@ The Domemaster3D .mi include files are stored in the folder:
 `C:\Program Files\Domemaster3D\max\shaders\include\`
 
 The Domemaster3D mental ray shader .mi include files should be copied in one of the following the 3DS Max folders:  
+
     C:\Program Files\Autodesk\3ds Max 2015\NVIDIA\shaders_autoload\mentalray\include
     C:\Program Files\Autodesk\3ds Max 2014\NVIDIA\shaders_autoload\mentalray\include
     C:\Program Files\Autodesk\3ds Max 2013\NVIDIA\shaders_autoload\mentalray\include
@@ -103,6 +104,7 @@ The Domemaster3D .so shader lib files are stored in the folder:
 `C:\Program Files\Domemaster3D\max\shaders\lib\`
 
 The Domemaster3D mental ray shader .dll files should be copied in one of the following the 3DS Max folders:  
+
     C:\Program Files\Autodesk\3ds Max 2015\NVIDIA\shaders_autoload\mentalray\shaders
     C:\Program Files\Autodesk\3ds Max 2014\NVIDIA\shaders_autoload\mentalray\shaders
     C:\Program Files\Autodesk\3ds Max 2013\NVIDIA\shaders_autoload\mentalray\shaders
