@@ -127,11 +127,11 @@ This will make sure the camera's field of view is correct and the stereo rig is 
 
 ## Manual Install for Maya 2010 to 2015 on Linux ##
 
-Step 1. Extract the ZIP file and copy the included "Domemaster3D" folder to:  
+**Step 1.** Extract the ZIP file and copy the included "Domemaster3D" folder to:  
 `/opt/Domemaster3D/`
 
 
-Step 2. Copy the Maya.env file to the user's maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
+**Step 2.** Copy the Maya.env file to the user's maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
 
 The Domemaster3D shader's Maya.env files are located in:  
 `/opt/Domemaster3D/maya/<Maya Version Number>/`
@@ -146,7 +146,7 @@ for your platform, rename it to "Maya.env", and copy it to your user
 account's "Maya version-x64" folder:  
 `$HOME/maya/<Maya Version Number>/`
 
-Step 3. Make sure you have ImageMagick Installed. The Domemaster3D shader uses ImageMagick to power the DomeText and Dome Histogram tools in Maya.
+**Step 3**. Make sure you have ImageMagick Installed. The Domemaster3D shader uses ImageMagick to power the DomeText and Dome Histogram tools in Maya.
 
 If you don't have ImageMagick, you can install it on Redhat / CentOS / Fedora Linux using the following terminal commands:  
     sudo yum update 
@@ -164,10 +164,10 @@ andrew@andrewhazelden.com
 
 ##  Manual Install for Maya 2011 to 2015 x64 on Mac OS X ##
 
-Step 1. Extract the ZIP file and copy the included "Domemaster3D" folder to:  
+**Step 1.** Extract the ZIP file and copy the included "Domemaster3D" folder to:  
 `/Applications/Domemaster3D/`
 
-Step 2. Copy the Maya.env file to the user's  maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
+**Step 2.** Copy the Maya.env file to the user's  maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
 
 The Domemaster3D shader's Maya.env files are located in:  
 `/Applications/Domemaster3D/<Maya Version Number>/`
@@ -183,9 +183,9 @@ account's "Maya version-x64" folder:
 `~/Library/Preferences/Autodesk/maya/<Maya Version Number>-x64/Maya.env`
 
 
-Step 3. If you are running Mac OS X 10.8, 10.9, and 10.10 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run. This will allow Maya to run the unsigned Domemaster3D shader.
+**Step 3.** If you are running Mac OS X 10.8, 10.9, and 10.10 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run. This will allow Maya to run the unsigned Domemaster3D shader.
 
-Step 4. (Optional) If you are interested in using the DomeText tool or the Dome Histogram tool on Mac OS X, the ImageMagick library has to be installed separately. This only has to be done on the artist's workstation system and is not required on render farm systems.
+**Step 4.** (Optional) If you are interested in using the DomeText tool or the Dome Histogram tool on Mac OS X, the ImageMagick library has to be installed separately. This only has to be done on the artist's workstation system and is not required on render farm systems.
 
 For the technically inclined Mac user you can install ImageMagick using Xcode and the Mac Ports tool ( https://www.macports.org/ ) with the terminal command:  
     sudo ports install ImageMagick
@@ -193,11 +193,11 @@ For the technically inclined Mac user you can install ImageMagick using Xcode an
 
 ##  Manual Install for Maya 2010 to 2015 x64 on Windows ##
 
-Step 1. Extract the ZIP file and copy the included "Domemaster3D" folder to:  
+**Step 1.** Extract the ZIP file and copy the included "Domemaster3D" folder to:  
 `C:\Program Files\Domemaster3D\`
 
 
-Step 2. Copy the Maya.env file to the user's maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
+**Step 2.** Copy the Maya.env file to the user's maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
 
 The Domemaster3D shader's Maya.env files are located in:  
 `C:\Program Files\Domemaster3D\maya\<Maya Version Number>\`
@@ -213,7 +213,7 @@ account's "Maya version-x64" folder:
 `C:\Users\<Your User Account>\Documents\Maya\<Maya Version Number>\`
 
 
-Step 3. Add the Domemaster3D "bin" folder to your Windows System path:  
+**Step 3.** Add the Domemaster3D "bin" folder to your Windows System path:  
 `C:\Program Files\Domemaster3D\bin`
 
 This is done by opening the System Control panel, and selecting `Advanced
@@ -224,7 +224,7 @@ System Properties > Environment Variables` and then editing the current
 
 This process can be used for Mental Ray Standalone and Maya Satellite render nodes.
 
-Step 1.  Extract the ZIP file and copy the included "Domemaster3D" folder to:
+**Step 1.**  Extract the ZIP file and copy the included "Domemaster3D" folder to:
 
 Linux Install Path:  
 `/Applications/Domemaster3D/`
@@ -236,7 +236,7 @@ Mac OS X Install Path:
 `/Applications/Domemaster3D/`
 
 
-Step 2. Copy the .mi 'include' files to your mental ray include folder.
+**Step 2.** Copy the .mi 'include' files to your mental ray include folder.
 
 The Domemaster3D .mi include files are stored in the folder:
 
@@ -250,7 +250,7 @@ Mac OS X include Path:
 `/Applications/Domemaster3D/mr-standalone/include/`
 
 
-Step 3. Copy the .so / .dll / .dylib 'library' files to your mental ray shader folder.
+**Step 3.** Copy the .so / .dll / .dylib 'library' files to your mental ray shader folder.
 
 The Domemaster3D .so shader lib files are stored in the folder:
 
