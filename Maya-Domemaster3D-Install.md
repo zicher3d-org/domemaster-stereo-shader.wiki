@@ -258,7 +258,7 @@ Mac OS X Mental Ray Satellite include Install Path:
 `/Applications/Autodesk/mrsat<version Number>-maya<version Number>/include/`
 
 Linux Mental Ray Standalone include Install Path:  
-`/usr/local/mi/ray-3.8.1.28/include/`
+`/usr/local/mi/ray-<version Number>/include/`
 
 
 **Step 3.** Copy the .so / .dll / .dylib 'library' files to your mental ray shader folder.
@@ -283,7 +283,7 @@ Mac OS X Mental Ray Satellite Lib Install Path:
 `/Applications/Autodesk/mrsat<version Number>-maya<version Number>/lib/`
 
 Linux Mental Ray Standalone Lib Install Path:  
-`/usr/local/mi/ray-3.8.1.28/lib/`
+`/usr/local/mi/ray-<version Number>/lib/`
 
 # Uninstaller Details #
 
