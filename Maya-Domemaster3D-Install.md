@@ -249,10 +249,21 @@ Windows include Path:
 Mac OS X include Path:  
 `/Applications/Domemaster3D/mr-standalone/include/`
 
+Copy the include files to your mrsat or ray directories:
+
+Windows Mental Ray Satellite include Install Path:
+`C:\Program Files\Autodesk\mrsat<version Number>-maya<version Number>\include\`
+
+Mac OS X Mental Ray Satellite include Install Path:
+`/Applications/Autodesk/mrsat<version Number>-maya<version Number>/include/`
+
+Linux Mental Ray Standalone include Install Path:
+`/usr/local/mi/ray-3.8.1.28/include/`
+
 
 **Step 3.** Copy the .so / .dll / .dylib 'library' files to your mental ray shader folder.
 
-The Domemaster3D .so shader lib files are stored in the folder:
+The Domemaster3D shader lib files are stored in the folder:
 
 Linux Shader Lib Path:  
 `/Applications/Domemaster3D/mr-standalone/linux-x64/`
@@ -262,6 +273,17 @@ Windows Shader Lib Path:
 
 Mac OS X Shader Lib Path:  
 `/Applications/Domemaster3D/mr-standalone/mac-x64/`
+
+Copy the library files to your mrsat or ray directories:
+
+Windows Mental Ray Satellite Lib Install Path:
+`C:\Program Files\Autodesk\mrsat<version Number>-maya<version Number>\lib\`
+
+Mac OS X Mental Ray Satellite Lib Install Path:
+`/Applications/Autodesk/mrsat<version Number>-maya<version Number>/lib/`
+
+Linux Mental Ray Standalone Lib Install Path:
+`/usr/local/mi/ray-3.8.1.28/lib/`
 
 # Uninstaller Details #
 
