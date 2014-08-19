@@ -119,7 +119,7 @@ The diagnostics output is formatted in plain text format using the "markdown" sy
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-task.png) Task Manager Button ##
 
-This button will open the Mac OS X Activity Monitor, or the Windows Task Manager. This is useful to check the efficiency of the renderer by inspecting the memory usage and the processor utilization.
+This button will open the Mac OS X Activity Monitor, the Gnome System Monitor, or the Windows Task Manager. This is useful to check the efficiency of the renderer by inspecting the memory usage and the processor utilization.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-upgrade-nodes.png) Upgrade Domemaster Node IDs Button ##
 
