@@ -3,6 +3,7 @@
 - [3D Studio Max Installation Instructions](#3d-studio-max-installation-instructions)
 - [Using the Map Browser](#using-the-map-browser)
 - [DomeAFL_FOV_Stereo Shader Controls](#domeafl_fov_stereo-shader-controls)
+- [Manual Install for 3DS Max 2009 to 2015 x64](#manual install for 3ds-max-2009-to-2015-x64)
 
 # 3D Studio Max Installation Instructions #
 
@@ -73,3 +74,47 @@ The **`rob_lookup_background`** lens shader is a utility shader that is used to 
 Maps used for the various multipliers and tilt settings will have to be custom made for the proper dome tilt.
 
 **Vertical Mode**: Enable the vertical dome mode, which automatically adjusts the head turn and adds a turn compensation for the upper and lower part of the dome. It's a simplified and optimized version of the Dome Tilt Compensation with a 90 degrees tilt. It is faster and easier to use.
+
+
+# Manual Install for 3DS Max 2009 to 2015 x64 #
+
+Step 1.  Extract the ZIP file and copy the included "Domemaster3D" folder to:
+`C:\Program Files\Domemaster3D\`
+
+
+Step 2. Copy the .mi 'include' files to your 3DS Max mental ray include folder.
+
+The Domemaster3D .mi include files are stored in the folder:
+`C:\Program Files\Domemaster3D\max\shaders\include\`
+
+The Domemaster3D mental ray shader .mi include files should be copied in one of the following the 3DS Max folders:
+    C:\Program Files\Autodesk\3ds Max 2015\NVIDIA\shaders_autoload\mentalray\include
+    C:\Program Files\Autodesk\3ds Max 2014\NVIDIA\shaders_autoload\mentalray\include
+    C:\Program Files\Autodesk\3ds Max 2013\NVIDIA\shaders_autoload\mentalray\include
+    C:\Program Files\Autodesk\3ds Max 2012\mentalimages\shaders_autoload\mentalray\include
+    C:\Program Files\Autodesk\3ds Max 2011\mentalimages\shaders_autoload\mentalray\include
+    C:\Program Files\Autodesk\3ds Max 2010\mentalray\shaders_autoload\include
+    C:\Program Files\Autodesk\3ds Max 2009\mentalray\shaders_autoload\include
+
+
+Step 3. Copy the .dll 'library' files to your 3DS Max mental ray shader folder.
+
+The Domemaster3D .so shader lib files are stored in the folder:
+`C:\Program Files\Domemaster3D\max\shaders\lib\`
+
+The Domemaster3D mental ray shader .dll files should be copied in one of the following the 3DS Max folders:
+    C:\Program Files\Autodesk\3ds Max 2015\NVIDIA\shaders_autoload\mentalray\shaders
+    C:\Program Files\Autodesk\3ds Max 2014\NVIDIA\shaders_autoload\mentalray\shaders
+    C:\Program Files\Autodesk\3ds Max 2013\NVIDIA\shaders_autoload\mentalray\shaders
+    C:\Program Files\Autodesk\3ds Max 2012\mentalimages\shaders_autoload\mentalray\shaders
+    C:\Program Files\Autodesk\3ds Max 2011\mentalimages\shaders_autoload\mentalray\shaders
+    C:\Program Files\Autodesk\3ds Max 2010\mentalray\shaders_autoload\shaders
+    C:\Program Files\Autodesk\3ds Max 2009\mentalray\shaders_autoload\shaders
+
+
+Step 4. Add the Domemaster3D "bin" folder to your Windows System path:
+`C:\Program Files\Domemaster3D\bin`
+
+This is done by opening the System Control panel, and selecting Advanced
+System Properties > Environment Variables and then editing the current
+"Path" system variable.
