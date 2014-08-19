@@ -3,7 +3,7 @@
 - [3D Studio Max Installation Instructions](#3d-studio-max-installation-instructions)
 - [Using the Map Browser](#using-the-map-browser)
 - [DomeAFL_FOV_Stereo Shader Controls](#domeafl_fov_stereo-shader-controls)
-- [Manual Install for 3DS Max 2009 to 2015 x64](#manual install for 3ds-max-2009-to-2015-x64)
+- [Manual Install for 3DS Max 2009 to 2015 x64](#manual-install-for-3ds-max-2009-to-2015-x64)
 
 # 3D Studio Max Installation Instructions #
 
