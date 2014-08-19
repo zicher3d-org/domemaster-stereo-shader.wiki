@@ -78,11 +78,11 @@ Maps used for the various multipliers and tilt settings will have to be custom m
 
 # Manual Install for 3DS Max 2009 to 2015 x64 #
 
-Step 1.  Extract the ZIP file and copy the included "Domemaster3D" folder to:  
+**Step 1.**  Extract the ZIP file and copy the included "Domemaster3D" folder to:  
 `C:\Program Files\Domemaster3D\`
 
 
-Step 2. Copy the .mi 'include' files to your 3DS Max mental ray include folder.
+**Step 2.** Copy the .mi 'include' files to your 3DS Max mental ray include folder.
 
 The Domemaster3D .mi include files are stored in the folder:  
 `C:\Program Files\Domemaster3D\max\shaders\include\`
@@ -98,7 +98,7 @@ The Domemaster3D mental ray shader .mi include files should be copied in one of 
     C:\Program Files\Autodesk\3ds Max 2009\mentalray\shaders_autoload\include
 
 
-Step 3. Copy the .dll 'library' files to your 3DS Max mental ray shader folder.
+**Step 3.** Copy the .dll 'library' files to your 3DS Max mental ray shader folder.
 
 The Domemaster3D .so shader lib files are stored in the folder:  
 `C:\Program Files\Domemaster3D\max\shaders\lib\`
@@ -114,7 +114,7 @@ The Domemaster3D mental ray shader .dll files should be copied in one of the fol
     C:\Program Files\Autodesk\3ds Max 2009\mentalray\shaders_autoload\shaders
 
 
-Step 4. Add the Domemaster3D "bin" folder to your Windows System path:  
+**Step 4.** Add the Domemaster3D "bin" folder to your Windows System path:  
 `C:\Program Files\Domemaster3D\bin`
 
 This is done by opening the System Control panel, and selecting Advanced
