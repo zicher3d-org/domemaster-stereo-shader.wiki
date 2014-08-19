@@ -27,7 +27,7 @@ The DomeText title tool makes it a snap to create raster titles and scrolling cr
 
 The DomeText tool supports a wide variety of image output formats and is powered by the open source [ImageMagick library](http://www.imagemagick.org/script/index.php "ImageMagick library"). ImageMagick is included with the Windows 64-bit release of the Domemaster3D shader. If you are on a Linux system, chances are you already have a copy of imagemagick installed with your operating system. 
 
-If you are interested in using the DomeText tool on Mac OS X, the ImageMagick library has to be installed separately. For the technically inclined Mac user you can install ImageMagick using Xcode and the [Mac Ports tool](https://www.macports.org/ "Mac Ports") with the terminal command:
+If you are interested in using the DomeText tool on Mac OS X, the ImageMagick library has to be installed separately. For the technically inclined Mac user you can install ImageMagick using Xcode and the [Mac Ports tool](https://www.macports.org/ "Mac Ports") with the terminal command:  
 `sudo ports install ImageMagick`
 
 ImageMagick for Mac OS X is also available from: [http://www.imagemagick.org/script/binary-releases.php#macosx](http://www.imagemagick.org/script/binary-releases.php#macosx "http://www.imagemagick.org/script/binary-releases.php#macosx")
