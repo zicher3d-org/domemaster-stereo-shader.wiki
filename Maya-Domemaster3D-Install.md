@@ -257,6 +257,9 @@ Windows Mental Ray Satellite include Install Path:
 Mac OS X Mental Ray Satellite include Install Path:  
 `/Applications/Autodesk/mrsat<version number>-maya<version number>/include/`
 
+Linux Mental Ray Satellite include Install Path:  
+`/usr/autodesk/mentalraysat<version number>-x64/include/`
+
 Linux Mental Ray Standalone include Install Path:  
 `/usr/local/mi/ray-<version number>/include/`
 
@@ -281,6 +284,9 @@ Windows Mental Ray Satellite Lib Install Path:
 
 Mac OS X Mental Ray Satellite Lib Install Path:  
 `/Applications/Autodesk/mrsat<version number>-maya<version number>/lib/`
+
+Linux Mental Ray Satellite Lib Install Path:  
+`/usr/autodesk/mentalraysat<version number>-x64/lib/`
 
 Linux Mental Ray Standalone Lib Install Path:  
 `/usr/local/mi/ray-<version number>/lib/`
