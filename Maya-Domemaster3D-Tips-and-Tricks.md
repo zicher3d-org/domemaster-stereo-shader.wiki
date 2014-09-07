@@ -5,6 +5,7 @@
 - [Creating domeAFL Optimized Surface Materials](#creating-domeafl-optimized-surface-materials)
 - [Native Maya Surface Materials Blurry Streak Fix](#native-maya-surface-materials-blurry-streak-fix)
 - [Using Mental Ray Physical Sun & Sky](#using-mental-ray-physical-sun--sky)
+- [Mental Ray Subsurface Shading and Lens Shaders](#mental-ray-subsurface-shading-and-lens-shaders)
 
 # Setting up a new Maya Project #
 
@@ -395,4 +396,6 @@ This is a view of the correct lens shader connections with a `DomeAFL_FOV` lens 
 
 ## Mental Ray Subsurface Shading and Lens Shaders ##
 
-It's recommenced to use a `misss_physical` material if you want to have correctly rendered subsurface shading when using a mental ray lens shader in Maya / 3DS Max / Softrimage. The other mental ray SSS materials use a screen space optimization that calculate the subsurface shading using the camera's original field of view angle before the lens shader view changes are know. This can cause the subsurface shading effect to fade off on the edge of objects.
+It's recommenced to use a `misss_physical` material if you want to have correctly rendered subsurface shading when using a mental ray lens shader in Maya / 3DS Max / Softimage. 
+
+The other mental ray SSS materials use a screen space optimization that calculates the subsurface shading using the camera's original field of view angle before the lens shader view changes are know. This can cause the subsurface shading effect to fade off on the edge of objects.
