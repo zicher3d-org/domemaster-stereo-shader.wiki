@@ -398,7 +398,7 @@ This is a view of the correct lens shader connections with a `DomeAFL_FOV` lens 
 
 ![Rendering Subsurface Shading](http://www.andrewhazelden.com/projects/domemaster3D/wiki/subsurface/mental-ray-subsurface-shading.png)
 
-It's recommenced to use a `misss_physical` material if you want to have correctly rendered subsurface shading when using a mental ray lens shader in Maya / 3DS Max / Softimage.
+It's recommended to use a `misss_physical` material if you want to have correctly rendered subsurface shading when using a mental ray lens shader in Maya / 3DS Max / Softimage.
 
 The other mental ray SSS materials like `misss_fast_simple` and `misss_fast_skin` use a screen space optimization that calculates the subsurface shading using the camera's original field of view before the lens shader view changes are know. This can cause the subsurface shading effect to fade off on the edge of objects.
 
