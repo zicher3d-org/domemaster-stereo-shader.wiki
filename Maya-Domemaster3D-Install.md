@@ -26,6 +26,12 @@ The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader wit
 
 ![Domemaster3D Installer - Maya Options](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/domemaster-installer2.png)
 
+## Installer Software ##
+
+The Domemaster3D installer software was created with the assistance of [Bitrock InstallBuilder's](http://installbuilder.bitrock.com/) open source developer program.
+
+![Bitrock InstallBuilder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bitrock_installer.png)
+
 
 ## Mac OS X 10.8, 10.9, and 10.10 Tip ##
 
