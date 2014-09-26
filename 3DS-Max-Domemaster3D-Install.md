@@ -57,11 +57,11 @@ The **`rob_lookup_background`** lens shader is a utility shader that is used to 
 
 **Camera**: Choices are Center/Left/Right. Selects the camera to use for rendering. Center skips 90% of the calculations and gives you a highly optimized standard angular fisheye shader.
 
-**Dome Radius**: (focus plane) This is actually the distance at which the camera's line of sight converge, so it's not really the dome size.
+**Dome Radius** (focus plane): This is actually the distance at which the camera's line of sight converges. This is also known as the zero parallax distance so the control isn't really the dome size.
 
 **Dome Forward Tilt**: Dome tilt in degrees. Note that this value is not used unless you enable Dome Tilt Compensation.
 
-**Camera Separation**: The initial separation of the L/R camera's.
+**Camera Separation**: The initial separation of the left and right cameras.
 
 **Separation Multiplier**: A value between 0-1 that multiples the Camera Separation. This attribute is meant to be used with a grayscale texture mapped to the screen space using the right button. It's used to control the amount of 3D effect, and eliminate it where desired.
 
@@ -69,11 +69,11 @@ The **`rob_lookup_background`** lens shader is a utility shader that is used to 
 
 **Head Tilt**: A value 0-1 (with 0.5 being the "neutral" value) that tilts the cameras (or head) left/right. 0 means 90 degrees to the left, 1 means 90 degrees to the right (if I remember correctly).
 
-**Dome Tilt Compensation**: Enabling this option, shifts all the calculations by the # of degrees specified in Dome Forward Tilt. (Basically, it keeps the cameras/head vertical while the dome rotates forward.)
+**Dome Tilt Compensation**: Enabling this option, shifts all the calculations by the # of degrees specified in Dome Forward Tilt. (Basically, it keeps the fulldome cameras / viewer's head vertical while the dome rotates forward.)
 
 Maps used for the various multipliers and tilt settings will have to be custom made for the proper dome tilt.
 
-**Vertical Mode**: Enable the vertical dome mode, which automatically adjusts the head turn and adds a turn compensation for the upper and lower part of the dome. It's a simplified and optimized version of the Dome Tilt Compensation with a 90 degrees tilt. It is faster and easier to use.
+**Vertical Mode**: Enables the vertical dome mode which automatically adjusts the head turn setting and adds a turn compensation for the upper and lower part of the dome. It's a simplified and optimized version of the Dome Tilt Compensation with a 90 degree tilt angle. It is faster and easier to use.
 
 
 # Manual Install for 3DS Max 2009 to 2015 x64 #
@@ -100,7 +100,7 @@ The Domemaster3D mental ray shader .mi include files should be copied in one of 
 
 **Step 3.** Copy the .dll 'library' files to your 3DS Max mental ray shader folder.
 
-The Domemaster3D .so shader lib files are stored in the folder:  
+The Domemaster3D .dll shader lib files are stored in the folder:  
 `C:\Program Files\Domemaster3D\max\shaders\lib\`
 
 The Domemaster3D mental ray shader .dll files should be copied in one of the following the 3DS Max folders:  
