@@ -25,6 +25,12 @@ A copy of the Domemaster3D mental ray shader lib & include files are stored in t
 
 `C:\Program Files\Domemaster3D\max\shaders`
 
+## Installer Software ##
+
+The Domemaster3D installer software was created with the assistance of [Bitrock InstallBuilder's](http://installbuilder.bitrock.com/) open source developer program.
+
+![Bitrock InstallBuilder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bitrock_installer.png)
+
 # Using the Map Browser #
 
 This is a screenshot of the 3DS Max Material Browser after the Domemaster Stereo Shaders have been loaded.
