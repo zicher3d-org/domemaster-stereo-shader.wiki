@@ -49,13 +49,13 @@ If you are working with other (non fulldome) camera rigs in Maya, you can/should
 The DomeStereoCamera rig script is called "domeStereoRig.py" and it is located in the user account's Maya scripts folder:
 
 Windows Script Path:
-> `C:\Users\<User Account>\Documents\maya\<Maya Version>-x64\prefs\scripts\domeStereoRig.py`
+> `C:\Program Files\Domemaster3D\maya\common\scripts\domeStereoRig.py`
 
 Mac OS X Script Path:
-> `~/Library/Preferences/Autodesk/maya/<Maya Version>-x64/prefs/scripts/domeStereoRig.py`
+> `/Applications/Domemaster3D/maya/common/scripts/domeStereoRig.py`
 
 Linux Script Path:
-> `$HOME/maya/<Maya Version>-x64/prefs/scripts/domeStereoRig.py`
+> `/opt/Domemaster3D/maya/common/scripts/domeStereoRig.py`
 
 # Stereo Camera Rig Development
 
