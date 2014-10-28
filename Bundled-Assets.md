@@ -9,6 +9,7 @@
 	    - [3DS MAX Meshes](#3ds-max-meshes)
 	- [2D Texture Maps](#2d-texture-maps)
 		- [Domemaster3D Control Maps](#domemaster3d-control-maps)
+		- [LatLong Stereo Control Maps](#latlong-stereo-control-maps)
 	    - [Grid Test Patterns](#grid-test-patterns)
 	    - [Misc Textures](#misc-textures)
 	    - [Panoramic Images](#panoramic-images)
@@ -120,7 +121,7 @@ The Domemaster Stereo control maps are the default images used to adjust the ful
 	
 ![ Domemaster Stereo Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/domemaster-control-maps.png)
 
-## LatLong Stereo Control Maps ##
+### LatLong Stereo Control Maps ###
 
 `latlong_separation_map.png`  
 
@@ -199,17 +200,23 @@ The Domemaster3D Installer adds a set of Maya Visor example scenes to help you g
 
 These examples are available as Maya Visor presets which are accessible from the **Window > General Editors > Visor** menu, and as regular Maya Ascii and Maya Binary scene files you can open in Maya using the **File > Open Scene...** menu item.
 
-The Maya Domemaster3D visor files are installed to:  
+----------
 
+The Maya Domemaster3D visor files are installed to:  
 `C:\Program Files\Domemaster3D\maya\common\presets\Domemaster3D\examples`
 
 The texture maps for the visor examples are stored in the sourceimages folder:  
-
 `C:\Program Files\Domemaster3D\sourceimages\examples`
+
+----------
 
 The standalone Maya .ma and .mb example scene files can be accessed by unzipping the following file:  
 
 `C:\Program Files\Domemaster3D\docs\Maya_Examples\Maya_Visor_Projects.zip`
+
+
+----------
+
 
 If you have difficulty re-linking the Visor textures maps on Mac OS X or Linux you should try using the standalone Maya .ma and .mb scene files. 
 
