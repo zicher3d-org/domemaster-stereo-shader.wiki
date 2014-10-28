@@ -3,6 +3,45 @@
 This is the version history for the Maya Domemaster3D shader.
 
 
+## Version 1.6 Alpha 5 - Released October 24, 2014 ##
+
+Updated LatLong_Stereo source code for a horizontal orientation
+
+Updated domeAFL_FOV_Stereo code to fix a bug in the Flip X/Y code
+
+Updated Makefiles for all platforms
+
+Recompiled latlong_Stereo, domeAFL_FOV_Stereo, and latlong_lens shaders for Mac/Windows/Linux
+
+### 3DS Max Changes ###
+  Updated 3DS Max LatLong_Stereo .dll shader file and mental ray include file
+
+### Maya Changes ###
+  Updated the Maya.env file and MEL scripts so you can move the Domemaster3D shader for Maya to any folder location on your system including network volumes, or a non-adminstrative user's home folder.
+  
+  Updated Maya Domemaster3D shelf - Added a set of wide aspect ratio render resolution buttons
+  
+  Updated Maya AE Template/LatLongStereoRig.py file
+  
+  Updated DomeRender.mel script to improve PreRenderMEL & PostRenderMEL field of view scripting
+  
+  Updated the Maya Visor Example files and relinked the scene textures to use the sourceimages folder:
+  `C:\Program Files\Domemaster3D\sourceimages`
+  
+  Added a new Maya rampShader attribute preset named "copperRampShader"
+ 
+
+## Version 1.6  Alpha 1 - Released September 17, 2014 ##
+
+Initial LatLong_Stereo support added for 3DS Max and Maya
+
+### Maya Changes ###
+
+  Updated Maya.env file to add a sourceimages path line
+  
+  Updated Maya scripts so the Domemaster3D shader can be installed to any folder location by updating the Maya.env file
+
+
 ## Version 1.5.0.1 - Released July 27, 2014 ##
 
 ### Maya Changes ###
