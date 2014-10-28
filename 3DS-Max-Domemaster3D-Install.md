@@ -4,6 +4,9 @@
 - [Using the Shaders in 3DS Max](#using-the-shaders-in-3ds-max)
 - [Domemaster Stereo Shader Controls](#domemaster-stereo-shader-controls)
 - [Manual Install for 3DS Max 2009 to 2015 x64](#manual-install-for-3ds-max-2009-to-2015-x64)
+- [Uninstaller Details](#uninstaller-details)
+   *  [Uninstall Start Menu Item](#uninstall-start-menu-item)
+   *  [Uninstaller Program](#uninstaller-program)
 
 # 3D Studio Max Installation Instructions #
 
@@ -191,3 +194,25 @@ The Domemaster3D mental ray shader .dll files should be copied in one of the fol
 This is done by opening the System Control panel, and selecting Advanced
 System Properties > Environment Variables and then editing the current
 "Path" system variable.
+
+# Uninstaller Details #
+
+The installation program creates a start menu folder for the Domemaster3D shader. If you want to uninstall the Domemaster3D software you can use the item in the Windows Start menu or the uninstaller application in the Domemaster3D program folder.
+
+## Uninstall Start Menu Item ##
+
+The Start Menu item is the easiest way to remove old versions of the Domemaster3D shader.
+
+![Start Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/Domemaster3D-Uninstaller.png)
+
+
+## Uninstaller Program ##
+
+![Domemaster3D Program Files Folder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/Domemaster-Program-Folder.png)
+
+You can uninstall all of the components in the Domemaster3D shader using the uninstall application in the Domemaster3D program folder.
+
+On Windows the Domemaster3D uninstaller is located at:  
+`C:\Program Files\Domemaster3D\uninstall.exe`
+
+If you have run the installer multiple times you may notice a few rollback files left in the Domemaster3D folder after the uninstallation is complete. At this point you can can delete the rollback folders and the Domemaster3D folder without any issues.
