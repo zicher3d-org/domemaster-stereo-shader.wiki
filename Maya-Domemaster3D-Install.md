@@ -1,4 +1,4 @@
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_domeafl_fov_rendering.png)
+![Fulldome Stereo Sample Rendering](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_domeafl_fov_rendering.png)
 
 # Table of Contents #
 
@@ -77,25 +77,32 @@ As an example, here is the contents of the Domemaster3D Maya.env file that is in
     
     // ---------------------------------------------------------------------
     // Domemaster3D Custom Environment Vars Windows
-    // for Maya 2014
-    // 2014-06-11 12pm
+    // for Maya 2015
+    // 2014-10-03 05.26 pm
     // ---------------------------------------------------------------------
-    DOMEMASTER3D_MAYA_TARGET=2014
-    DOMEMASTER3D_MAYA_DIR=C:\Program Files\Domemaster3D\maya
-    
+    DOMEMASTER3D_MAYA_TARGET=2015
+
+    //Domemaster3D Install directory
+    DOMEMASTER3D_DIR=C:\Program Files\Domemaster3D
+    //DOMEMASTER3D_DIR=%USERPROFILE%\Documents\Domemaster3D
+
     //Domemaster3D Maya Supporting Files Path
+    DOMEMASTER3D_MAYA_DIR=%DOMEMASTER3D_DIR%\maya
+    DOMEMASTER3D_SOURCEIMAGES_DIR=%DOMEMASTER3D_DIR%\sourceimages
+
     MAYA_SHELF_PATH=%DOMEMASTER3D_MAYA_DIR%\%DOMEMASTER3D_MAYA_TARGET%\shelves
     MAYA_MODULE_PATH=%DOMEMASTER3D_MAYA_DIR%
     MAYA_SCRIPT_PATH=%DOMEMASTER3D_MAYA_DIR%\common\scripts;%DOMEMASTER3D_MAYA_DIR%\%DOMEMASTER3D_MAYA_TARGET%\scripts
     XBMLANGPATH =%DOMEMASTER3D_MAYA_DIR%\common\icons
     MAYA_PRESET_PATH=%DOMEMASTER3D_MAYA_DIR%\common\presets
     PYTHONPATH=%MAYA_SCRIPT_PATH%
-    
+
     // Domemaster3D Mental Ray Shader Paths
     MI_CUSTOM_SHADER_PATH=%DOMEMASTER3D_MAYA_DIR%\shaders\include
     MI_LIBRARY_PATH=%DOMEMASTER3D_MAYA_DIR%\shaders
-    
+
     // ---------------------------------------------------------------------
+
     
 If you accidentally delete the Maya.env file there is a backup copy stored in the Domemaster3D folder.
 
