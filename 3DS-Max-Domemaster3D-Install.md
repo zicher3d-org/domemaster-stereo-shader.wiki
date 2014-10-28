@@ -2,7 +2,7 @@
 
 - [3D Studio Max Installation Instructions](#3d-studio-max-installation-instructions)
 - [Using the Shaders in 3DS Max](#using-the-shaders-in-3ds-max)
-- [Domemaster Stereo Shader` Controls](#domemaster-stereo-shader-controls)
+- [Domemaster Stereo Shader Controls](#domemaster-stereo-shader-controls)
 - [Manual Install for 3DS Max 2009 to 2015 x64](#manual-install-for-3ds-max-2009-to-2015-x64)
 
 # 3D Studio Max Installation Instructions #
