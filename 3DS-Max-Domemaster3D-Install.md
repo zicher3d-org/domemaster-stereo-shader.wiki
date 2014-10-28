@@ -146,7 +146,7 @@ You can also create your own control map images if you want to precisely control
 
 ## LatLong Stereo Control Maps ##
 
-![Domemaster Stereo Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/latlong-control-maps.png)
+![LatLong Stereo Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/latlong-control-maps.png)
 
 `latlong_separation_map.png`  
 
