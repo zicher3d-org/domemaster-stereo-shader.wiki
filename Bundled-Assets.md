@@ -12,7 +12,9 @@
 	    - [Grid Test Patterns](#grid-test-patterns)
 	    - [Misc Textures](#misc-textures)
 	    - [Panoramic Images](#panoramic-images)
-	    - [Starglobe Textures](#starglobe-textures)
+	    - [Starglobe Textures](#starglobe-textures)  
+	    - [Starfield Simulation Texture](#starfield-simulation-texture)
+	- [Maya Example Scenes](#maya-example-scenes)
 
 # Introduction #
 
@@ -108,15 +110,24 @@ The `fulldome_quads_16_9_mesh.obj` mesh has a hemispherical dome shape but uses 
 
 ## 2D Texture Maps ##
 
-### Domemaster3D Control Maps ###
+### Domemaster Stereo Control Maps ###
 
 	head_tilt_map.png
 	separation_map.png
 	turn_map.png
 
-The Domemaster3D control maps are the default images used to adjust the fulldome stereoscopic controls in the `domeAFL_FOV_Stereo` shader.
+The Domemaster Stereo control maps are the default images used to adjust the fulldome stereoscopic controls in the `domeAFL_FOV_Stereo` shader.
 	
-![Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/domemaster-control-maps.png)
+![ Domemaster Stereo Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/domemaster-control-maps.png)
+
+## LatLong Stereo Control Maps ##
+
+`latlong_separation_map.png`  
+
+The LatLong Stereo control maps are the default images used to adjust the Latitude/Longitude stereoscopic controls in the `LatLong_Stereo` shader.
+
+![LatLong Stereo Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/latlong-control-maps.png)
+
 
 ### Grid Test Patterns ###
 	
@@ -132,6 +143,7 @@ The test patterns are used to display an accurate grid shape in your scene and a
 	bumpChecker.iff
 	checker.iff
 	domemaster_mask.png
+
 
 The `checker.iff` and `bumpChecker.iff` images are the default textures applied in Maya when the Domemaster3D shelf's color, and color + bump tools are used to create a mental ray native shading network.
 
@@ -166,3 +178,38 @@ The starglobe texture maps provide a quick way to create a starry night sky back
 The `starglobe_equirect_8k.jpg` and `starglobe_equirect_reversed_16x8k.jpg` images are equirectangular / spherical / latlong formatted images of the starry night background. The `starglobe_equirect_reversed_16x8k.jpg` image has been flipped horizontally so it looks correct when applied to a spherical mesh and is viewed from "inside" the spherical shape.
 
 ![Starglobe Textures](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/starglobe-textures.png)
+
+### Starfield Simulation Textures ###
+
+	starfield_blue_star.jpg
+	starfield_light_orange_star.jpg
+	starfield_orange_star.jpg
+	starfield_white_star.jpg
+
+[Jason Fletcher of TheFulldomeBlog.com site](http://thefulldomeblog.com/2013/07/03/creating-a-star-field/) has contributed a set of starfield sprite textures to accompany the Maya Visor / Example scene "CharlesHaydenStarField.mb".
+
+![Starfield Textures](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/starfield-textures.png)
+
+
+## Maya Example Scenes ##
+
+There Domemaster3D Installer includes a set of Maya Example Scenes to help you get started. 
+
+![Maya Visor Examples](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/maya-visor-example-scenes.png)
+
+These examples are available as Maya Visor presets which are accessible from the **Window > General Editors > Visor** menu, and as regular Maya Ascii and Maya Binary scene files you can open in Maya using the **File > Open Scene...** menu item.
+
+The Maya Domemaster3D visor files are installed to:
+`C:\Program Files\Domemaster3D\maya\common\presets\Domemaster3D\examples`
+
+The texture maps for the visor examples are stored in the sourceimages folder:
+`C:\Program Files\Domemaster3D\sourceimages\examples`
+
+The standalone Maya .ma and .mb example scene files can be accessed by unzipping the following file:
+`C:\Program Files\Domemaster3D\docs\Maya_Examples\Maya_Visor_Projects.zip`
+
+### Visor Importing Tip ###
+
+Before you import the Domemaster3D Visor items, it is a good idea to have your **Maya Import Options** set to **[x] use namespace**, and **(x) Merge into selected namespace and rename incoming objects that match**. You can change these settings by opening the **File > Import...[ ]** with options menu item.
+
+![Maya Import Options](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/visor-import-namespace-options.png)
