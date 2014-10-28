@@ -193,20 +193,29 @@ The `starglobe_equirect_8k.jpg` and `starglobe_equirect_reversed_16x8k.jpg` imag
 
 ## Maya Example Scenes ##
 
-There Domemaster3D Installer includes a set of Maya Example Scenes to help you get started. 
+The Domemaster3D Installer adds a set of Maya Visor example scenes to help you get started. 
 
 ![Maya Visor Examples](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/maya-visor-example-scenes.png)
 
 These examples are available as Maya Visor presets which are accessible from the **Window > General Editors > Visor** menu, and as regular Maya Ascii and Maya Binary scene files you can open in Maya using the **File > Open Scene...** menu item.
 
-The Maya Domemaster3D visor files are installed to:
+The Maya Domemaster3D visor files are installed to:  
+
 `C:\Program Files\Domemaster3D\maya\common\presets\Domemaster3D\examples`
 
-The texture maps for the visor examples are stored in the sourceimages folder:
+The texture maps for the visor examples are stored in the sourceimages folder:  
+
 `C:\Program Files\Domemaster3D\sourceimages\examples`
 
-The standalone Maya .ma and .mb example scene files can be accessed by unzipping the following file:
+The standalone Maya .ma and .mb example scene files can be accessed by unzipping the following file:  
+
 `C:\Program Files\Domemaster3D\docs\Maya_Examples\Maya_Visor_Projects.zip`
+
+If you have difficulty re-linking the Visor textures maps on Mac OS X or Linux you should try using the standalone Maya .ma and .mb scene files. 
+
+Note:  When a visor example is used in Maya it is added to your current scene. This means it uses your current render settings and timeline control settings.
+
+If you open the standalone .ma and .mb example scene files they will use the custom render settings that are saved in each file which will make some of the scenes look a bit better by default.
 
 ### Visor Importing Tip ###
 
