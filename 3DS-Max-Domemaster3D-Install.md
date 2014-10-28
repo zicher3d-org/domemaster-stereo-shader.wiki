@@ -1,8 +1,8 @@
 # Table of Contents #
 
 - [3D Studio Max Installation Instructions](#3d-studio-max-installation-instructions)
-- [Using the Map Browser](#using-the-map-browser)
-- [DomeAFL_FOV_Stereo Shader Controls](#domeafl_fov_stereo-shader-controls)
+- [Using the Shaders in 3DS Max](#using-the-shaders-in-3ds-max)
+- [Domemaster Stereo Shader` Controls](#domemaster-stereo-shader-controls)
 - [Manual Install for 3DS Max 2009 to 2015 x64](#manual-install-for-3ds-max-2009-to-2015-x64)
 
 # 3D Studio Max Installation Instructions #
@@ -31,35 +31,50 @@ The Domemaster3D installer software was created with the assistance of [Bitrock 
 
 ![Bitrock InstallBuilder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bitrock_installer.png)
 
-# Using the Map Browser #
+# Using the Shaders in 3DS Max #
 
-This is a screenshot of the 3DS Max Material Browser after the Domemaster Stereo Shaders have been loaded.
-
-![](http://www.andrewhazelden.com/projects/domemaster3D/images/version-1.3/3dsmax_material_browser.png)
-
-When you start 3D Studio Max, you will have 5 new mental ray lens shaders:
+When you start 3D Studio Max, you will have 6 new mental ray lens shaders:
 
 - `Domemaster Stereo Shader`
 - `domeAFL_FOV`
 - `domeAFL_WxH`
-- `latlong_lens`
+- `LatLong Shader`
+- `LatLong Stereo Shader`
 - `rob_lookup_background`
+
+Since the Domemaster3D lens shaders are mental ray based we need to open the render setup window and switch the current renderer over to NVIDIA mental ray.
+
+![Editing the Assigned Renderer](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/1-max-render-setup-assign-renderer.png)
+
+We can add one of the Domemaster3D lens shaders to our current 3DS Max scene by opening up Renderer tab in the Render Setup window and scrolling down to the Camera Shaders section.  
+
+Next to the word "Lens" is a button. If there is a node connected, the len shader's name will be listed on the button. Otherwise the button name will be set to "None".
+
+To add a new lens shader, click on the lens shader button and the Material/Map Browser window will display a collection of lens shaders. The Domemaster3D lens shaders are highlighted in green.
+
+![Lens Shaders in the Map Browser](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/2-max-render-setup-camera-shaders-lens.png)
+
+The **DomeAFL FOV** lens shader is an updated version of the 2D fulldome angular fisheye lens shader.
+
+The **DomeAFL WxH** lens shader is an updated version of the 2D fulldome angular fisheye lens shader that calculates the field of view based upon diameter and height controls.
 
 The **Domemaster Stereo Shader** is a lens shader that is used to render a set of stereoscopic angular fisheye images. You can control which camera view is rendered with the **Camera** control set to render either **Left** or **right** view. If you set the camera mode to "Center" you can render an optimized 2D `DomeAFL_FOV` style fulldome image.
 
-The **`DomeAFL_FOV`** lens shader is an updated version of the 2D fulldome angular fisheye lens shader.
+The **LatLong Shader** shader is a spherical/equirectagular/latlong shader that can be used to create panoramic backdrops or HDRIs from your scene.
 
-The **`DomeAFL_WxH`** lens shader is an updated version of the 2D fulldome angular fisheye lens shader that calculates the field of view based upon diameter and height controls.
+The **LatLong Stereo Shader** shader is a stereoscopic spherical/equirectagular/latlong shader that can be used to create immersive stereoscopic renderings of your scene.
 
-The **`latlong_lens`** shader is a spherical/equirectagular/latlong shader that can be used to create panoramic backdrops or HDRIs from your scene.
+The **rob lookup background** lens shader is a utility shader that is used to double check the **Separation Multiplier**, **Turn Multiplier**, and **Head Tilt** texture maps are projected into "screen space" coordinates before they are applied to the **Domemaster Stereo Shader**.
 
-The **`rob_lookup_background`** lens shader is a utility shader that is used to double check the **Separation Multiplier**, **Turn Multiplier**, and **Head Tilt** texture maps are projected into "screen space" coordinates before they are applied to the **Domemaster Stereo Shader**.
+# Domemaster Stereo Shader Controls #
 
-# DomeAFL_FOV_Stereo Shader Controls #
+![Domemaster Stereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/max-domemaster-stereo-shader-node.png)
 
-![](http://www.andrewhazelden.com/blog/wp-content/uploads/2012/04/domemaster_3DS_Max_UI.png)
+**Field of View**: Controls the field of view for the rendered angular fisheye image. A "Domemaster" formatted image has a 180 degree field of view, and a "light probe" style angular image has a 360 degree field of view.
 
-**Field of View**: The field of view for the rendered fisheye image.
+**Flip X**: Flips the view horizontally
+
+**Flip Y**: Flips the view vertically
 
 **Camera**: Choices are Center/Left/Right. Selects the camera to use for rendering. Center skips 90% of the calculations and gives you a highly optimized standard angular fisheye shader.
 
@@ -69,11 +84,11 @@ The **`rob_lookup_background`** lens shader is a utility shader that is used to 
 
 **Camera Separation**: The initial separation of the left and right cameras.
 
-**Separation Multiplier**: A value between 0-1 that multiples the Camera Separation. This attribute is meant to be used with a grayscale texture mapped to the screen space using the right button. It's used to control the amount of 3D effect, and eliminate it where desired.
+**Separation Multiplier**: A value between 0-1 that multiples the Camera Separation. This attribute is meant to be used with a grayscale texture mapped to the screen space. It's used to control the amount of 3D effect, and eliminate it where desired.
 
-**Turn Multiplier**: A value 0-1 that controls the amount of the head turn. To be used with a grayscale texture. Typical use, keep the head straight while looking at the top of the dome.
+**Turn Multiplier**: A value 0-1 that controls the amount of the head turn. This attribute is meant to be used with a grayscale texture mapped using the screen space. Typical use, keep the head straight while looking at the top of the dome.
 
-**Head Tilt**: A value 0-1 (with 0.5 being the "neutral" value) that tilts the cameras (or head) left/right. 0 means 90 degrees to the left, 1 means 90 degrees to the right (if I remember correctly).
+**Head Tilt**: A value 0-1 (with 0.5 being the "neutral" value) that tilts the cameras (or head) left/right. This attribute is meant to be used with a grayscale texture mapped using the screen space. 0 means 90 degrees to the left, 1 means 90 degrees to the right.
 
 **Dome Tilt Compensation**: Enabling this option, shifts all the calculations by the # of degrees specified in Dome Forward Tilt. (Basically, it keeps the fulldome cameras / viewer's head vertical while the dome rotates forward.)
 
@@ -81,6 +96,56 @@ Maps used for the various multipliers and tilt settings will have to be custom m
 
 **Vertical Mode**: Enables the vertical dome mode which automatically adjusts the head turn setting and adds a turn compensation for the upper and lower part of the dome. It's a simplified and optimized version of the Dome Tilt Compensation with a 90 degree tilt angle. It is faster and easier to use.
 
+# LatLong Stereo Shader Controls #
+
+![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/max-latlong_stereo-node.png)
+
+
+**Field of View Vertical**: Controls the vertical FOV angle (in degrees) of the rendered Latitude/Longitude image.
+
+**Field of View Horizontal**: Controls the horizontal FOV angle (in degrees) of the rendered Latitude/Longitude image.
+
+**Flip X**: Flips the view horizontally
+
+**Flip Y**: Flips the view vertically
+
+**Camera**: Choices are Center/Left/Right. Selects the camera to use for rendering. Center skips 90% of the calculations and gives you a highly optimized standard angular fisheye shader.
+
+**Zero Parallax Distance** (focus plane): This is the distance at which the camera's line of sight converges. This is also known as the zero parallax distance.
+
+**Camera Separation**: The initial separation of the left and right cameras.
+
+**Separation Multiplier**: A value between 0-1 that multiples the Camera Separation. This attribute is meant to be used with a grayscale texture mapped to the screen space. It's used to control the amount of 3D effect, and eliminate it where desired.
+
+**Zenith Mode**: This attribute allows you to adjust the LatLong Stereo lens shader to work with either a horizontal orientation (Zenith Mode Off), or an upwards / vertical orientation (Zenith Mode ON) that lines up with the upright view orientation of the DomeAFL_FOV / Domemaster Stereo shaders.
+
+# Screen Space Texture Maps #
+
+You can control the stereoscopic effect seen in the LatLong Stereo and Domemaster Stereo shaders with the help of control texture maps. The LatLong Stereo shader's **Separation Multiplier**, and the Domemaster Stereo shader's **Separation Multiplier**, **Turn Multiplier**, **Head Tilt** attributes support control texture mapping. The images have to be applied using screen space coordinates. 
+
+This special screen space mapping is achieved in 3DS Max by opening up the bitmap texture's **Coordinates** section and enabling the "Environ" radio button. The mapping attribute is then set to "Screen".
+
+![Mapping a texture Using Screen Space](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/bitmaps-in-screen-mapping.png)
+
+To get you started there is a collection of pre-made control texture maps for the Domemaster3D shaders in the following folder:  
+
+`C:\Program Files\Domemaster3D\sourceimages`
+
+You can also create your own control map images if you want to precisely control the stereoscopic effect across your scene and sculpt the stereo depth in your renderings.
+
+## Domemaster Stereo Control Maps ##
+
+![Domemaster Stereo Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/domemaster-control-maps.png)
+
+`head_tilt_map.png`  
+`separation_map.png`  
+`turn_map.png`  
+
+## LatLong Stereo Control Maps ##
+
+![Domemaster Stereo Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/latlong-control-maps.png)
+
+`latlong_separation_map.png`  
 
 # Manual Install for 3DS Max 2009 to 2015 x64 #
 
