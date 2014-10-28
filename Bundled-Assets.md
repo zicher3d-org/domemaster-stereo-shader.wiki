@@ -220,12 +220,12 @@ The standalone Maya .ma and .mb example scene files can be accessed by unzipping
 
 If you have difficulty re-linking the Visor textures maps on Mac OS X or Linux you should try using the standalone Maya .ma and .mb scene files. 
 
-Note:  When a visor example is used in Maya it is added to your current scene. This means it uses your current render settings and timeline control settings.
-
-If you open the standalone .ma and .mb example scene files they will use the custom render settings that are saved in each file which will make some of the scenes look a bit better by default.
+Note:  When a visor example is used in Maya it is added to your current scene. This means it uses your current render settings and timeline control settings. If you open the standalone .ma and .mb example scene files they will use the custom render settings that are saved in each file which will make some of the scenes look a bit better by default.
 
 ### Visor Importing Tip ###
 
-Before you import the Domemaster3D Visor items, it is a good idea to have your **Maya Import Options** set to **[x] use namespace**, and **(x) Merge into selected namespace and rename incoming objects that match**. You can change these settings by opening the **File > Import...[ ]** with options menu item.
+Before you import the Domemaster3D Visor items, it is a good idea to have your **Maya Import Options** set to **[x] use namespace**, and **(x) Merge into selected namespace and rename incoming objects that match**. 
+
+You can change these settings by opening the **File > Import...[ ]** with options menu item.
 
 ![Maya Import Options](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/visor-import-namespace-options.png)
