@@ -13,7 +13,7 @@
 	    - [Misc Textures](#misc-textures)
 	    - [Panoramic Images](#panoramic-images)
 	    - [Starglobe Textures](#starglobe-textures)  
-	    - [Starfield Simulation Texture](#starfield-simulation-texture)
+	    - [Starfield Simulation Textures](#starfield-simulation-textures)
 	- [Maya Example Scenes](#maya-example-scenes)
 
 # Introduction #
