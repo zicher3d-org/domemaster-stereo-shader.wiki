@@ -29,7 +29,7 @@ Added a S3D Viewer tool for previewing anaglyph stereoscopic 3D comps in the Sof
 
 Updated the Automagic tool
 
-Updated the Domemaster3D toolbar.
+Updated the Domemaster3D toolbar
 
 Updated the `domeAFL_FOV_Stereo` camera rig and SPDL files
 
