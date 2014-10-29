@@ -7,17 +7,31 @@ The domemaster3D lens shader works with the mental ray renderer in Softimage.
 
 ## Introduction ##
 
-The Domemaster3D Stereo Lens Shader is a custom mental ray shader that creates a stereoscopic 3D fisheye image. The lens shader provides advanced controls to optimize the viewing experience for stereoscopic dome renderings. This package also includes the 2D angular fisheye DomeAFL_FOV and DomeAFL_WxH lens shaders. The Domemaster 3D lens shader works with the Windows 64-bit version of Softimage.
+The Domemaster3D Stereo Lens Shader is a custom mental ray shader that creates a stereoscopic 3D fisheye image. The lens shader provides advanced controls to optimize the viewing experience for stereoscopic dome renderings. 
+
+This package also includes the 2D angular fisheye `DomeAFL_FOV` and `DomeAFL_WxH` lens shaders, along with a set of 2D and 3D equirectangular/spherical/latlong lens shaders `Latlong` and `latLong_Stereo`. 
+
+![Domemaster3D Toolbar](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/domemaster3d-toolbar.png)
+
+The Domemaster 3D lens shader works with the Windows and Linux 64-bit versions of Softimage.
 
 This shader is based upon Roberto Ziche's `DomeAFL_FOV_Stereo` lens shader for 3DSMax and Daniel Ott's `Dome_AFL lens shader`.
 
 This is the user interface for the Domemaster3d lens shader. The `DomeAFL_FOV_Stereo` node allows you to render stereoscopic images for use in fulldome productions.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/domemaster-stereo-shader-settings.png)
-
-
 ## Domemaster3D for Softimage Release History ##
 
+### Version 1.6 - October, 2014 ###
+
+Added a `LatLong_Stereo` rendering shader for creating spherical formatted stereoscopic output. 
+
+Added a S3D Viewer tool for previewing anaglyph stereoscopic 3D comps in the Softimage FX Tree viewer.
+
+Updated the Automagic tool
+
+Updated the Domemaster3D toolbar.
+
+Updated the `domeAFL_FOV_Stereo` camera rig and SPDL files
 
 ### Version 1.4 Beta 4 - March 23, 2014 ###
 
@@ -73,11 +87,11 @@ In the Install Add-On window next to the Filename **Select a File...** section c
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/2.install-addons-select-an-addon.png)
 
-In the file dialogue select the file **domemaster3D.xsiaddon**. This is the add-on package file that contains the domemaster3D shader .dll and .spdl files. Click the **OK** Button.
+In the file dialogue select the file **domemaster3D.xsiaddon**. This is the add-on package file that contains the Domemaster3D shader .dll and .spdl files. Click the **OK** Button.
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/3.select-the-addon.png)
 
-The files that are contained in the **domemaster3D.xsiaddon** package will be listed in the Install Add-On window. Click the **Install** button to load the domemaster3D files. 
+The files that are contained in the **domemaster3D.xsiaddon** package will be listed in the Install Add-On window. Click the **Install** button to load the Domemaster3D files. 
 
 By default the files will be copied into the folder:
 `C:\Users\Autodesk\Softimage_2013\Addons\domemaster3D`
@@ -86,7 +100,7 @@ By default the files will be copied into the folder:
 
 Quit Softimage.
 
-When you restart Softimage you can begin using the new lens shaders. The domemaster3D lens shaders will be listed in the Lens tab of the Render Tree.
+When you restart Softimage you can begin using the new lens shaders. The Domemaster3D lens shaders will be listed in the Lens tab of the Render Tree.
 
 You should now have the following new lens shaders:
 
@@ -94,6 +108,7 @@ You should now have the following new lens shaders:
 - `domeAFL_FOV_Stereo`
 - `domeAFL_WxH`
 - `latlong`
+- `LatLong_Stereo`
 - `rob_lookup_background`
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/preset-manager-lens-shader-nodes.png)
@@ -125,29 +140,62 @@ Pick one of the lens shaders from the pop-up menu such as `domeAFL_FOV_Stereo`.
 
 Choose a lens shader from the pop-up menu.
 
+
+## LatLong Stereo Shader Controls ##
+
+The Domemaster3D v1.6 release has added a new `LatLong_Stereo` node that makes it easy to render spherical stereoscopic images. 
+
+You can access the controls by expanding the `LatLongStereoCamera_Root` object in the Explorer window, and double clicking on the `LatLong_Camera_Controls` object.
+
+![Domemaster3D LatLong_Stereo Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/latlong_stereo_controls.png)
+
+**Field of View Vertical**: Controls the vertical FOV angle (in degrees) of the rendered Latitude/Longitude image.
+
+**Field of View Horizontal**: Controls the horizontal FOV angle (in degrees) of the rendered Latitude/Longitude image.
+
+**Flip X**: Flips the view horizontally
+
+**Flip Y**: Flips the view vertically
+
+**Camera**: Choices are **Center**/**Left**/**Right**. Selects the camera to use for rendering. **Center** skips 90% of the calculations and gives you a highly optimized standard latlong image.
+
+**Parallax Distance** (focus plane): This is the distance at which the camera's line of sight converges. This is also known as the zero parallax distance.
+
+**Camera Separation**: The initial separation of the left and right cameras.
+
+**Separation Multiplier**: A value between 0-1 that multiples the **Camera Separation**. This attribute is meant to be used with a grayscale texture mapped to the screen space. It's used to control the amount of 3D effect, and eliminate it where desired.
+
+**Zenith Mode**: This attribute allows you to adjust the `LatLong Stereo` lens shader to work with either a horizontal orientation (Zenith Mode Off), or an upwards / vertical orientation (Zenith Mode ON) that lines up with the upright view orientation of the DomeAFL_FOV / Domemaster Stereo shaders.
+
 ## Domemaster3D Lens Shader Controls ##
 
-Field of View: The field of view for the rendered fisheye image.
+![A screenshot of the Domemaster3D Softimage GUI](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/domemaster3d_controls.png)
 
-**Camera:** Choices are Center/Left/Right. Selects the camera to use for rendering. Center skips 90% of the calculations and gives you a highly optimized standard angular fisheye shader.
+**Field of View**: Controls the field of view for the rendered angular fisheye image. A "Domemaster" formatted image has a 180 degree field of view, and a "light probe" style angular image has a 360 degree field of view.
 
-**Dome Radius:** (focus plane) This is actually the distance at which the camera's line of sight converge, so it's not really the dome size.
+**Flip X**: Flips the view horizontally
 
-**Dome Forward Tilt:** Dome tilt in degrees. Note that this value is not used unless you enable Dome Tilt Compensation.
+**Flip Y**: Flips the view vertically
 
-**Camera Separation:** The initial separation of the L/R camera's.
+**Camera**: Choices are **Center**/**Left**/**Right**. Selects the camera to use for rendering. **Center** skips 90% of the calculations and gives you a highly optimized standard angular fisheye shader.
 
-**Separation Multiplier:** A value between 0-1 that multiples the Camera Separation. This attribute is meant to be used with a grayscale texture mapped to the screen space using the right button. It's used to control the amount of 3D effect, and eliminate it where desired.
+**Dome Radius** (focus plane): This is actually the distance at which the camera's line of sight converges. This is also known as the zero parallax distance so the control isn't really the dome size.
 
-**Turn Multiplier:** A value 0-1 that controls the amount of the head turn. To be used with a grayscale texture. Typical use, keep the head straight while looking at the top of the dome.
+**Dome Forward Tilt**: Dome tilt in degrees. Note that this value is not used unless you enable **Dome Tilt Compensation**.
 
-**Head Tilt:** A value 0-1 (with 0.5 being the "neutral" value) that tilts the cameras (or head) left/right. 0 means 90 degrees to the left, 1 means 90 degrees to the right (if I remember correctly).
+**Camera Separation**: The initial separation of the left and right cameras.
 
-**Dome Tilt Compensation:** Enabling this option, shifts all the calculations by the # of degrees specified in Dome Forward Tilt. (Basically, it keeps the cameras/head vertical while the dome rotates forward.)
+**Separation Multiplier**: A value between 0-1 that multiples the **Camera Separation**. This attribute is meant to be used with a grayscale texture mapped to the screen space. It's used to control the amount of 3D effect, and eliminate it where desired.
+
+**Turn Multiplier**: A value 0-1 that controls the amount of the head turn. This attribute is meant to be used with a grayscale texture mapped using the screen space. Typical use, keep the head straight while looking at the top of the dome.
+
+**Head Tilt**: A value 0-1 (with 0.5 being the "neutral" value) that tilts the cameras (or head) left/right. This attribute is meant to be used with a grayscale texture mapped using the screen space. 0 means 90 degrees to the left, 1 means 90 degrees to the right.
+
+**Dome Tilt Compensation**: Enabling this option, shifts all the calculations by the # of degrees specified in Dome Forward Tilt. (Basically, it keeps the fulldome cameras / viewer's head vertical while the dome rotates forward.)
 
 Maps used for the various multipliers and tilt settings will have to be custom made for the proper dome tilt.
 
-**Vertical Mode:** Enable the vertical dome mode, which automatically adjusts the head turn and adds a turn compensation for the upper and lower part of the dome. It's a simplified and optimized version of the Dome Tilt Compensation with a 90 degrees tilt. It is faster and easier to use.
+**Vertical Mode**: Enables the vertical dome mode which automatically adjusts the head turn setting and adds a turn compensation for the upper and lower part of the dome. It's a simplified and optimized version of the Dome Tilt Compensation with a 90 degree tilt angle, but with a different automatic handling of the top and bottom pinch correction. It is faster and easier to use.
 
 ## Node connections ##
 
@@ -228,11 +276,16 @@ This is what the `rob_lookup_background` shader looks like with a separation map
 
 The domemaster3D Softimage add-on comes with a few examples.
 
-The scene **rob lookup background scene** is an example that shows the Render tree connections required to preview a mental ray screen space texture map using a lens shader.
-
-The scenes **color-cube** and **luminance-cube** show a simple scene with the `domeAFL_FOV_Stereo` lens shader and a checker textured cube.
-
-The scenes color-cube-rig and luminance-cube-rig demonstrate a technique to use the Softimage stereo camera rig with the `domeAFL_FOV_Stereo` lens shader. The `domeAFL_FOV_Stereo` lens shader was applied to the Left, Right and Center cameras in the Softimage stereo camera rig. For each physical camera in the rig the corresponding Domemaster3D shader was set to the appropriate view setting.
+- `domemaster3D_project_softimage_2013.zip`
+  - `color-cube.scn`
+  - `color-cube-rig.scn`
+  - `luminance-color-cube.scn`
+  - `luminance-cube-rig.scn`
+  - `rob lookup background scene.scn`
+- `LatLong_Stereo_Project_2013.zip`
+  - `Boxworld_2013SP1.scn`
+- `latlong_project_softimage_2014sp1.zip`
+  - `latlong_scene_2014SP1.scn`
 
 ### Creating a Stereo Camera Rig ###
 
