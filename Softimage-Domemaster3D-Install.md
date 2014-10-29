@@ -11,7 +11,7 @@ The Domemaster3D Stereo Lens Shader is a custom mental ray shader that creates a
 
 This package also includes the 2D angular fisheye `DomeAFL_FOV` and `DomeAFL_WxH` lens shaders, along with a set of 2D and 3D equirectangular/spherical/latlong lens shaders `Latlong` and `latLong_Stereo`. 
 
-![Domemaster3D Toolbar](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/domemaster3d-toolbar.png)
+![Domemaster3D Toolbar](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/toolbar/toolbar.png)
 
 The Domemaster 3D lens shader works with the Windows and Linux 64-bit versions of Softimage.
 
