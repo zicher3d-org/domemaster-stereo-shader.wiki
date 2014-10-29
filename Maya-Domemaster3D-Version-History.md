@@ -2,6 +2,9 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.6 Alpha 6 - Released October 28, 2014 ##
+
+Updated the Windows x64 Visual Studios makefile for the DomeAFL_FOV_Stereo.dll shader & recompiled the library. This fixed a linking issue that effected the bundling of the compiled domeAFL_FOV.obj, domeAFL_WxH.obj, and rob_lookup_background.obj files in the DomeAFL_FOV_Stereo.dll library.
 
 ## Version 1.6 Alpha 5 - Released October 24, 2014 ##
 
