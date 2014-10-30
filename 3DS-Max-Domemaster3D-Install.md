@@ -93,9 +93,9 @@ The **rob lookup background** lens shader is a utility shader that is used to do
 
 **Head Tilt**: A value 0-1 (with 0.5 being the "neutral" value) that tilts the cameras (or head) left/right. This attribute is meant to be used with a grayscale texture mapped using the screen space. 0 means 90 degrees to the left, 1 means 90 degrees to the right.
 
-**Dome Tilt Compensation**: Enabling this option, shifts all the calculations by the # of degrees specified in Dome Forward Tilt. (Basically, it keeps the fulldome cameras / viewer's head vertical while the dome rotates forward.)
+**Dome Tilt Compensation**: Enabling this option, shifts all the calculations by the # of degrees specified in **Dome Forward Tilt**. Basically, it keeps the fulldome cameras / viewer's head vertical while the dome rotates forward.
 
-Maps used for the various multipliers and tilt settings will have to be custom made for the proper dome tilt.
+Important: Maps used for the various multipliers and tilt settings will have to be custom made for the proper dome tilt.
 
 **Vertical Mode**: Enables the vertical dome mode which automatically adjusts the head turn setting and adds a turn compensation for the upper and lower part of the dome. It's a simplified and optimized version of the Dome Tilt Compensation with a 90 degree tilt angle, but with a different automatic handling of the top and bottom pinch correction. It is faster and easier to use.
 
@@ -114,19 +114,19 @@ Maps used for the various multipliers and tilt settings will have to be custom m
 
 **Camera**: Choices are **Center**/**Left**/**Right**. Selects the camera to use for rendering. **Center** skips 90% of the calculations and gives you a highly optimized standard latlong image.
 
-**Zero Parallax Distance** (focus plane): This is the distance at which the camera's line of sight converges. This is also known as the zero parallax distance.
+**Zero Parallax Distance** (focus plane): This is the distance at which the camera's line of sight converges.
 
 **Camera Separation**: The initial separation of the left and right cameras.
 
 **Separation Multiplier**: A value between 0-1 that multiples the **Camera Separation**. This attribute is meant to be used with a grayscale texture mapped to the screen space. It's used to control the amount of 3D effect, and eliminate it where desired.
 
-**Zenith Mode**: This attribute allows you to adjust the `LatLong Stereo` lens shader to work with either a horizontal orientation (Zenith Mode Off), or an upwards / vertical orientation (Zenith Mode ON) that lines up with the upright view orientation of the DomeAFL_FOV / Domemaster Stereo shaders.
+**Zenith Mode**: This attribute allows you to adjust the `LatLong Stereo` lens shader to work with either a horizontal orientation (Zenith Mode OFF), or an upwards / vertical orientation (Zenith Mode ON) that lines up with the upright view orientation of the `DomeAFL FOV` / `Domemaster Stereo Shader` shaders.
 
 # Screen Space Texture Maps #
 
-You can control the stereoscopic effect seen in the LatLong Stereo and Domemaster Stereo shaders with the help of control texture maps. The LatLong Stereo shader's **Separation Multiplier**, and the Domemaster Stereo shader's **Separation Multiplier**, **Turn Multiplier**, **Head Tilt** attributes support control texture mapping. The images have to be applied using screen space coordinates. 
+You can control the stereoscopic effect seen in the LatLong Stereo and Domemaster Stereo shaders with the help of control texture maps. The `LatLong Stereo` shader's **Separation Multiplier**, and the `Domemaster Stereo Shader` shader's **Separation Multiplier**, **Turn Multiplier**, **Head Tilt** attributes support control texture mapping. The images have to be applied using screen space coordinates. 
 
-This special screen space mapping is achieved in 3DS Max by opening up the bitmap texture's **Coordinates** section and enabling the "Environ" radio button. The mapping attribute is then set to "Screen".
+This special screen space mapping is achieved in 3DS Max by opening up the bitmap texture's **Coordinates** section and enabling the **Environ** radio button. The mapping attribute is then set to **Screen**.
 
 ![Mapping a texture Using Screen Space](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/bitmaps-in-screen-mapping.png)
 
@@ -135,6 +135,8 @@ To get you started there is a collection of pre-made control texture maps for th
 `C:\Program Files\Domemaster3D\sourceimages`
 
 You can also create your own control map images if you want to precisely control the stereoscopic effect across your scene and sculpt the stereo depth in your renderings.
+
+Important: if you get jagged edges in your renderings where the maps have a gradient, make sure you have the proper map filtering or use 16-bit grayscale maps.
 
 ## Domemaster Stereo Control Maps ##
 
@@ -191,17 +193,17 @@ The Domemaster3D mental ray shader .dll files should be copied in one of the fol
 **Step 4.** Add the Domemaster3D "bin" folder to your Windows System path:  
 `C:\Program Files\Domemaster3D\bin`
 
-This is done by opening the System Control panel, and selecting Advanced
-System Properties > Environment Variables and then editing the current
-"Path" system variable.
+This is done by opening the **System** Control Panel, and selecting **Advanced
+System Properties** > **Environment Variables** and then editing the current
+**Path** system variable.
 
 # Uninstaller Details #
 
-The installation program creates a start menu folder for the Domemaster3D shader. If you want to uninstall the Domemaster3D software you can use the item in the Windows Start menu or the uninstaller application in the Domemaster3D program folder.
+The installation program creates a start menu folder for the **Domemaster3D** shader. If you want to uninstall the **Domemaster3D** software you can use the item in the Windows **Start** menu or the uninstaller application in the `Domemaster3D` program folder.
 
 ## Uninstall Start Menu Item ##
 
-The Start Menu item is the easiest way to remove old versions of the Domemaster3D shader.
+The Start Menu item is the easiest way to remove old versions of the **Domemaster3D** shader.
 
 ![Start Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/Domemaster3D-Uninstaller.png)
 
@@ -210,9 +212,9 @@ The Start Menu item is the easiest way to remove old versions of the Domemaster3
 
 ![Domemaster3D Program Files Folder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/Domemaster-Program-Folder.png)
 
-You can uninstall all of the components in the Domemaster3D shader using the uninstall application in the Domemaster3D program folder.
+You can uninstall all of the components in the **Domemaster3D** shader using the uninstall application in the `Domemaster3D` program folder.
 
 On Windows the Domemaster3D uninstaller is located at:  
 `C:\Program Files\Domemaster3D\uninstall.exe`
 
-If you have run the installer multiple times you may notice a few rollback files left in the Domemaster3D folder after the uninstallation is complete. At this point you can can delete the rollback folders and the Domemaster3D folder without any issues.
+If you have run the installer multiple times you may notice a few rollback files left in the `Domemaster3D` folder after the uninstallation is complete. At this point you can can delete the rollback folders and the `Domemaster3D` folder without any issues.
