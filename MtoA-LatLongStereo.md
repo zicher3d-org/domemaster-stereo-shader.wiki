@@ -1,3 +1,15 @@
+## Overview ##
+
+![Arnold Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/arnold-domemaster3d-shelf.png)
+
+The LatLongStereo shader is added to a Maya scene using the ArnoldDomemaster3D Shelf tool. 
+
+When you run the LatLongStereo shelf tool it adds a custom ArnoldLatLongStereo camera rig to the scene that has the left and right cameras set up automatically. The left camera LatLongStereo attributes are used to drive the stereoscopic settings for both the left and right cameras. This means you only have to change the **Zero Parallax Distance** or **Camera Separation** setting in one place.
+
+To change the LatLongStereo attributes, select the camera in your scene. Open the attribute editor and switch to the camera's shape node. The lens shader is listed in the Arnold section.
+
+![LatLongStereo Shader Attributes](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/latlongstereo_attributes.png)
+
 ## LatLong Stereo Shader Controls ##
 
 **Camera**: Choices are **Center**/**Left**/**Right**. Selects the camera to use for rendering. **Center** skips 90% of the calculations and gives you a highly optimized standard latlong image.
