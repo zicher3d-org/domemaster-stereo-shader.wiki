@@ -1,3 +1,4 @@
+![Domemaster3D Shader Running on MtoA](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/mtoa_domemasterstereo.png)
 ## Overview ##
 
 The Domemaster Stereo Shader is a set of fulldome stereo and latlong stereo production lens shaders for 3DS Max, Maya, Softimage, Houdini, Maxwell Studio, Mental Ray Standalone, and Arnold Standalone. The lens shaders are available for Mental Ray and Arnold, and comes integrated in Maxwell Render version 3.1+.
@@ -23,8 +24,8 @@ Maya Shader Files:
 
     DomemasterStereo.dll
     DomemasterStereo.mtd
-	LatLongStereo.dll
-	LatLongStereo.mtd
+    LatLongStereo.dll
+    LatLongStereo.mtd
 
 **Step 3.**
 Copy the Arnold AE Template File "DomeStereoTemplate.py"  and "LatLongStereoTemplate.py" to the Arnold AE folder:  
@@ -42,6 +43,9 @@ Copy the Maya scripts from `Arnold-DomemasterStereo-src\install\maya\scripts` to
 Copy the Maya shelf file from `Arnold-DomemasterStereo-src\install\maya\shelf` to your user account's Maya shelves folder.
 
 **Step 6.**
+Copy the Maya icons from `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
+
+**Step 7.**
 Edit your Windows Environment variables using the System Control Panel to include Arnold's env vars and path:  
 
     PATH="C:\solidangle\mtoadeploy\2014\bin\"
@@ -59,8 +63,8 @@ Maya Shader Files:
 
     DomemasterStereo.dylib
     DomemasterStereo.mtd
-	LatLongStereo.dylib
-	LatLongStereo.mtd
+    LatLongStereo.dylib
+    LatLongStereo.mtd
 
 **Step 2.**
 Copy the Arnold AE Template File "DomeStereoTemplate.py"  and "LatLongStereoTemplate.py" to the Arnold AE folder:  
@@ -77,6 +81,9 @@ Copy the Maya scripts from `Arnold-DomemasterStereo-src\install\maya\scripts` to
 Copy the Maya shelf file from `Arnold-DomemasterStereo-src\install\maya\shelf` to your user account's Maya shelves folder.
 
 **Step 5.**
+Copy the Maya icons from `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
+
+**Step 6.**
 Edit your `.bash_profile` to include Arnold's env vars and path:
 
     # Arnold Settings
@@ -95,8 +102,8 @@ Maya Shader Files:
 
     DomemasterStereo.so
     DomemasterStereo.mtd
-	LatLongStereo.so
-	LatLongStereo.mtd
+    LatLongStereo.so
+    LatLongStereo.mtd
 
 **Step 2.**
 Copy the Arnold AE Template File "DomeStereoTemplate.py"  and "LatLongStereoTemplate.py" to the Arnold AE folder: 
@@ -113,6 +120,9 @@ Copy the Maya scripts from `Arnold-DomemasterStereo-src\install\maya\scripts` to
 Copy the Maya shelf file from `Arnold-DomemasterStereo-src\install\maya\shelf` to your user account's Maya shelves folder.
 
 **Step 5.**
+Copy the Maya icons from `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
+
+**Step 6.**
 Edit your .bash_profile to include Arnold's env vars and path:
 
     # Arnold Settings
