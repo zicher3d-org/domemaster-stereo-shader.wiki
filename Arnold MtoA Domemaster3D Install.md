@@ -43,7 +43,7 @@ Copy the Maya scripts from `Arnold-DomemasterStereo-src\install\maya\scripts` to
 Copy the Maya shelf file from `Arnold-DomemasterStereo-src\install\maya\shelf` to your user account's Maya shelves folder.
 
 **Step 6.**
-Copy the Maya icons from `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
+Copy the Maya icons from the `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
 
 **Step 7.**
 Edit your Windows Environment variables using the System Control Panel to include Arnold's env vars and path:  
@@ -81,7 +81,7 @@ Copy the Maya scripts from `Arnold-DomemasterStereo-src\install\maya\scripts` to
 Copy the Maya shelf file from `Arnold-DomemasterStereo-src\install\maya\shelf` to your user account's Maya shelves folder.
 
 **Step 5.**
-Copy the Maya icons from `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
+Copy the Maya icons from the `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
 
 **Step 6.**
 Edit your `.bash_profile` to include Arnold's env vars and path:
@@ -120,7 +120,7 @@ Copy the Maya scripts from `Arnold-DomemasterStereo-src\install\maya\scripts` to
 Copy the Maya shelf file from `Arnold-DomemasterStereo-src\install\maya\shelf` to your user account's Maya shelves folder.
 
 **Step 5.**
-Copy the Maya icons from `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
+Copy the Maya icons from the `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
 
 **Step 6.**
 Edit your .bash_profile to include Arnold's env vars and path:
