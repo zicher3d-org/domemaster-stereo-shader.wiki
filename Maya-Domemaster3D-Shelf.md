@@ -41,7 +41,7 @@ The **`DomeAFL_WxH`** tool creates a 2D fulldome camera with the `domeAFL_WxH` l
 
 The **LatLong** tool creates a latlong / equirectangular / spherical camera with the `latlong_lens` shader applied.
 
-## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-latlong_stereo.png) LatLong3D Button ##
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-latlong_stereo.png) LatLong3D Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-LatLong_Stereo) ##
 The **LatLong Stereo** tool creates a stereoscopic latlong / equirectangular / spherical camera with the `LatLong_Stereo` shader applied.
 
 ## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-color-material.png) Color Material Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials) ##
