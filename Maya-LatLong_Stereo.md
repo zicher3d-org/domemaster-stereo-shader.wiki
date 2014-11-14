@@ -1,0 +1,34 @@
+The **LatLong Stereo Shader** shader is a stereoscopic spherical/equirectagular/latlong shader that can be used to create immersive stereoscopic renderings of your scene. You can control which camera view is rendered with the **Camera** control set to render either **Left** or **Right** view. 
+
+If you set the camera mode to **Center** you can render an optimized 2D `LatLong Shader` style image.
+
+# LatLong Stereo Shader Controls #
+
+**Field of View Vertical**: Controls the vertical FOV angle (in degrees) of the rendered Latitude/Longitude image.
+
+**Field of View Horizontal**: Controls the horizontal FOV angle (in degrees) of the rendered Latitude/Longitude image.
+
+**Flip X**: Flips the view horizontally
+
+**Flip Y**: Flips the view vertically
+
+**Camera**: Choices are **Center**/**Left**/**Right**. Selects the camera to use for rendering. **Center** skips 90% of the calculations and gives you a highly optimized standard latlong image.
+
+**Zero Parallax Distance** (focus plane): This is the distance at which the camera's line of sight converges.
+
+**Camera Separation**: The initial separation of the left and right cameras.
+
+**Separation Multiplier**: A value between 0-1 that multiples the **Camera Separation**. This attribute is meant to be used with a grayscale texture mapped to the screen space. It's used to control the amount of 3D effect, and eliminate it where desired.
+
+**Zenith Mode**: This attribute allows you to adjust the `LatLong Stereo` lens shader to work with either a horizontal orientation (Zenith Mode OFF), or an upwards / vertical orientation (Zenith Mode ON) that lines up with the upright view orientation of the `DomeAFL FOV` / `Domemaster Stereo Shader` shaders.
+
+# Screen Space Texture Maps #
+
+You can control the stereoscopic effect seen in the LatLong Stereo shader with the help of a texture maps. The `LatLong Stereo` shader's **Separation Multiplier** attribute supports control texture mapping that is applied using screen space coordinates. 
+
+
+To get you started there is a collection of pre-made control texture maps for the Domemaster3D shaders in the following folder:  
+
+`C:\Program Files\Domemaster3D\sourceimages`
+
+You can also create your own control map images if you want to precisely control the stereoscopic effect across your scene and sculpt the stereo depth in your renderings.
