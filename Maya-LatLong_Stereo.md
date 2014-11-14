@@ -4,6 +4,8 @@ If you set the camera mode to **Center** you can render an optimized 2D `LatLong
 
 # LatLong Stereo Shader Controls #
 
+![Maya LatLong_Stereo Shader GUI](http://www.andrewhazelden.com/projects/domemaster3D/wiki/latlong_stereo/maya_latlong_stereo_attribute_editor.png)
+
 **Field of View Vertical**: Controls the vertical FOV angle (in degrees) of the rendered Latitude/Longitude image.
 
 **Field of View Horizontal**: Controls the horizontal FOV angle (in degrees) of the rendered Latitude/Longitude image.
