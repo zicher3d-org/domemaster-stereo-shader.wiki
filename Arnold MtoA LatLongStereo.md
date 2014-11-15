@@ -39,5 +39,7 @@ To change the LatLongStereo attributes, select the camera in your scene. Open th
 
 ## Screen Space Texture Maps ##
 
-You can control the stereoscopic effect seen in the LatLongStereo and DomemasterStereo shaders with the help of control texture maps. The `LatLong Stereo` shader's **Separation Multiplier**, and the `Domemaster Stereo Shader` shader's **Separation Multiplier**, **Turn Multiplier**, **Head Tilt** attributes support control texture mapping. The images have to be applied using screen space coordinates.
+You can control the stereoscopic effect seen in the LatLongStereo and DomemasterStereo shaders with the help of control texture maps. 
+
+The `LatLong Stereo` shader's **Separation Multiplier** attribute supports control texture mapping. The image has to be applied using screen space coordinates.
 
