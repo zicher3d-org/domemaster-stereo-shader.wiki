@@ -9,7 +9,7 @@
 
 The Maya version of the Domemaster3D shader includes a custom shelf with 32 tools that help automate the fulldome production process, and features a matching Domemaster3D Menu system.
 
-![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.6a5-shelf.png)
+![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster-v1.6-alpha7-shelf.png)
 
 # Domemaster3D Shelf Tools #
 
@@ -85,6 +85,10 @@ The **Galaxy Creator** tool creates dynamic particle based galaxies.
 ## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-dometext.png) DomeText Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeText) ##
 
 The **DomeText** tool creates raster titles and scrolling credits that can be used in a fulldome 2D or fulldome stereo production setting. This tool uses ImageMagick to render the title graphics using fonts installed in your system.
+
+## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-crossbounce.png) CrossBounce Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/CrossBounce-Simulation) ##
+
+Simulate the effect of "crossbounce" light pollution that happens when imagery is projected across a hemispherical fulldome theatre screen.
 
 ## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-domeviewer.png) DomeViewer Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/DomeViewer#domeviewer-for-maya-introduction) ##
 
