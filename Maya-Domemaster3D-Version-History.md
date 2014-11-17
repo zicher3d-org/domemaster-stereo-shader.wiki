@@ -2,6 +2,25 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+
+## Version 1.6 Alpha 7 - Released November 16, 2014 ##
+
+3DS Max/Maya
+  Updated the LatLong_Stereo.mi file to have the default camera separation value of 6.5 cm.
+  
+  Updated the DomeAFL_FOV_Stereo source code to optimize rendering performance by reusing common cos/sin calculations when possible.
+  
+Maya
+  Added a new fulldome crossbounce module that simulates the effect of "crossbounce" light pollution that happens when imagery is projected across a hemispherical fulldome theatre screen.
+  
+  Updated the LatLongStereoRig.py script to load the control map image using the DOMEMASTER3D_SOURCEIMAGES_DIR value defined in your maya.env file.
+
+  Added a python function to get the Domemaster3D AttrPresets folder path:
+    import domeMaterial as domeMaterial
+    reload(domeMaterial)
+    domeMaterial.getDomePresetsPath('remapColor/ldr_to_hdr_boost_10x.mel')
+    
+
 ## Version 1.6 Alpha 6 - Released October 28, 2014 ##
 
 Updated the Windows x64 Visual Studios makefile for the DomeAFL_FOV_Stereo.dll shader & recompiled the library. This fixed a linking issue that effected the bundling of the compiled domeAFL_FOV.obj, domeAFL_WxH.obj, and rob_lookup_background.obj files in the DomeAFL_FOV_Stereo.dll library.
