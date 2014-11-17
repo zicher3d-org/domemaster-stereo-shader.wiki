@@ -10,11 +10,11 @@ On the left is an original 180 degree angular fisheye "Domemaster" image. A Dome
 
 In the middle is a CrossBounce tool simulated image of the light pollution that happens from projected light bouncing across from the sides of the curved theater screen.
 
-On the right is a Photoshop composite image that adds the crossbounce light pollution rendering on top of the original Domemaster frame. The right image shows a worst-cast scenario of what your imagery will look like after it is projected in a fulldome theater. As long as fulldome theaters are using video projectors to display imagery on a hemispherical screen there will be some amount of crossbounce light pollution present.
+On the right is a Photoshop composite image that adds the crossbounce light pollution rendering on top of the original Domemaster frame. The right image shows a worst-case scenario of what your imagery will look like after it is projected in a fulldome theater. As long as fulldome theaters are using video projectors to display imagery on a hemispherical screen there will be some amount of crossbounce light pollution present.
 
 ## What are the CrossBounce tool's limitations? ##
 
-This is the first version of the CrossBounce tool. You can use it to help simulate the light pollution contribution that will be present in your "final" theatrically projected fulldome imagery using either mental ray **Final Gathering** or the mental ray IBL node's **Environment Lighting** system.
+This is the first version of the CrossBounce tool. You can use it to help simulate the light pollution contribution that will be present in your "final" theatrically projected fulldome imagery. You have to light transport simulation options at this point - you can select either mental ray **Final Gathering** or the mental ray IBL node's **Environment Lighting** system in the Maya Render Settings window.
 
 In the future I hope to add more options to the CrossBounce Simulation Tool so it would be possible to render the contribution of the light bouncing from the floor, walls, and seating areas of the fulldome theater into the computed simulation along with screen gain, and dome tilt options.
 
@@ -30,11 +30,11 @@ Right now I need access to photos or panoramas of your fulldome theater environm
 **Step 1.** Download and install the Domemaster3D shader (version 1.6 alpha 7 or higher):  
 [https://github.com/zicher3d-org/domemaster-stereo-shader](https://github.com/zicher3d-org/domemaster-stereo-shader)
 
-**Step 2.** Click the "xB" CrossBounce icon in the Maya Domemaster3D shelf.
+**Step 2.** Start Maya and click the "xB" CrossBounce icon in the Domemaster3D shelf.
 
 ![Crossbounce Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/crossbounce-tool-icon.png)
 
-**Step 4.** When the script starts you will be asked if you want to add a circular alpha mask to the fulldome imagery you are loading. This will matte out any writing or captions that might exist around the perimeter of a domemaster frame. 
+**Step 4.** When the script starts you will be asked if you want to add a circular alpha mask shading network to the fulldome imagery you are loading. This will matte out any writing or captions that might exist around the perimeter of a domemaster frame. 
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/circular-alpha-mask.png)
 
@@ -45,24 +45,25 @@ The default image shows a fulldome ocean at sunset and is stored in the Domemast
 
 ![Sample Fulldome Frame](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/crossbounce-render-view.png)
 
+When the CrossBounce script finishes running, the newly created fulldome domeAFL_FOV camera is snapshoted automatically as the current render view camera. This means the first time you hit render in the render view window you will be looking through the correct camera.
 
-When the script finishes running, the newly created fulldome domeAFL_FOV camera is snapshoted automatically as the current render view camera. This means the first time you hit render in the render view you will be looking through the correct camera.
+The Domemaster3D shader's FulldomeIBL tool is used by the CrossBounce script to set up the domemaster formatted image sequence loading attributes. A remapColor low dynamic range to high dynamic range image conversion preset is used to enhance the IBL based light simulation from the sample "8-bit per channel" fulldome_2K.jpg image. If you are using EXR footage you should adjust the remapColor settings to compensate for the real high dynamic range lighting data present in your source images.
 
-The Domemaster3D shader's FulldomeIBL tool is used by the CrossBounce script to set up the domemaster formatted image sequence loading attributes. A remapColor low dynamic range to high dynamic range image conversion preset is used to enhance the IBL based light simulation from the sample fulldome_2K.jpg image. If you are using EXR footage you should adjust the remapColor settings to compensate for the real high dynamic range lighting data present in your source images.
-
-**Step 5.** After you run the crossbounce simulation shelf tool, you can link in your own still fulldome images, or image sequences by opening the Hypershade's **Textures Tab** and updating the texture map loaded by the mentalrayTexture node named `dome_map_mentalrayTexture1`. 
+**Step 5.** After you run the CrossBounce simulation shelf tool, you can link in your own still fulldome images, or image sequences by opening the Hypershade's **Textures Tab** and updating the texture map loaded by the mentalrayTexture node named `dome_map_mentalrayTexture1`. 
 
 ![Relink the texture map in the Hypershade Window](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/relink-the-mentalray-texture-node.png)
 
 Since the CrossBounce script uses the [FulldomeIBL tool from the Domemaster3D Shader](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-FulldomeIBL) to handle loading the media, you should render image sequences using single frame sized render job packets in your render farm software. This will tell mental ray to update the image sequence texture on each frame of the animation.
 
-**Note**: The mentalrayTexture node uses the Extra Attributes section in the Attribute Eduitor window to control the [image sequence loading options](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mentalrayTexture-Image-Sequences).
+**Note**: The mentalrayTexture node uses the Extra Attributes section in the Attribute Editor window to control the [image sequence loading options](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mentalrayTexture-Image-Sequences).
 
 ![mentalrayTexture Extra Attributes](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/mentalraytexture-extra-attributes.png)
 
 **Step 6.** If you click the "render" clapboard icon in the Render View you will see mental ray start to generate a simulated crossbounce light pollution image. This rendered image shows only the diffuse scattered light in the dome theater and doesn't composite the crossbounce light data back into the original domemaster plate footage.
 
 ![CrossBounce Light Simulation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/finished-crossbounce-sim.png)
+
+**Developer's Note:** You may have to enable the Flip Y option in the domeAFL_FOV lens shader if the orientation of the final crossbounce lightmap output looks incorrect. This step will probably be integrated into the next CrossBounce shader version after more fulldome testing is done and the results are verified in Maya 2012 - Maya 2015.
 
 **Tip:** If you want a quick way to save the original Maya **Render View** rendered image you rendered in step 5. you can look in your current project's **images** directory and open up the "tmp" folder. A fast way to open the current Maya project's images directory is with the help of the Domemaster3D shelf's "IMG" button.
 
