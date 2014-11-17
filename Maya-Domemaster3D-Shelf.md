@@ -158,7 +158,7 @@ The **Version Info** tool shows the current version number for the Domemaster St
 
 The same tools that are in the Domemaster3D shelf are also accessible as menu items. To access the Domemaster3D Menu you need to be in the Rendering Menu Set.
 
-![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.5.0.1-menu-features.png)
+![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.6-alpha7-menu-features.png)
 
 If you want to add the Domemaster3D menu items to your own custom shelves, it is possible to use the "Control + Shift + Menu Item Click" technique. The selected menu item will then appear in the current shelf tab and have the correct icon applied for the specific tool.
 
