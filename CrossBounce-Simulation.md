@@ -65,7 +65,7 @@ Since the CrossBounce script uses the [FulldomeIBL tool from the Domemaster3D Sh
 
 **Developer's Note:** You may have to enable the Flip Y option in the domeAFL_FOV lens shader if the orientation of the final crossbounce lightmap output looks incorrect. This step will probably be integrated into the next CrossBounce shader version after more fulldome testing is done and the results are verified in Maya 2012 - Maya 2015.
 
-**Tip:** If you want a quick way to save the original Maya **Render View** rendered image you rendered in step 5. you can look in your current project's **images** directory and open up the "tmp" folder. A fast way to open the current Maya project's images directory is with the help of the Domemaster3D shelf's "IMG" button.
+**Tip:** If you want a quick way to save the original Maya **Render View** rendered image you rendered in step 5 you can look in your current project's **images** directory and open up the "tmp" folder. A fast way to open the current Maya project's images directory is with the help of the Domemaster3D shelf's "IMG" button.
 
 ![Domemaster3D IMG Folder Button](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/domemaster3d-shelf-img-directory.png)
 
