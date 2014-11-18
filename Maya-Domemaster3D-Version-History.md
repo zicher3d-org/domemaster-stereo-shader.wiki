@@ -16,9 +16,10 @@ Maya
   Updated the LatLongStereoRig.py script to load the control map image using the DOMEMASTER3D_SOURCEIMAGES_DIR value defined in your maya.env file.
 
   Added a python function to get the Domemaster3D AttrPresets folder path:
-    import domeMaterial as domeMaterial
-    reload(domeMaterial)
-    domeMaterial.getDomePresetsPath('remapColor/ldr_to_hdr_boost_10x.mel')
+
+    import domeMaterial as domeMaterial  
+    reload(domeMaterial)  
+    domeMaterial.getDomePresetsPath('remapColor/ldr_to_hdr_boost_10x.mel')  
     
 
 ## Version 1.6 Alpha 6 - Released October 28, 2014 ##
