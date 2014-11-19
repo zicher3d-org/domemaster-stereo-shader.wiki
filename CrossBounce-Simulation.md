@@ -4,11 +4,11 @@ The CrossBounce light simulation tool creates a Maya scene that uses Mental Ray 
 
 The following illustration should help explain the crossbounce light problem to anyone who is new to the fulldome theater projection environment.
 
-![Crossbounce Light Simulation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/crossbounce-example.png)
+![Crossbounce Light Simulation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/crossbounce-comparison.png)
 
 On the left is an original 180 degree angular fisheye "Domemaster" image. A Domemaster frame is the most common format used by fulldome show producers when they prepare graphics and animations that will be displayed in a fulldome theater or a digital planetarium. 
 
-In the middle is a CrossBounce tool simulated image of the light pollution that happens from projected light bouncing across from the sides of the curved theater screen.
+In the middle is a CrossBounce tool simulated image of the light pollution that happens from projected light bouncing across from the sides of the curved theater screen. This crossbounce light increases the ambient illumination in the scene and robs a fulldome image of it's contrast.
 
 On the right is a Photoshop composite image that adds the crossbounce light pollution rendering on top of the original Domemaster frame. The right image shows a worst-case scenario of what your imagery will look like after it is projected in a fulldome theater. As long as fulldome theaters are using video projectors to display imagery on a hemispherical screen there will be some amount of crossbounce light pollution present.
 
@@ -36,7 +36,7 @@ Right now I need access to photos or panoramas of your fulldome theater environm
 
 **Step 4.** When the script starts you will be asked if you want to add a circular alpha mask shading network to the fulldome imagery you are loading. This will matte out any writing or captions that might exist around the perimeter of a domemaster frame. 
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/circular-alpha-mask.png)
+![FuldomeIBL Creation Dialog](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/circular-alpha-mask.png)
 
 Choosing "Yes" or "No" in the Fulldome IBL Creation dialog is fine if you are simply using the sample image. The fulldome_2K.jpg image is used as the starting source texture for the FulldomeIBL sim and it is also loaded for reference as a "kept image" in the Maya render view window.
 
@@ -61,9 +61,9 @@ Since the CrossBounce script uses the [FulldomeIBL tool from the Domemaster3D Sh
 
 **Step 6.** If you click the "render" clapboard icon in the Render View you will see mental ray start to generate a simulated crossbounce light pollution image. This rendered image shows only the diffuse scattered light in the dome theater and doesn't composite the crossbounce light data back into the original domemaster plate footage.
 
-![CrossBounce Light Simulation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/finished-crossbounce-sim.png)
+![CrossBounce Light Simulation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/finished-crossbounce-sim-render.png)
 
-**Developer's Note:** You may have to enable the Flip Y option in the domeAFL_FOV lens shader if the orientation of the final crossbounce lightmap output looks incorrect. This step will probably be integrated into the next CrossBounce shader version after more fulldome testing is done and the results are verified in Maya 2012 - Maya 2015.
+**Developer's Note:** You will have to enable the Flip Y option in the domeAFL_FOV lens shader to correct the orientation of the final crossbounce lightmap output. This step will be integrated into the next CrossBounce shader version after more fulldome testing is done and the results are verified in Maya 2012 - Maya 2015.
 
 **Tip:** If you want a quick way to save the original Maya **Render View** rendered image you rendered in step 5 you can look in your current project's **images** directory and open up the "tmp" folder. A fast way to open the current Maya project's images directory is with the help of the Domemaster3D shelf's "IMG" button.
 
@@ -76,7 +76,11 @@ Since the CrossBounce script uses the [FulldomeIBL tool from the Domemaster3D Sh
 
 It is quite surprising when you compare the difference between the raw domemaster footage and a fulldome frame with light pollution added. In Photoshop you can vary the amount of light pollution visible by adjusting the opacity of the CrossBounce image layer.
 
-**Bonus Step.** If you want to integrate the CrossBounce tool into your own pipeline scripts and tools you can access it from python using the following code:  
+## Bonus Tips ##
+
+### Python Scripting ###
+
+If you want to integrate the CrossBounce tool into your own pipeline scripts and tools you can access it from python using the following code:  
 
     import domeCamera
     reload(domeCamera)
@@ -89,3 +93,9 @@ It is quite surprising when you compare the difference between the raw domemaste
 If you want to adjust the default settings used in the CrossBounce simulation, you can find the domeCrossbounce.py script on your hard drive at:
 
 	C:\Program Files\Domemaster3D\maya\common\scripts\domeCrossBounce.py
+
+### Maya 2015 Light Emission ###
+
+Maya 2015 has an improved light emission mode in the mentay ray IBL shape node. This system can sometimes create a cleaner and more accurate CrossBounce Simulation output than Final Gathering if there are small lights in the scene that provide a majority of the illumination.
+
+![Mental Ray Light Emission](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/mentalray-2015-light-emission.png)
