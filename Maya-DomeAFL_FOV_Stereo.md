@@ -66,13 +66,13 @@ This control can be used to compensate for a tilted theater screen. If your thea
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_cameras_separation.png)
 
-This controls the stereo base of the stereo camera rig and is measured in scene units. Since a typical Maya scene is set to use centimeters the camera separation is set to 6 cm.
+This controls the stereo base of the stereo camera rig and is measured in scene units. Since a typical Maya scene is set to use centimeters the camera separation is set to 6.5 cm.
 
 If you are working in a scene that has a large scale, or a scene with a small scale, you can freely change the dome radius, and camera separation values to match the world size and keep the stereoscopic effect comfortable on the eyes. However, when you are tuning the camera separation value and the dome radius values, you should keep a basic ratio between the two controls.
 
-The default settings have a 60:1 ratio where the dome radius is set to 360 cm, and the camera separation is set to 6 cm. This would represent the scale of a 22 foot dome. If you wanted to have the same 60:1 ratio on a much smaller Maya scene you could set the dome radius to 3.6 and the camera separation to 0.06 units.
+The default settings have a 55:1 ratio where the dome radius is set to 360 cm, and the camera separation is set to 6.5 cm. This would represent the scale of a 22 foot dome. If you wanted to have the same 55:1 ratio on a much smaller Maya scene you could set the dome radius to 3.6 and the camera separation to 0.065 units.
 
-Some artists prefer to use a higher ratio value 120:1 with a dome radius of 720 cm with a camera separation of 6 cm. This would represent the scale of a 47 foot planetarium dome.
+Some artists prefer to use a higher ratio value 110:1 with a dome radius of 720 cm with a camera separation of 6.5 cm. This would represent the scale of a 47 foot planetarium dome.
 
 Fulldome artist Aaron Bradbury [http://www.luniere.com/](http://www.luniere.com/ "http://www.luniere.com/") has suggested a ratio of approximately 154:1 gives a near ideal fulldome stereo result (with a 0.372 degree maximum separation on the rendered image). This would equate to a dome radius of 1000, and a camera separation of 6.5 cm.
 
