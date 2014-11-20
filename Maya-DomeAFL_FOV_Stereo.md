@@ -74,7 +74,7 @@ The default settings have a 60:1 ratio where the dome radius is set to 360 cm, a
 
 Some artists prefer to use a higher ratio value 120:1 with a dome radius of 720 cm with a camera separation of 6 cm. This would represent the scale of a 47 foot planetarium dome.
 
-Fulldome artist Aaron Bradbury [http://www.luniere.com/](http://www.luniere.com/ "http://www.luniere.com/") has suggested a ratio of approximately 154:1 gives a near ideal fulldome stereo result (with a 0.372 degree maximum separation on the rendered image). This would equate to a dome radius of 924, and a camera separation of 6 cm.
+Fulldome artist Aaron Bradbury [http://www.luniere.com/](http://www.luniere.com/ "http://www.luniere.com/") has suggested a ratio of approximately 154:1 gives a near ideal fulldome stereo result (with a 0.372 degree maximum separation on the rendered image). This would equate to a dome radius of 1000, and a camera separation of 6.5 cm.
 
 ### Dome Tilt Compensation ###
 
