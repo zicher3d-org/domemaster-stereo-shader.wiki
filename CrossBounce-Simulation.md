@@ -109,3 +109,9 @@ If you want to adjust the default settings used in the CrossBounce simulation, y
 Maya 2015 has an improved light emission mode in the mentay ray IBL shape node. This system can sometimes create a cleaner and more accurate CrossBounce Simulation output than Final Gathering if there are small lights in the scene that provide a majority of the illumination.
 
 ![Mental Ray Light Emission](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/mentalray-2015-light-emission.png)
+
+If you want to explore the Light Emission feature you need to disable final gathering so you don't have two lighting systems active at the same time. 
+
+Using the light emission feature also means you need to typically adjust the remapColor node named `dome_remapColor` in the Hypershade. This is a required step if the CrossBounce rendering looks totally washed out in the render view with Light Emission active. You can try one of the other RemapColor node attribute presets that is used to perform the low dynamic range to high dynamic range conversion.
+
+The Wiki page on [Maya Domemaster3D presets has a topic called remapColor](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Presets#remapcolor) that discusses this in more detail.
