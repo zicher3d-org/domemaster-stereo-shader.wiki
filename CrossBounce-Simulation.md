@@ -70,15 +70,17 @@ Since the CrossBounce script uses the [FulldomeIBL tool from the Domemaster3D Sh
 ![Domemaster3D IMG Folder Button](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/domemaster3d-shelf-img-directory.png)
 
 
-**Step 7.** If you save the rendered frame to your desktop you can composite it over the original image named `C:\Program Files\Domemaster3D\sourceimages\fulldome_2K.jpg` in Photoshop or After Effects by using the **Linear Dodge / Add** transfer mode. 
+**Step 7.** If you save the rendered frame to your desktop you can composite it over the original image named `C:\Program Files\Domemaster3D\sourceimages\fulldome_2K.jpg` in Photoshop or After Effects by using the  `Linear Dodge (ADD)` transfer mode. 
 
-## Photoshop Crossbounce Compositing ##
+## Photoshop CrossBounce Compositing ##
 
 Start by loading the fulldome "background plate" footage in Photoshop. Save this document as a new .psd image so the layers will remain editable in the future.
 
-Then open the CrossBounce rendered lightmap image in Photoshop and scale it to the same size as your original domemaster formatted imagery. Paste the CrossBounce image into the same file as your background plate. To keep the Photoshop document organized, rename the CrossBounce Layer to have a name like "CrossBounce".
+Then open the CrossBounce rendered lightmap image in Photoshop and scale it to the same size as your original domemaster formatted imagery. 
 
-Set the CrossBounce layer to be the topmost layer in the Photoshop document and set the layer transfer mode to `Linear Dodge / ADD` in the layer palette. You can adjust the CrossBounce Layer opacity to see the effect of a stronger / weaker amount of light pollution.
+Paste the CrossBounce image into the same file as your background plate. To keep the Photoshop document organized, rename the CrossBounce layer to have a name like "CrossBounce".
+
+Set the CrossBounce layer to be the topmost layer in the Photoshop document and set the layer transfer mode to `Linear Dodge (ADD)` in the layer palette. You can adjust the CrossBounce layer opacity to see the effect of a stronger / weaker amount of light pollution.
 
 ![Photoshop CrossBounce Layer Compositing](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/photoshop-crossbounce-add-transfer-mode.png)
 
