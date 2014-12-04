@@ -41,4 +41,4 @@ If you are experience a texturing artifact in your renderings that looks like a 
 
 For more details on the mental ray texturing artifact that effects 360 degree lens shaders check out the wiki topic [Creating domeAFL Optimized Surface Materials](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials).
 
-There are three Domemaster3D shelf tools named `color material`, `color + bump material`, and `color image sequence material" that makes it easier to start creating mental ray shading networks that use a mentalrayTexture node.
+There are three Domemaster3D shelf tools named `color material`, `color + bump material`, and `color image sequence material` that makes it easier to start creating mental ray shading networks that use a mentalrayTexture node.
