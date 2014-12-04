@@ -34,3 +34,11 @@ To get you started there is a collection of pre-made control texture maps for th
 `C:\Program Files\Domemaster3D\sourceimages`
 
 You can also create your own control map images if you want to precisely control the stereoscopic effect across your scene and sculpt the stereo depth in your renderings.
+
+# Fixing Texture Artifacts #
+
+If you are experience a texturing artifact in your renderings that looks like a blurry streak that runs through a surface material it is caused by mental ray texture sampling issues on Maya native file texture nodes. A solution to this problem is to switch to using a native `mentalrayTexture` node to apply textures to your surface materials. 
+
+For more details on the mental ray texturing artifact that effects 360 degree lens shaders check out the wiki topic [Creating domeAFL Optimized Surface Materials](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials).
+
+There are three Domemaster3D shelf tools named `color material`, `color + bump material`, and `color image sequence material" that makes it easier to start creating mental ray shading networks that use a mentalrayTexture node.
