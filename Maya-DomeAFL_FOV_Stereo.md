@@ -207,3 +207,11 @@ Since the viewport lacks raytracing support we can't see an exact match of the d
 Even with this limitation in place the viewport is still extremely useful because it can save you making countless fulldome renders trying to fine tune the dome radius (zero parallax zone) and the camera separation values. If the hardware viewport version of the scene feels comfortable on the eyes, the raytraced fulldome version shouldn't cause eye strain either.
 
 We can use the hemispherical preview shape in shaded mode to "cut through" the scene in the viewport and check what objects have negative vs positive parallax. What this means is objects "inside" the hemispherical shape will appear to come off the theater screen towards the audience, and objects outside the hemispherical shape will appear to exist beyond the walls of the fulldome theater.
+
+# Fixing Texture Artifacts #
+
+If you are experience a texturing artifact in your renderings that looks like a blurry streak that runs through a surface material it is caused by mental ray texture sampling issues on Maya native file texture nodes. A solution to this problem is to switch to using a native `mentalrayTexture` node to apply textures to your surface materials. 
+
+For more details on the mental ray texturing artifact that effects 360 degree lens shaders check out the wiki topic [Creating domeAFL Optimized Surface Materials](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials).
+
+There are three Domemaster3D shelf tools named `color material`, `color + bump material`, and `color image sequence material` that make it easier to start creating mental ray shading networks that use a mentalrayTexture node.
