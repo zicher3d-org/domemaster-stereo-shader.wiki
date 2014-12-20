@@ -27,6 +27,16 @@ The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader wit
 
 ![Domemaster3D Installer - Maya Options](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/domemaster-installer2.png)
 
+## Windows VC++ Runtime Library ##
+
+The Domemaster3D v1.6 release for Windows has been compiled with Visual Studio 2012. If your system doesn't have the Visual Studio 2012 (VC++ 11.0) x64 Redistributable Package installed you can download it here:
+[http://www.microsoft.com/en-us/download/details.aspx?id=30679](http://www.microsoft.com/en-us/download/details.aspx?id=30679)
+
+## Mac OS X Compatibility ##
+The minimum Mac OS X version required to run the compiled versions of the Domemaster3D mental ray shaders is now Mac OS X 10.8 due to the version of Xcode used to compile the current .dylib library files. 
+
+If you need support for older versions of Mac OS X, you can compile the shaders locally on a legacy Mac OS X system using the included Makefiles and the shaders will run on systems as old as Mac OS X 10.6.
+
 ## Installer Software ##
 
 The Domemaster3D installer software was created with the assistance of [Bitrock InstallBuilder's](http://installbuilder.bitrock.com/) open source developer program.
