@@ -6,6 +6,7 @@
    *  [Mac OS X 10.8 and 10.9 Tip](#mac-os-x-108-and-109-tip)
    *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Environment File](#maya-environment-file)
+   *  [Moving the Installation Directory](#moving-the-installation-directory)
    *  [Render Farm Note](#render-farm-note)
    *  [Manual Install for Maya 2010 to 2015 on Linux](#manual-install-for-maya-2010-to-2015-on-linux)
    *  [Manual Install for Maya 2011 to 2015 x64 on Mac OS X](#manual-install-for-maya-2011-to-2015-x64-on-mac-os-x)
@@ -102,7 +103,6 @@ As an example, here is the contents of the Domemaster3D Maya.env file that is in
     MI_LIBRARY_PATH=%DOMEMASTER3D_MAYA_DIR%\shaders
 
     // ---------------------------------------------------------------------
-
     
 If you accidentally delete the Maya.env file there is a backup copy stored in the Domemaster3D folder.
 
@@ -122,6 +122,16 @@ The backup Maya.env files are named:
 - Maya.env.win
 - Maya.env.osx
 - Maya.env.linux 
+
+## Moving the Installation Directory ##
+
+If you want to install the Domemaster3D shaders to a different location on your system like a network drive, to your personal user account's documents folder, or run it of a USB memory stick you can change the `DOMEMASTER3D_DIR` location referred to in the Maya.env file. 
+
+As an example, enabling the following line (and copying the Domemaster3D files to the corresponding folder) will allow you to run the Domemaster3D shaders from inside a non-administrative user account:
+
+    DOMEMASTER3D_DIR=%USERPROFILE%\Documents\Domemaster3D
+
+This is useful if you want to run the shaders on a school lab computer where you might not have administrative privileges to install the Domemaster3D supporting files into the Program Files folder.
 
 ## Render Farm Note ##
 If you are running a commercial render farm service that offers Domemaster3D rendering for Maya, 3DS Max, or XSI, contact Andrew Hazelden ( andrew@andrewhazelden.com) and he will include you on the public list of Domemaster3D enabled render farms.
