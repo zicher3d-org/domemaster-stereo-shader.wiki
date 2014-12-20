@@ -1,4 +1,4 @@
-The CrossBounce light simulation tool creates a Maya scene that uses Mental Ray Final Gather or IBL Light Emission to compute hemispherical light pollution. This tool is designed to help a fulldome show producer understand and correct their pre-rendered Domemaster media so they can compensate for the real-world effects of light scattering across the curved screen in a fulldome theater space.
+The CrossBounce light simulation tool creates a Maya scene that uses Mental Ray Final Gather or IBL Light Emission to compute hemispherical light pollution. This tool is designed to help a fulldome show producer understand and correct their pre-rendered domemaster formatted media so they can compensate for the real-world effects of light scattering across the curved screen in a fulldome theater space.
 
 ## What does Crossbounce Light Pollution Look Like? ##
 
