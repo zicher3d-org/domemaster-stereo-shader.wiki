@@ -6,11 +6,11 @@ The following illustration should help explain the crossbounce light problem to 
 
 ![Crossbounce Light Simulation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/crossbounce-comparison.png)
 
-On the left is an original 180 degree angular fisheye "Domemaster" image. A Domemaster frame is the most common format used by fulldome show producers when they prepare graphics and animations that will be displayed in a fulldome theater or a digital planetarium. 
+On the left is an original 180 degree angular fisheye "domemaster" image. A domemaster frame is the most common format used by fulldome show producers when they prepare graphics and animations that will be displayed in a fulldome theater or a digital planetarium. 
 
 In the middle is a CrossBounce tool simulated image of the light pollution that happens from projected light bouncing across from the sides of the curved theater screen. This crossbounce light increases the ambient illumination in the scene and robs a fulldome image of it's contrast.
 
-On the right is a Photoshop composite image that adds the crossbounce light pollution rendering on top of the original Domemaster frame. The right image shows a worst-case scenario of what your imagery will look like after it is projected in a fulldome theater. As long as fulldome theaters are using video projectors to display imagery on a hemispherical screen there will be some amount of crossbounce light pollution present.
+On the right is a Photoshop composite image that adds the crossbounce light pollution rendering on top of the original domemaster frame. The right image shows a worst-case scenario of what your imagery will look like after it is projected in a fulldome theater. As long as fulldome theaters are using video projectors to display imagery on a hemispherical screen there will be some amount of crossbounce light pollution present.
 
 ## What are the CrossBounce tool's limitations? ##
 
