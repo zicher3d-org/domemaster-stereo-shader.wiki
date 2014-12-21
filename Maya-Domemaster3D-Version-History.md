@@ -2,9 +2,21 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.6 Alpha 9 - Released December 20, 2014 ##
+
+### 3DS Max ###
+  Updated the `domeAFL_FOV_Stereo` and `LatLong_Stereo` mental ray include files to allow for a smaller minimum zero parallax distance of 0.001 to allow for smaller camera scales.
+
+### Maya ###
+  Added a new ramp attrPreset for latlong_Stereo shader users. The `LatLongStereoSeparation` ramp preset is a vertical gradient that is a parametric version of the latlong separation map texture that is designed to be used in conjunction with the "screen space" DomeRamp shelf button.
+  
+  Updated the AE template file for the `domeAFL_FOV_Stereo` and `LatLong_Stereo` shaders so the Camera Separation control is placed next to the Dome Radius / Zero Parallax Distance controls.
+  
+  Updated the `domeAFL_FOV_Stereo` and `LatLong_Stereo` mental ray include files and the Maya AE template files to allow for a smaller minimum Dome Radius / Zero Parallax Distance of 0.001 to allow for smaller camera scales.
+
 ## Version 1.6 Alpha 8 - Released December 4, 2014 ##
 
-Maya
+### Maya ### 
   Updated the DomeViewer tool's `angular360_mesh.ma` model to correct for a horizontal flipping  
 
   Updated the DomeViewer tool's `latlongSphere_mesh.ma` model to correct for a Maya 2012 .fc attribute loading error.  
@@ -13,12 +25,12 @@ Maya
 
 ## Version 1.6 Alpha 7 - Released November 16, 2014 ##
 
-3DS Max/Maya
+### 3DS Max/Maya ###
   Updated the LatLong_Stereo.mi file to have the default camera separation value of 6.5 cm.
   
   Updated the DomeAFL_FOV_Stereo source code to optimize rendering performance by reusing common cos/sin calculations when possible.
   
-Maya
+### Maya ###
   Added a new fulldome crossbounce module that simulates the effect of "crossbounce" light pollution that happens when imagery is projected across a hemispherical fulldome theatre screen.
   
   Updated the LatLongStereoRig.py script to load the control map image using the DOMEMASTER3D_SOURCEIMAGES_DIR value defined in your maya.env file.
