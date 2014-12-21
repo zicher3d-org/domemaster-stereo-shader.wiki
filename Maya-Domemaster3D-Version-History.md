@@ -8,7 +8,7 @@ This is the version history for the Maya Domemaster3D shader.
   Updated the `domeAFL_FOV_Stereo` and `LatLong_Stereo` mental ray include files to allow for a smaller minimum zero parallax distance of 0.001 to allow for smaller camera scales.
 
 ### Maya ###
-  Added a new ramp attrPreset for latlong_Stereo shader users. The `LatLongStereoSeparation` ramp preset is a vertical gradient that is a parametric version of the latlong separation map texture that is designed to be used in conjunction with the "screen space" DomeRamp shelf button.
+  Added a new ramp attrPreset for LatLong_Stereo shader users. The `LatLongStereoSeparation` ramp preset is a vertical gradient that is a parametric version of the latlong separation map texture that is designed to be used in conjunction with the "screen space" DomeRamp shelf button.
   
   Updated the AE template file for the `domeAFL_FOV_Stereo` and `LatLong_Stereo` shaders so the Camera Separation control is placed next to the Dome Radius / Zero Parallax Distance controls.
   
