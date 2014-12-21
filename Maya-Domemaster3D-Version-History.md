@@ -5,7 +5,7 @@ This is the version history for the Maya Domemaster3D shader.
 ## Version 1.6 Alpha 9 - Released December 20, 2014 ##
 
 ### 3DS Max ###
-  Updated the `domeAFL_FOV_Stereo` and `LatLong_Stereo` mental ray include files to allow for a smaller minimum zero parallax distance of 0.001 to allow for smaller camera scales.
+  Updated the `domeAFL_FOV_Stereo` and `LatLong_Stereo` mental ray include files to allow for a smaller minimum Dome Radius / Zero Parallax Distance of 0.001 to allow for smaller camera scales.
 
 ### Maya ###
   Added a new ramp attrPreset for LatLong_Stereo shader users. The `LatLongStereoSeparation` ramp preset is a vertical gradient that is a parametric version of the latlong separation map texture that is designed to be used in conjunction with the "screen space" DomeRamp shelf button.
