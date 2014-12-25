@@ -28,7 +28,7 @@ Right now the DomemasterStereo and LatLongStereo shaders are accessible from Vra
 
 ![DomemasterStereo Renderings](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_standalone_domemasterStereo_render.png)
 
-You can upgrade a regular Vray camera (in this case named RenderCamShape) to a DomemasterStereo camera by by pasting the following text in a .vrscene file:
+You can upgrade a regular Vray camera (in this case named RenderCamShape) to a DomemasterStereo camera by finding the camera entry in your Vray .vrscene file and pasting the following text in its place:
 	
 	DomemasterStereo RenderCamShape {
 	  camera=0;
@@ -53,7 +53,7 @@ You can test this code out using the included vray example scene "vray 2 Domemas
 
 ![LatLongStereo Renderings](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_standalone_LatLongStereo_render.png)
 
-You can upgrade a regular Vray camera (in this case named RenderCamShape) to a LatLongStereo camera by by pasting the following text in a .vrscene file:
+You can upgrade a regular Vray camera (in this case named RenderCamShape) to a LatLongStereo camera by finding the camera entry in your Vray .vrscene file and pasting the following text in its place:
 
 	LatLongStereo RenderCamShape {
 	  camera=0;
@@ -93,6 +93,34 @@ For Vray Standalone 2.0 the standard `VRAY_PLUGINS_x64` setting would be:
 `VRAY_PLUGINS_x64`  
 `C:\Program Files\Chaos Group\V-Ray\Standalone for x64\bin\x64\vc101\plugins`
 
+## Vray RT for 3DS Max Shader Installation ##
+
+### Windows 64-bit ###
+
+**Step 1.** Download the [Visual Studio 2012 (VC++ 11.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=30679).
+
+**Step 2.** Copy the .dll files to the Vray RT plugins directory.
+
+`C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin\plugins`
+
+Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
+
+Vray Plugin Files:  
+
+    vray_DomemasterStereo.dll (Not compiled yet)
+    vray_LatLongStereo.dll
+    
+**Step 3.** Edit the Windows environment variables and add an entry for the  `VRAY_PLUGINS_x64` Vray RT plugins path location.
+
+`C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin\plugins`
+
+Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
+
+**Step 4.** Edit the Windows ENV Path and add the VRay RT `Bin` folder to the list.
+
+`;C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin`
+
+Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
 
 ## Verify the Shader is Loaded in Vray ##
 
@@ -139,8 +167,6 @@ If you run the plgparams with the shader name listed you can see the individual 
 	  flip_x: bool = false, Flip X
 	  flip_y: bool = false, Flip Y
 
-
-
 #### plgparams.exe LatLongStereo ####
 
 	Parameters for plugin 'LatLongStereo'
@@ -151,7 +177,7 @@ If you run the plgparams with the shader name listed you can see the individual 
 	  separation: float = 6.5, Camera Separation
 	  zenith_mode: bool = false, Zenith Mode
 	  separation_map: float = 1, Separation Map
-	  head_tilt_map: float = 1, Head Tilt map
+	  head_tilt_map: float = 0.5, Head Tilt map
 	  flip_x: bool = false, Flip X
 	  flip_y: bool = false, Flip Y
 
@@ -383,7 +409,7 @@ At this point a few of the required Vray on Linux shader compiling details are n
 
 ### Version 0.3 - 2014-12-24 ###
 
-- Added Vray 3.0 support for Maya/Standalone
+- Added Vray 3.0 support for Maya/Standalone/Vray RT
 - Added a Vray 3.0 for Max version of the `DomemasterStereo` and `LatLongStereo` source code. The GUI elements still need to be fine tuned and the Visual Studio makefile needs a bit of work to fix a `LibDescription` compiling error.
 
 ## To Do List ##
@@ -408,6 +434,7 @@ At this point a few of the required Vray on Linux shader compiling details are n
     	warning LNK4002: "char const * __cdecl LibDescription(void)" (?LibDescription@@YAPEBDXZ) defined in .\..\..\build\vraylatlongstereo\max2015\x64\official\vraylatlongstereo.obj
     	warning LNK4002: "wchar_t const * __cdecl LibDescription(void)" (?LibDescription@@YAPEB_WXZ) defined in ..\..\..\lib\x64\vrender2015.lib
     	error LNK2001: unresolved external symbol LibDescription
+
 
 ### Shader Testing To Dos ###
 
