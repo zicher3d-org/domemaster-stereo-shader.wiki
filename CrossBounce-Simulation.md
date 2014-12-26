@@ -14,7 +14,9 @@ On the right is a Photoshop composite image that adds the crossbounce light poll
 
 ## What are the CrossBounce tool's limitations? ##
 
-This is the first version of the CrossBounce tool. You can use it to help simulate the light pollution contribution that will be present in your "final" theatrically projected fulldome imagery. You have to light transport simulation options at this point - you can select either mental ray **Final Gathering** or the mental ray IBL node's **Environment Lighting** system in the Maya Render Settings window.
+This is the first version of the CrossBounce tool. You can use it to help simulate the light pollution contribution that will be present in your "final" theatrically projected fulldome imagery. 
+
+You have two light transport simulation options at this point - you can select either mental ray **Final Gathering** or the mental ray IBL node's **Environment Lighting** system in the Maya Render Settings window.
 
 In the future I hope to add more options to the CrossBounce Simulation Tool so it would be possible to render the contribution of the light bouncing from the floor, walls, and seating areas of the fulldome theater into the computed simulation along with screen gain, and dome tilt options.
 
