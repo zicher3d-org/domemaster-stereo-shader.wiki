@@ -2,6 +2,15 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+
+## Version 1.6 - Released January 1, 2015 ##
+
+### 3DS Max ###
+  Added Autodesk 3DS Max 2016 shader install option
+
+### Maya ###
+  Added Autodesk Maya 2016 shader install option
+
 ## Version 1.6 Alpha 9 - Released December 20, 2014 ##
 
 ### 3DS Max ###
