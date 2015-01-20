@@ -2,13 +2,17 @@
 
 This is the version history for the Softimage Domemaster3D shader.
 
-## Version 1.6 Alpha 7 - November 18 ##
+## Version 1.6 - January 20, 2015 ##
+
+Updated the Domemaster3D toolbar scripts to set the camera aspect ratio to 1.
+
+## Version 1.6 Alpha 7 - November 18, 2014 ##
 
 Updated the Linux shader files.
 
 Recompiled the domeAFL_FOV_Stereo shader to implement the RZ shader improvements.
 
-## Version 1.6 Alpha 6 - October 28 ##
+## Version 1.6 Alpha 6 - October 28, 2014 ##
 
 Added the LatLongStereo Shader that renders stereoscopic equirectangular output.
 
