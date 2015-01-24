@@ -1,4 +1,4 @@
--    [Table of Contents ]()
+-    Table of Contents
     *    [Overview](#overview)
     *    [Known Issues](#known-issues)
     *    [Vray Standalone](#vray-standalone)
