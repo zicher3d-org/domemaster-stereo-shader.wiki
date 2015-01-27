@@ -10,11 +10,11 @@ To change the LatLongStereo attributes, select the camera in your scene. Open th
 
 ## Known Issues ##
 
-The current version of the Arnold Domemaster3D shaders (as of 2014-11-23) are a development build. At this point in time there is no easy way to create screen space texture maps using Arnold's MtoA and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates. 
+The current version of the Arnold Domemaster3D shaders (as of 2014-11-23) are a development build. At this point in time there is no easy way to create screen space texture maps using Arnold's MtoA and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute.  
 
-The development build of the LatLong_Stereo shader generally works. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute.
+When Maya starts up you may notice a few stereo rig warning message in the script editor window. These messages can be ignored. The warnings are caused by the deferred loading method that is used in the Domemaster3D userSetup.py script to load the Maya stereo camera module first, then add the Domemaster3D stereo rig files. 
 
-Also, If you are using the LatLong_Stereo and notice that the vertical field of view setting doesn't render the full 180 degree view in the LatLongStereo shader, try punching in a value 2 times bigger than you want for the vertical FOV setting. Ie. If you want 180 degrees and it isn't rendering correctly, type in a field of view of 360 degrees. This is a bug that I'm still exploring.
+Also, If you are using the LatLong_Stereo and notice that the vertical field of view setting doesn't render the full 180 degree view in the LatLongStereo shader, try punching in a value 2 times bigger than you want for the vertical FOV setting. Ie. If you want 180 degrees and it isn't rendering correctly, type in a field of view of 360 degrees. This is a bug that is due to an issue with lines 85 - 87 in the LatLongStereo.cpp code that I'm still exploring.
 
 ## LatLong Stereo Shader Controls ##
 
