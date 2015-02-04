@@ -122,6 +122,10 @@ The **SCN** button opens the `scenes` folder for the current project in a new wi
 
 The **IMG** button opens the `images` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilus (Linux).
 
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-tmp.png) Open Temporary Folder Button ##
+
+The **TMP** button opens the operating systems `%TEMP%` temporary folder. This can be useful if you want to check out the log files from the DomeText tool, or inspect the contents of the folder to see about freeing up disk space.
+
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-mayarenderlog.png) Display Render Log Button ##
 
 The **rLog** button opens the current `MayaRenderLog.txt` file in a text editor to show the render statistics.
