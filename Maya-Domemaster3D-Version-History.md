@@ -2,21 +2,37 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.6.1 - Released February 4, 2015 ##
+
+Updated the installer program used to create the releases.
+
+### Maya ###
+
+  Improved the Domemaster3D for Maya userSetup.py startup procedures.
+
+  Added the Maya "TMP" shelf item that opens up the operating system's %TEMP% temporary directory folder.
+
+  Improved the compatibility of the Domemaster 3D for Maya release by making the Mental Ray and Arnold stereo camera rigs co-exist without causing startup errors.
+
 
 ## Version 1.6 - Released January 1, 2015 ##
 
 ### 3DS Max ###
+
   Added Autodesk 3DS Max 2016 shader install option
 
 ### Maya ###
+
   Added Autodesk Maya 2016 shader install option
 
 ## Version 1.6 Alpha 9 - Released December 20, 2014 ##
 
 ### 3DS Max ###
+
   Updated the `domeAFL_FOV_Stereo` and `LatLong_Stereo` mental ray include files to allow for a smaller minimum Dome Radius / Zero Parallax Distance of 0.001 to allow for smaller camera scales.
 
 ### Maya ###
+
   Added a new ramp attrPreset for LatLong_Stereo shader users. The `LatLongStereoSeparation` ramp preset is a vertical gradient that is a parametric version of the latlong separation map texture that is designed to be used in conjunction with the "screen space" DomeRamp shelf button.
   
   Updated the AE template file for the `domeAFL_FOV_Stereo` and `LatLong_Stereo` shaders so the Camera Separation control is placed next to the Dome Radius / Zero Parallax Distance controls.
@@ -25,7 +41,8 @@ This is the version history for the Maya Domemaster3D shader.
 
 ## Version 1.6 Alpha 8 - Released December 4, 2014 ##
 
-### Maya ### 
+### Maya ###
+
   Updated the DomeViewer tool's `angular360_mesh.ma` model to correct for a horizontal flipping  
 
   Updated the DomeViewer tool's `latlongSphere_mesh.ma` model to correct for a Maya 2012 .fc attribute loading error.  
@@ -35,11 +52,13 @@ This is the version history for the Maya Domemaster3D shader.
 ## Version 1.6 Alpha 7 - Released November 16, 2014 ##
 
 ### 3DS Max/Maya ###
+
   Updated the LatLong_Stereo.mi file to have the default camera separation value of 6.5 cm.
   
   Updated the DomeAFL_FOV_Stereo source code to optimize rendering performance by reusing common cos/sin calculations when possible.
   
 ### Maya ###
+
   Added a new fulldome crossbounce module that simulates the effect of "crossbounce" light pollution that happens when imagery is projected across a hemispherical fulldome theatre screen.
   
   Updated the LatLongStereoRig.py script to load the control map image using the DOMEMASTER3D_SOURCEIMAGES_DIR value defined in your maya.env file.
@@ -66,9 +85,11 @@ Updated Makefiles for all platforms
 Recompiled latlong_Stereo, domeAFL_FOV_Stereo, and latlong_lens shaders for Mac/Windows/Linux
 
 ### 3DS Max Changes ###
+
   Updated 3DS Max LatLong_Stereo .dll shader file and mental ray include file
 
 ### Maya Changes ###
+
   Updated the Maya.env file and MEL scripts so you can move the Domemaster3D shader for Maya to any folder location on your system including network volumes, or a non-adminstrative user's home folder.
   
   Updated Maya Domemaster3D shelf - Added a set of wide aspect ratio render resolution buttons
