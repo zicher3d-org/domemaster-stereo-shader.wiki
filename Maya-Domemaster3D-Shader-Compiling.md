@@ -24,7 +24,9 @@ Open terminal and navigate to the directory:
 
       /Applications/Domemaster3D/sources/latlong_stereo/sources/
 
-Edit the file `Makefile.osx` in a text editor (like TextWrangler).
+**Tip: **If you don't have the latlong_stereo folder on your system you can get the required source code files from the Github releases page by downloading the "Manual Install" version of the Domemaster3D shaders.
+
+Edit the file `Makefile.osx` in a programmer's text editor like [TextWrangler](http://www.barebones.com/products/textwrangler/).
 
 If you are using Maya 2014's mental ray devkit for compiling, you need to un-comment line 16 by removing the # sign from the start of the line:
 
