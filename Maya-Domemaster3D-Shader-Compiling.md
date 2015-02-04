@@ -24,7 +24,7 @@ Open terminal and navigate to the directory:
 
       /Applications/Domemaster3D/sources/latlong_stereo/sources/
 
-**Tip: **If you don't have the latlong_stereo folder on your system you can get the required source code files from the Github releases page by downloading the "Manual Install" version of the Domemaster3D shaders.
+**Tip:** If you don't have the latlong_stereo folder on your system you can get the required source code files from the Github releases page by downloading the "Manual Install" version of the Domemaster3D shaders.
 
 Edit the file `Makefile.osx` in a programmer's text editor like [TextWrangler](http://www.barebones.com/products/textwrangler/).
 
