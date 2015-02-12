@@ -71,7 +71,7 @@ Check out the **[Maya Domemaster3D Presets wiki page](https://github.com/zicher3
 
 ## Maya Environment File ##
 
-The Domemaster3D for Maya v1.5 installer also places a **Maya.env** file in your user account's Maya Preference folder. If you have a pre-existing Maya.env file it is backed up with the name Maya.env.bak .
+The Domemaster3D for Maya installer also places a **Maya.env** file in your user account's Maya Preference folder. If you have a pre-existing Maya.env file it is backed up with the name Maya.env.bak .
 
 On Windows the Maya.env file is located in:  
 `C:\Users\<User Account>\Documents\maya\<Maya Version Number>-x64\Maya.env`
@@ -84,7 +84,7 @@ On Linux the Maya.Env file is located in:
 
 The Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and  the icons folders.
 
-As an example, here is the contents of the Domemaster3D Maya.env file that is installed for Maya 2014 on Windows:
+As an example, here is the contents of the Domemaster3D Maya.env file that is installed for Maya 2015 on Windows:
     
     // ---------------------------------------------------------------------
     // Domemaster3D Custom Environment Vars Windows
