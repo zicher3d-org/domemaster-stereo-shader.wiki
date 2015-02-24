@@ -323,7 +323,7 @@ Use the linux makefile to compile a new DomemasterStereo.so shader:
 
 - Roberto Ziche created the original `domeAFL_FOV_Stereo` shader for 3DS Max.
 - Luis Silva created the initial Arnold lens shader port for Softimage.
-- Andrew Hazelden is doing the ongoing port of the `DomemasterStereo` and `LatLongStereo lens shader for Arnold on Maya/Softimage/Houdini.
+- Andrew Hazelden is doing the ongoing port of the `DomemasterStereo` and `LatLongStereo` lens shader for Arnold on Maya/Softimage/Houdini.
 - Daniel Ott created the original 2D `domeAFL_FOV`, and `domeAFL_WxH` lens shaders for mental ray.
 
 ## Version History ##
