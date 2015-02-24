@@ -9,14 +9,13 @@ This guide covers the Arnold version of the Domemaster Stereo Shader.
 
 ## Known Issues ##
 
-The current version of the Arnold Domemaster3D shaders (as of 2014-11-23) are a development build. At this point in time there is no easy way to create screen space texture maps using Arnold's MtoA and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates.
+The current version of the Arnold Domemaster3D shaders (as of 2015-02-23) are a development build. At this point in time there is no easy way to create stereoscopic production centric screen space texture maps using Arnold's MtoA and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates.
 
-The LatLong_Stereo shader generally works fine. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute.
+The LatLongStereo shader generally works fine. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute. The LatLongStereo shader should be rendered with a 2:1 aspect ratio to avoid vertically over-rendering the scene's FOV angle.
 
 At this point, the DomemasterStereo shader will render a stereo fulldome image but you will notice something that looks like a small "swirly region" in the zenith part of the fulldome frame. This is due to a lack of a screen space turn map texture. 
 
 ## Maya Shader Installation ##
-
 
 ### Windows 64-bit ###
 
@@ -329,11 +328,29 @@ Use the linux makefile to compile a new DomemasterStereo.so shader:
 
 ## Version History ##
 
+### Version 1.6.1 - 2015-02-23 ###
+
+Updated the Windows builds to use Visual Studio 2013 for the Arnold .dll shader compiles.
+
+Tweaked the LatLongStereo FOV code to improve the vertical FOV rendering issue. 
+
+**Note:** The LatLongStereo shader currently expects a 2:1 aspect ratio render resolution for the output. The code to compensate for a non 2:1 rendered aspect ratio hasn't been finished yet so you will experience over-rendering of the vertical FOV if you render to an image with a 1:1 aspect ratio.
+
+### Version 0.3 - 2015-01-31 ###
+
+Updated the Maya userSetup.py script to avoid a condition where the code was run twice at startup.
+
+Updated the metadata files to include the "is_perspective" attribute to fix the Arnold error message "node "%s" is not a perspective camera, cannot use view-dependent subdivision". This change was done in reference to the Arnold Ticket #1646: [https://trac.solidangle.com/mtoa/ticket/1646#comment:9](https://trac.solidangle.com/mtoa/ticket/1646#comment:9)
+
+### Version 0.2 - 2014-12-20 ###
+
+Updated the minimum `Zero Parallax Sphere` and  `Zero Parallax Distance` values in the DomemasterStereo and LatLongStereo shaders to 0.001 to support smaller camera scales.
+
 ### Version 0.1 - 2014-11-01 ###
 
 Initial Arnold support for Maya/Softimage/Houdini.
 
-Created DomemasterStereo.mtd, DomemasterWxH.mtd, and LatLongStereo.mtd documents for Maya and Houdini users.
+Created `DomemasterStereo.mtd`, `DomemasterWxH`, and `LatLongStereo.mtd` documents for Maya and Houdini users.
 
 Created Maya stereo rig scripts for the LatLongStereo and DomemasterStereo lens shaders.
 
