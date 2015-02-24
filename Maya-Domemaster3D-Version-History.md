@@ -2,6 +2,14 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.6.2 - Released February 24, 2015 ##
+
+### Maya ###
+
+  Updated the Dome Diagnostics tool.
+
+  Updated the DomeViewer mesh files to more precisely align the front axis correctly on the angular360, latlong, cubemap, cylindrical, and starglobe viewer geometry.
+
 ## Version 1.6.1 - Released February 4, 2015 ##
 
 Updated the installer program used to create the releases.
@@ -13,7 +21,6 @@ Updated the installer program used to create the releases.
   Added the Maya "TMP" shelf item that opens up the operating system's %TEMP% temporary directory folder.
 
   Improved the compatibility of the Domemaster 3D for Maya release by making the Mental Ray and Arnold stereo camera rigs co-exist without causing startup errors.
-
 
 ## Version 1.6 - Released January 1, 2015 ##
 
