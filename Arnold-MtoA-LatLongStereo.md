@@ -10,11 +10,13 @@ To change the LatLongStereo attributes, select the camera in your scene. Open th
 
 ## Known Issues ##
 
-The current version of the Arnold Domemaster3D shaders (as of 2014-11-23) are a development build. At this point in time there is no easy way to create screen space texture maps using Arnold's MtoA and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute.  
 
-When Maya starts up you may notice a few stereo rig warning message in the script editor window. These messages can be ignored. The warnings are caused by the deferred loading method that is used in the Domemaster3D userSetup.py script to load the Maya stereo camera module first, then add the Domemaster3D stereo rig files. 
+The current version of the Arnold Domemaster3D shaders (as of 2015-02-23) are a development build. At this point in time there is no easy way to create stereoscopic prodcution centric screen space texture maps using Arnold's MtoA and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates.
 
-Also, If you are using the LatLong_Stereo and notice that the vertical field of view setting doesn't render the full 180 degree view in the LatLongStereo shader, try punching in a value 2 times bigger than you want for the vertical FOV setting. Ie. If you want 180 degrees and it isn't rendering correctly, type in a field of view of 360 degrees. This is a bug that is due to an issue with lines 85 - 87 in the LatLongStereo.cpp code that I'm still exploring.
+The LatLongStereo shader generally works fine. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute. The LatLongStereo shader should be rendered with a 2:1 aspect ratio to avoid vertically over-rendering the scene's FOV angle.
+
+At this point, the DomemasterStereo shader will render a stereo fulldome image but you will notice something that looks like a small "swirly region" in the zenith part of the fulldome frame. This is due to a lack of a screen space turn map texture. 
+
 
 ## LatLong Stereo Shader Controls ##
 
