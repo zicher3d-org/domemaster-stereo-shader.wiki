@@ -2,6 +2,16 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.7 - March 7, 2015 ##
+
+### Maya ###
+
+  Updated the DomeGrid line width to improve the legibility in the realtime viewports.
+
+  Updated the Maya "domeAFL_FOV_StereoBlockworld.ma" and "LatLong_StereoBoxworld2014" visor scenes.
+  
+  Updated the Dome Diagnostics tool to improve Arnold and PlayblastVR detection.
+
 ## Version 1.6.2 - Released February 24, 2015 ##
 
 ### Maya ###
