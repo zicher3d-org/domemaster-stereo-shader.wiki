@@ -116,12 +116,41 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- Mental Ray Include Directory Contents
 	- Mental Ray Shader Directory Contents  
 - Arnold Environment Variables
+	- `solidangle_LICENSE`
 	- `ARNOLD_PLUGIN_PATH`
 	- `MTOA_EXTENSIONS_PATH`  
+- PlayblastVR Variables and OptionVars
+	- `PlayblastVR Panorama Format`
+	- `Show Batch Sequence viewer`
+	- `PlayblastVR Module Path`
 - Maxwell Environment Variables
 	- `MAXWELL3_ROOT`
 	- `MAXWELL3_LICENSE_SERVER`
 	- `MAXWELL3_MATERIALS_DATABASE`  
+- Vray Environment Variables
+	- `VRAY_PLUGINS_x64`
+	- `VRAY_AUTH_CLIENT_FILE_PATH`
+	- `VRAY_FOR_MAYA2010_MAIN_x64`
+	- `VRAY_FOR_MAYA2010_PLUGINS_x64`
+	- `VRAY_TOOLS_MAYA2010_x64`
+	- `VRAY_FOR_MAYA2011_MAIN_x64`
+	- `VRAY_FOR_MAYA2011_PLUGINS_x64`
+	- `VRAY_TOOLS_MAYA2011_x64`
+	- `VRAY_FOR_MAYA2012_MAIN_x64`
+	- `VRAY_FOR_MAYA2012_PLUGINS_x64`
+	- `VRAY_TOOLS_MAYA2012_x64`
+	- `VRAY_FOR_MAYA2013_MAIN_x64`
+	- `VRAY_FOR_MAYA2013_PLUGINS_x64`
+	- `VRAY_TOOLS_MAYA2013_x64`
+	- `VRAY_FOR_MAYA2014_MAIN_x64`
+	- `VRAY_FOR_MAYA2014_PLUGINS_x64`
+	- `VRAY_TOOLS_MAYA2014_x64`
+	- `VRAY_FOR_MAYA2015_MAIN_x64`
+	- `VRAY_FOR_MAYA2015_PLUGINS_x64`
+	- `VRAY_TOOLS_MAYA2015_x64`
+	- `VRAY_FOR_MAYA2016_MAIN_x64`
+	- `VRAY_FOR_MAYA2016_PLUGINS_x64`
+	- `VRAY_TOOLS_MAYA2016_x64`
 - Fabric Engine Environment Variables
 	- `FABRIC_CAPI_DIR`
 	- `FABRIC_DIR`
