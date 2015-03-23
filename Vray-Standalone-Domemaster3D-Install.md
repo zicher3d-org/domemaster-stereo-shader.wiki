@@ -1,4 +1,50 @@
+
+
+
+
+
 # Table of Contents #
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 *    [Overview](#overview)
 *    [Known Issues](#known-issues)
@@ -36,9 +82,6 @@
     +    [Linux 64-bit](#linux-64-bit-1)
 *    [Credits](#credits)
 *    [Version History](#version-history)
-    +    [Version 0.1 - 2014-11-14](#version-01---2014-11-14)
-    +    [Version 0.2 - 2014-11-26](#version-02---2014-11-26)
-    +    [Version 0.3 - 2014-12-24](#version-03---2014-12-24)
 *    [To Do List](#to-do-list)
     +    [DomemasterStereo To Dos](#domemasterstereo-to-dos)
     +    [Vray for Maya To Dos](#vray-for-maya-to-dos)
@@ -61,11 +104,11 @@ More work needs to be done to apply a black overlay to the circular outside area
 
 The Maya integration is still a work in progress. The Domemaster3D shaders are now active in the Maya render view and the custom Vray Extra Attributes are linked into the Vray for Maya .vrscene exporter when the lens shaders are added as Vray Extra Attributes on the camera shape node.
 
-The initial 3DS Max source code has been added in this v0.4 release but the GUI elements need to be completed.
+The first working version of the 3DS Max source code has been added and there are development shader builds for Vray 3.0 on Max 2015 and Max 2014, and Vray 2.5 for Max 2015.
 
 ## Vray Standalone ##
 
-Right now the DomemasterStereo and LatLongStereo shaders are accessible from Vray Standalone and Vray RT version 2.0 / 3.0 using the `vray.exe` command line program. Until the Maya and 3DS Max shader integrations are complete you will have to add the DomemasterStereo and LatLongStereo camera parameters to your .vrscene files manually. 
+Right now the DomemasterStereo and LatLongStereo shaders are accessible from Vray Standalone and Vray RT version 2.5 / 3.0 using the `vray.exe` command line program. Until the Maya and 3DS Max shader integrations are complete you will have to add the DomemasterStereo and LatLongStereo camera parameters to your .vrscene files manually. 
 
 Andrew Hazelden's [Vray Syntax Highlighter](https://github.com/AndrewHazelden/Vray-Scene-Syntax-Highlighter) module for Notepad++, GEDIT, BBEdit, and TextWrangler is a good tool for simplifying the process of editing a .vrscene file.
 
@@ -126,18 +169,18 @@ You can test this code out using the included vray example scene "vray 2 LatLong
 
 **Step 2.** Copy the .dll files to the vray-plugins directory:  
 
-`H:\Program Files\Chaos Group\V-Ray\Standalone for x64\bin\x64\vc101\plugins`
+`C:\Program Files\Chaos Group\V-Ray\Standalone for x64\bin\x64\vc101\plugins`
 
 Vray Plugin Files:
 
     vray_DomemasterStereo.dll
     vray_LatLongStereo.dll
 
-**Step 3.** Edit the Windows environment variables and add an entry for the  `VRAY_PLUGINS_x64` vray standalone plugins path location.
+**Step 3.** Edit the Windows environment variables and add an entry for the  `VRAY_PLUGINS_x64` Vray standalone plugins path location.
 
 ![Adding an ENV Var](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/adding-a-new-env-var.png)
 
-For Vray Standalone 2.0 the standard `VRAY_PLUGINS_x64` setting would be:   
+For Vray Standalone 2.5 the standard `VRAY_PLUGINS_x64` setting would be:   
 
 `VRAY_PLUGINS_x64`  
 `C:\Program Files\Chaos Group\V-Ray\Standalone for x64\bin\x64\vc101\plugins`
@@ -152,7 +195,7 @@ For Vray Standalone 2.0 the standard `VRAY_PLUGINS_x64` setting would be:
 
 `C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin\plugins`
 
-Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
+Note: Change <Max Version> to the release number of 3DS Max. Example: Write in 2015 for the <Max Version> if you are using 3DS Max 2015.
 
 Vray Plugin Files:  
 
@@ -163,13 +206,13 @@ Vray Plugin Files:
 
 `C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin\plugins`
 
-Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
+Note: Change <Max Version> to the release number of 3DS Max. Example: Write in 2015 for the <Max Version> if you are using 3DS Max 2015.
 
 **Step 4.** Edit the Windows ENV Path and add the VRay RT `Bin` folder to the list.
 
 `;C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin`
 
-Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
+Note: Change <Max Version> to the release number of 3DS Max. Example: Write in 2015 for the <Max Version> if you are using 3DS Max 2015.
 
 ## Verify the Shader is Loaded in Vray ##
 
@@ -216,6 +259,7 @@ If you run the plgparams with the shader name listed you can see the individual 
 	  flip_x: bool = false, Flip X
 	  flip_y: bool = false, Flip Y
 
+
 #### plgparams.exe LatLongStereo ####
 
 	Parameters for plugin 'LatLongStereo'
@@ -230,7 +274,8 @@ If you run the plgparams with the shader name listed you can see the individual 
 	  flip_x: bool = false, Flip X
 	  flip_y: bool = false, Flip Y
 
-**Note:** If you receive the following error message it means you have tried to load a Vray 2.0 shader in Vray 3.0:  
+    
+**Note:** If you receive the following error message it means you have tried to load a Vray 2.5 shader in Vray 3.0:  
 
     // Error: Error loading plugin library "C:\Program Files\Autodesk\Maya2015\vray\vrayplugins\vray_DomemasterStereo.dll" (127): The specified procedure could not be found. //   
     // Error: Error loading plugin library "C:\Program Files\Autodesk\Maya2015\vray\vrayplugins\vray_LatLongStereo.dll" (127): The specified procedure could not be found. //   
@@ -335,6 +380,7 @@ Vray Script Files:
     vrayAEFunctions.mel
     domeVrayRender.py
     
+
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
 
@@ -363,6 +409,7 @@ Vray Script Files:
     vrayAEFunctions.mel
     domeVrayRender.py
     
+
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
 ### Linux 64-bit ###
@@ -399,7 +446,7 @@ Vray Script Files:
 ### Windows 64-bit ###
 
 **Step 1.**
-Install Visual Studio and Vray Standalone (which includes a copy of the Vray plugin SDK).
+Install Visual Studio 2013 Community Edition and Vray Standalone (which includes a copy of the Vray plugin SDK).
 
 **Step 2.**
 Open a new command prompt and cd into the vray cameras source code folder:
@@ -464,6 +511,18 @@ At this point a few of the required Vray on Linux shader compiling details are n
 
 ## Version History ##
 
+### Version 0.5 - 2015-03-23 ###
+
+**3DS Max Builds Added**
+
+- There are now initial builds of the Vray for 3DS Max version of the Domemaster3D shaders. These are the first development versions of the shader so some things are expected to change before the final release.
+
+- The LatLongStereo shader for Vray on 3DS Max has a new Domemaster3D feature of a neck offset to simulate a physical 360&deg; camera rig's distance between a camera's lens nodal point and the origin on the tripod.
+
+- The LatLongStereo shader for Vray on 3DS Max has a new Domemaster3D feature of a hemirect checkbox. Hemirect stands for hemi-equirectangular which is a partial spherical rendering. The hemirect feature allows you to align partial latlong renderings so they start at the top zenith region of the latlong frame. This is useful if you want to render a latlong image with a 90&deg; vertical field of view and then warp it in post into a 180&deg; fulldome image.
+
+**Note:** The Domemaster3D source code for the Vray for Maya and Vray Standalone releases need to be updated and re-compiled to include the most recent Vray for 3DS Max Domemaster3D lens shader code changes.
+
 ### Version 0.4 - 2015-02-28 ###
 
 **Maya Code Update:**
@@ -486,6 +545,7 @@ At this point a few of the required Vray on Linux shader compiling details are n
 
 - Initial Vray support.
 
+
 ## To Do List ##
 
 ### DomemasterStereo To Dos ###
@@ -495,11 +555,12 @@ At this point a few of the required Vray on Linux shader compiling details are n
 
 ### Vray for Maya To Dos ###
 
-- Implement Roberto Ziche's updated camera origin code in the Maya shaders.
+- Implement Roberto Ziche's updated camera origin code, the neck offset, and the hemi-rect rendering options.
 
 ### Vray for 3DS Max To Dos ###
 
-- Finish up the 3DS Max GUI elements for the DomemasterStereo and LatLongStereo shaders.
+- Test the new Vray for 3DS Max shader builds.
+
 
 ### Shader Testing To Dos ###
 
