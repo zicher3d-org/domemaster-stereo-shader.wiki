@@ -5,7 +5,7 @@
 
 2015-03-21 11.46 am
 
-During the development stage of the DomemasterStereo / domeAFL_FOV_Stereo shader, Roberto Ziche used several 3DS Max test scenes with expressions to simulate the camera separation and convergence controls.
+During the development stage of the DomemasterStereo / domeAFL_FOV_Stereo shader, several 3DS Max test scenes with expressions were used to simulate the camera separation and convergence controls.
 
 ![Fulldome Stereo Simulator](http://www.andrewhazelden.com/projects/domemaster3D/wiki/research/simulator.png)
 
@@ -34,9 +34,13 @@ The following 3DS Max based simulator scenes are stored in the project's Github 
 
 ## Simulator Notes ##
 
-Since the domeAFL_FOV_Stereo shader's initial development was done without access to a planetarium to review how the 3D effect would look like once projected on the dome, and there was no chance to do testing on any real planetarium, Roberto Ziche, created a simulator that allows an artist to predict the apparent position of any object in the dome space with specific rendering parameters.
+The simulator scene and max script uses the same math behind the lens shader. The formulas used here are the exact same used in the compiled mental ray C code shader. The scene setup is done to simulate the actual mental ray camera space.
 
-This simulator illustrates two things that can actually be used to our advantage to create manageable finite size worlds. First, the non-linear movement of the apparent object. And this can be used to establish areas closer to the camera that have enhanced depth effect. Second, the presence of a point where objects will appear at infinite. Knowing that point, we can have objects set at reasonable distances from the scene center for our background.
+Load the scene, run the script. It will reset the scene, and then you can adjust all the parameters from the dialog that pops up. The camera shows you the mental ray camera orientation, and the Red and Lime green represent the Right and Left virtual cameras created by the lens shader.
+
+With this you can see the effect of the settings on the virtual cameras. Just use Phi and Theta to move the target point on the dome surface. I developed the formulas here, then I copied them to the C code and it worked at the first attempt. :)
+
+The camera separation should be chosen based on the desired 3D effect and the size of the dome.
 
 ### Stereo Review Test Scene ###
 
@@ -53,17 +57,14 @@ The typical workflow to use the dome previewing scene is as follows:
 
 This scene is a concoction that was used during development to see the effect of the stereo 3D parameters. The only objects you can select and move are the "parameters". The blue teapot is your object, the gray one is the apparent position of the object.
 
-You can change the eye separation of one eye and the other will move automatically. The screen distance, the convergence point (which in my tool is 1/2 the dome diameter setting), and the teapot distance.
+You can change the eye separation of one eye and the other will move automatically. The screen distance, the convergence point (which in the tool is 1/2 the dome diameter setting), and the teapot distance.
 
-Keep an eye on is the apparent infinite point. It can be used to your advantage :)
-
-The simulator scene and max script uses the same math behind the lens shader. The formulas used here are the exact same used in the compiled mental ray C code shader. The scene setup is done to simulate the actual mental ray camera space.
-
-Load the scene, run the script. It will reset the scene, and then you can adjust all the parameters from the dialog that pops up. The camera shows you the mental ray camera orientation, and the Red and Lime green represent the Right and Left virtual cameras created by the lens shader.
-
-With this you can see the effect of the settings on the virtual cameras. Just use Phi and Theta to move the target point on the dome surface. I developed the formulas here, then I copied them to the C code and it worked at the first attempt. :)
-
-The camera separation should be chosen based on the desired 3D effect and the size of the dome.
+Keep an eye on is the apparent infinite point. It can be used to your advantage.
 
 These scene files are strictly a simulator that can give you an idea of the stereo effect. It tells you if the camera separation with a specific dome size would create objects that appear beyond infinite. It can also estimate the distances where the 3D effect is more or less linear, and where it starts becoming exponential.
+
+
+Since the domeAFL_FOV_Stereo shader's initial development was done without access to a planetarium to review how the 3D effect would look like once projected on the dome, and there was no chance to do testing on any real planetarium, the simulator was created to allows an artist to predict the apparent position of any object in the dome space with specific rendering parameters.
+
+This simulator illustrates two things that can actually be used to our advantage to create manageable finite size worlds. First, the non-linear movement of the apparent object. And this can be used to establish areas closer to the camera that have enhanced depth effect. Second, the presence of a point where objects will appear at infinite. Knowing that point, we can have objects set at reasonable distances from the scene center that will appear to be part of the background.
 
