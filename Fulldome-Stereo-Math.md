@@ -1,9 +1,9 @@
-# Fulldome Stereo Simulator Math #
+# Fulldome Stereo Math #
 
 ----------
 
 
-2015-03-21 11.46 am
+2015-03-22 11.30 pm
 
 During the development stage of the DomemasterStereo / domeAFL_FOV_Stereo shader, several 3DS Max test scenes with expressions and scripts were used to simulate the camera separation and convergence controls.
 
@@ -24,7 +24,7 @@ The following 3DS Max based simulator scenes are stored in the project's Github 
 - stereo_images_check.max
 - stereo_images_check_single.max
 
-## rig Test Scene Notes ##
+## Camera Rig Test Scene Notes ##
 
 ![Viewport](http://www.andrewhazelden.com/projects/domemaster3D/wiki/research/prototype_viewport.png)
 
