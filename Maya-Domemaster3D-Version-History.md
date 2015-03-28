@@ -2,6 +2,12 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.7.1 - March 28, 2015 ##
+
+### Maya ###
+
+  Updated the Maya Domemaster3D Menu and Visor MEL scripts.
+
 ## Version 1.7 - March 7, 2015 ##
 
 ### Maya ###
