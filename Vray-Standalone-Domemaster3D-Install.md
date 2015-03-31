@@ -483,7 +483,7 @@ Edit the Makefile.osx file and change the `MAYA_VERSION` variable to match your 
 **Step 4.**
 Use the Mac OS X makefile to compile a new `vray_DomemasterStereo.so` and `vray_LatLongStereo` shader:  
 
-`Make -f Makefile.osx`
+`make -f Makefile.osx`
 
 **Step 5.**
 At this point in time the Vray Standalone release for Mac OS X is i386 (32-bit) and the Mac OS X Maya Vray build is x64 (64-bit). This will require the makefile to be updated to match your desired build target.
