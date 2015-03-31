@@ -1,50 +1,4 @@
-
-
-
-
 # Table of Contents #
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 *    [Overview](#overview)
 *    [Known Issues](#known-issues)
@@ -249,11 +203,11 @@ Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in
 
 ### Vray Shader Parameters Screenshot ###
 
-![Plgparams Listing the Shader Parameters](images/vray_plugin_parameters.png)  
+![Plgparams Listing the Shader Parameters](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_plugin_parameters.png)  
 
-![Plgparams Listing the Shader Parameters on the Mac 1](images/vray_mac_plugin_params_latlongstereo.png)  
+![Plgparams Listing the Shader Parameters on the Mac 1](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_mac_plugin_params_latlongstereo.png)  
 
-![Plgparams Listing the Shader Parameters on the Mac 2](images/vray_mac_plugin_params_domemasterstereo.png)  
+![Plgparams Listing the Shader Parameters on the Mac 2](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_mac_plugin_params_domemasterstereo.png)  
 
 
 ### Listing the Nodes ###
@@ -561,11 +515,23 @@ At this point a few of the required Vray on Linux shader compiling details are n
 
 ## Version History ##
 
-### 2015-03-30 ###
 
-**Mac OS X**
+### 2015-03-31 ###
+
+**Vray Standalone Mac OS X Support**
 
 - Work has started on updating the Mac OS X based makefiles for the Vray DomemasterStereo and LatLongStereo shaders. At this point the vray tool `plgparams.bin` on Mac OS X correctly reports the shader parameters in the Vray 2.5 for Mac OS i386 build of the shaders. Unfortunately, there is still a lazy binding issue with the shaders when used with Vray Standalone.
+
+![Plgparams Listing the Shader Parameters on the Mac 1](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_mac_plugin_params_latlongstereo.png)  
+
+![Plgparams Listing the Shader Parameters on the Mac 2](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_mac_plugin_params_domemasterstereo.png) 
+
+**Vray for Softimage Support**
+
+- A basic set of Vray for Sofimage SPDL and DSPreset files have been created for the DomemasterStereo and LatLongStereo lens shaders. The lens shader GUIs show up in Softimage but I haven't figured out the Softimage to Vray translator features yet which are required to export the lens shader data to a .vrscene file or activate the shader in the Vray Frame Buffer window.
+
+![Vray for Softimage Support](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray-for-softimage-domemaster3d-shaders.png)
+
 
 ### Version 0.5 - 2015-03-23 ###
 
@@ -617,7 +583,10 @@ At this point a few of the required Vray on Linux shader compiling details are n
 
 - Test the new Vray for 3DS Max shader builds.
 
+### Vray for Softimage To Dos ###
+
+- Finish figuring out how the VRay/SI Bridge SDK works. Get the DomemasterStereo and LatLongStereo lens shader translator working in Softimage.
+
 ### Shader Testing To Dos ###
 
 - Generate a .vrscene file with screen space texture maps linked into the DomemasterStereo and LatLongStereo attributes.
-
