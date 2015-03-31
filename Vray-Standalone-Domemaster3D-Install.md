@@ -1,4 +1,50 @@
+
+
+
+
 # Table of Contents #
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 *    [Overview](#overview)
 *    [Known Issues](#known-issues)
@@ -162,6 +208,7 @@ Vray Plugin Files:
     vraydomemasterstereo2014.dlo
 
     vraylatlongstereo2013.dlo
+
     vraydomemasterstereo2013.dlo
 
 **Step 3.**
@@ -202,7 +249,12 @@ Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in
 
 ### Vray Shader Parameters Screenshot ###
 
-![Plgparams Listing the Shader Parameters](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_plugin_parameters.png)
+![Plgparams Listing the Shader Parameters](images/vray_plugin_parameters.png)  
+
+![Plgparams Listing the Shader Parameters on the Mac 1](images/vray_mac_plugin_params_latlongstereo.png)  
+
+![Plgparams Listing the Shader Parameters on the Mac 2](images/vray_mac_plugin_params_domemasterstereo.png)  
+
 
 ### Listing the Nodes ###
 
@@ -509,6 +561,12 @@ At this point a few of the required Vray on Linux shader compiling details are n
 
 ## Version History ##
 
+### 2015-03-30 ###
+
+**Mac OS X**
+
+- Work has started on updating the Mac OS X based makefiles for the Vray DomemasterStereo and LatLongStereo shaders. At this point the vray tool `plgparams.bin` on Mac OS X correctly reports the shader parameters in the Vray 2.5 for Mac OS i386 build of the shaders. Unfortunately, there is still a lazy binding issue with the shaders when used with Vray Standalone.
+
 ### Version 0.5 - 2015-03-23 ###
 
 **3DS Max Builds Added**
@@ -558,7 +616,6 @@ At this point a few of the required Vray on Linux shader compiling details are n
 ### Vray for 3DS Max To Dos ###
 
 - Test the new Vray for 3DS Max shader builds.
-
 
 ### Shader Testing To Dos ###
 
