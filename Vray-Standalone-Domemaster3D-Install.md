@@ -50,7 +50,7 @@ This guide covers the Vray version of the Domemaster Stereo Shader.
 
 ## Known Issues ##
 
-The current version of the Vray Domemaster3D shaders (as of 2015-02-28) is a development build.
+The current version of the Vray Domemaster3D shaders (as of 2015-04-01 ) is a development build.
 
 The Vray Standalone version generally works without too many issues.
 
@@ -75,7 +75,7 @@ You can upgrade a regular Vray camera (in this case named RenderCamShape) to a D
 	DomemasterStereo RenderCamShape {
 	  camera=0;
 	  fov_angle=360.0;
-	  zero_parallax_sphere=355.0;
+	  parallax_distance=355.0;
 	  separation=6.5;
 	  forward_tilt=0.0;
 	  tilt_compensation=0;
@@ -85,6 +85,7 @@ You can upgrade a regular Vray camera (in this case named RenderCamShape) to a D
 	  head_tilt_map=0.5;
 	  flip_x=0;
 	  flip_y=0;
+	  neck_offset=0.0;
 	}
 
 Note: camera=0 means center view, camera=1 is left view, and camera=2 is right view.
@@ -107,6 +108,8 @@ You can upgrade a regular Vray camera (in this case named RenderCamShape) to a L
 	  separation=6.5;
 	  zenith_mode=1;
 	  separation_map=1;
+	  neck_offset=0.0;
+	  zenith_fov=0;
 	}
 
 Note: camera=0 means center view, camera=1 is left view, and camera=2 is right view.
@@ -119,7 +122,7 @@ You can test this code out using the included vray example scene "vray 2 LatLong
 
 ### Windows 64-bit ###
 
-**Step 1.** Download the [Visual Studio 2012 (VC++ 11.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=30679).
+**Step 1.** Download the [Visual Studio 2013 (VC++ 12.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=40784).
 
 **Step 2.** Copy the .dll files to the vray-plugins directory:  
 
@@ -162,8 +165,8 @@ Vray Plugin Files:
     vraydomemasterstereo2014.dlo
 
     vraylatlongstereo2013.dlo
-
     vraydomemasterstereo2013.dlo
+
 
 **Step 3.**
 If you get an "Error Loading Plugin-DLL" error message in 3DS Max when when you try and load the shader it means you haven't installed the Microsoft Visual Studio 2013 x64 Redistributable library that was mentioned as a required stage in **Step 1**. Now is a good time to go back to step 1 and actually install the library file!
@@ -174,7 +177,7 @@ If you get an "Error Loading Plugin-DLL" error message in 3DS Max when when you 
 
 ### Windows 64-bit ###
 
-**Step 1.** Download the [Visual Studio 2012 (VC++ 11.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=30679).
+**Step 1.** Download the [Visual Studio 2013 (VC++ 12.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=40784).
 
 **Step 2.** Copy the .dll files to the Vray RT plugins directory.
 
@@ -191,13 +194,13 @@ Vray Plugin Files:
 
 `C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin\plugins`
 
-Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the <Max Version> if you are using 3DS Max 2015.
+Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
 
 **Step 4.** Edit the Windows ENV Path and add the VRay RT `Bin` folder to the list.
 
 `;C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin`
 
-Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the <Max Version> if you are using 3DS Max 2015.
+Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
 
 ## Verify the Shader is Loaded in Vray ##
 
@@ -208,7 +211,6 @@ Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in
 ![Plgparams Listing the Shader Parameters on the Mac 1](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_mac_plugin_params_latlongstereo.png)  
 
 ![Plgparams Listing the Shader Parameters on the Mac 2](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_mac_plugin_params_domemasterstereo.png)  
-
 
 ### Listing the Nodes ###
 
@@ -228,7 +230,6 @@ You can list all of the active Vray Shader nodes using the plugin parameters too
 
 `./plgparams.bin -list`
 
-
 ### Node Parameters ###
 
 If you run the plgparams with the shader name listed you can see the individual node parameters. If you get a plgparams error asking for the -plugindir that means you are missing the vray plugins environment variable such as `VRAY_PLUGINS_x64` or `VRAY_PLUGINS_x86`.
@@ -238,7 +239,7 @@ If you run the plgparams with the shader name listed you can see the individual 
 	Parameters for plugin 'DomemasterStereo'
 	  camera: integer = 0, Center, Left, Right Camera Views
 	  fov_angle: float = 180, Field of View
-	  zero_parallax_sphere: float = 360, Zero Parallax Sphere
+	  parallax_distance: float = 360, Parallax Distance
 	  separation: float = 6.5, Camera Separation Distance
 	  forward_tilt: float = 0, Forward Tilt
 	  tilt_compensation: bool = false, Tilt Compensation Mode
@@ -248,7 +249,7 @@ If you run the plgparams with the shader name listed you can see the individual 
 	  head_tilt_map: float = 0.5, Head Tilt map
 	  flip_x: bool = false, Flip X
 	  flip_y: bool = false, Flip Y
-
+    neck_offset: float = 0, Neck Offset
 
 #### plgparams.exe LatLongStereo ####
 
@@ -263,6 +264,8 @@ If you run the plgparams with the shader name listed you can see the individual 
 	  head_tilt_map: float = 0.5, Head Tilt map
 	  flip_x: bool = false, Flip X
 	  flip_y: bool = false, Flip Y
+    neck_offset: float = 0, Neck Offset
+    zenith_fov: float = 0, Hemi-equirectangular
 
     
 **Note:** If you receive the following error message it means you have tried to load a Vray 2.5 shader in Vray 3.0:  
@@ -315,6 +318,7 @@ There are two new controls added for the first time in the Vray for 3DS Max lens
 
 ![Neck Offset](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/neck-offset.png)
 
+
 - The hemirect (hemi-equirectangular) checkbox in the LatLongStereo shader that lets you render a partial LatLong image where the top edge of the rendering starts aligned to the zenith pole region. This is useful if you want to render a cropped 360&deg; x 90&deg; latlong image that could then be converted in post into a 180&deg; domemaster (angular fisheye) image with no unused/over-rendered areas in the source image.
 
 ## Adding a Vray Lens Shader in Maya #
@@ -358,11 +362,9 @@ You can also delete the python code in the **Mel/Python Callbacks** `Post Transl
 
 ### Windows 64-bit ###
 
-**Step 1.**
-Download the [Visual Studio 2012 (VC++ 11.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=30679).
+**Step 1.** Download the [Visual Studio 2013 (VC++ 12.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=40784).
 
-**Step 2.**
-Copy the .dll files to the vray-plugins directory:  
+**Step 2.** Copy the .dll files to the vray-plugins directory:  
 
 `C:\Program Files\Autodesk\Maya<Version>\vray\vrayplugins\`
 
@@ -371,8 +373,7 @@ Vray Plugin Files:
     vray_DomemasterStereo.dll
     vray_LatLongStereo.dll
 
-**Step 3.**
-Copy the Maya Vray script files to the Vray scripts folder:  
+**Step 3.** Copy the Maya Vray script files to the Vray scripts folder:  
 
 `C:\Program Files\Autodesk\Maya<Version>\vray\scripts`
 
@@ -444,24 +445,19 @@ Vray Script Files:
     
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-    
 ## Compiling Instructions ##
 
 ### Windows 64-bit ###
 
-**Step 1.**
-Install Visual Studio 2013 Community Edition and Vray Standalone (which includes a copy of the Vray plugin SDK).
+**Step 1.** Install Visual Studio 2013 Community Edition and Vray Standalone (which includes a copy of the Vray plugin SDK).
 
-**Step 2.**
-Open a new command prompt and cd into the vray cameras source code folder:
+**Step 2.** Open a new command prompt and cd into the vray cameras source code folder:
 
 `cd C:\Program Files\Chaos Group\V-Ray\Maya 2015 for x64\samples\vray_plugins\cameras`
 
-**Step 3.**
-Copy the Domemaster3D `vray_DomemasterStereo` and `vray_LatLongStereo` source code folders into the vray cameras source code folder. 
+**Step 3.** Copy the Domemaster3D `vray_DomemasterStereo` and `vray_LatLongStereo` source code folders into the vray cameras source code folder. 
 
-**Step 4.**
-Compile the source code in Visual Studio 11 with the following project files:
+**Step 4.** Set the compiling mode to "release" and compile the source code in Visual Studio 2013 with the following project files:
 
 `vray_DomemasterStereo.vcxproj`  
 `vray_LatLongStereo.vcxproj`  
@@ -515,6 +511,19 @@ At this point a few of the required Vray on Linux shader compiling details are n
 
 ## Version History ##
 
+### 2015-04-02 ###
+
+**Vray for Maya**
+
+- Synced the Vray for Maya code to include the 3DS Max "Neck Offset" and "Hemi-equirectangular" features.
+
+- The Visual Studio compiler version has been switched to Visual Studio 2013. This means you will need to install the [Visual Studio 2013 (VC++ 12.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=40784) if you don't have it on your workstations and render nodes.
+
+Note: The Domemaster3D Vray for Maya shader parameters have been updated and may break compatibility with the previous releases. This was done to syncronise the variable names in .vrscene exports with the 3DS Max version of the shaders.
+
+**Vray for Softimage**
+
+- Synced the Vray for Softimage SPDL code to include the 3DS Max "Neck Offset" and "Hemi-equirectangular" features.
 
 ### 2015-03-31 ###
 
@@ -533,6 +542,7 @@ At this point a few of the required Vray on Linux shader compiling details are n
 ![Vray for Softimage Support](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray-for-softimage-domemaster3d-shaders.png)
 
 
+
 ### Version 0.5 - 2015-03-23 ###
 
 **3DS Max Builds Added**
@@ -542,8 +552,6 @@ At this point a few of the required Vray on Linux shader compiling details are n
 - The LatLongStereo shader for Vray on 3DS Max has a new Domemaster3D feature of a neck offset to simulate a physical 360&deg; camera rig's distance between a camera's lens nodal point and the origin on the tripod.
 
 - The LatLongStereo shader for Vray on 3DS Max has a new Domemaster3D feature of a hemirect checkbox. Hemirect stands for hemi-equirectangular which is a partial spherical rendering. The hemirect feature allows you to align partial latlong renderings so they start at the top zenith region of the latlong frame. This is useful if you want to render a latlong image with a 90&deg; vertical field of view and then warp it in post into a 180&deg; fulldome image.
-
-**Note:** The Domemaster3D source code for the Vray for Maya and Vray Standalone releases need to be updated and re-compiled to include the most recent Vray for 3DS Max Domemaster3D lens shader code changes.
 
 ### Version 0.4 - 2015-02-28 ###
 
@@ -566,7 +574,6 @@ At this point a few of the required Vray on Linux shader compiling details are n
 ### Version 0.1 - 2014-11-14 ###
 
 - Initial Vray support.
-
 
 ## To Do List ##
 
