@@ -29,7 +29,7 @@ The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader wit
 
 ## Windows VC++ Runtime Library ##
 
-The Domemaster3D v1.6 release for Windows has been compiled with Visual Studio 2012. If your system doesn't have the Visual Studio 2012 (VC++ 11.0) x64 Redistributable Package installed you can download it here:
+The Domemaster3D v1.7 release for Windows has been compiled with Visual Studio 2012. If your system doesn't have the Visual Studio 2012 (VC++ 11.0) x64 Redistributable Package installed you can download it here:
 [http://www.microsoft.com/en-us/download/details.aspx?id=30679](http://www.microsoft.com/en-us/download/details.aspx?id=30679)
 
 ## Mac OS X Compatibility ##
@@ -74,13 +74,13 @@ Check out the **[Maya Domemaster3D Presets wiki page](https://github.com/zicher3
 The Domemaster3D for Maya installer also places a **Maya.env** file in your user account's Maya Preference folder. If you have a pre-existing Maya.env file it is backed up with the name Maya.env.bak .
 
 On Windows the Maya.env file is located in:  
-`C:\Users\<User Account>\Documents\maya\<Maya Version Number>-x64\Maya.env`
+`C:\Users\<User Account>\Documents\maya\<Maya Version Number>\Maya.env`
 
 On Mac OS X the Maya.Env file is located in:  
-`~/Library/Preferences/Autodesk/maya/<Maya Version Number>-x64/Maya.env`
+`~/Library/Preferences/Autodesk/maya/<Maya Version Number>/Maya.env`
 
 On Linux the Maya.Env file is located in:  
-`~/maya/<Maya Version Number>-x64/Maya.env`
+`~/maya/<Maya Version Number>/Maya.env`
 
 The Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and  the icons folders.
 
@@ -88,10 +88,10 @@ As an example, here is the contents of the Domemaster3D Maya.env file that is in
     
     // ---------------------------------------------------------------------
     // Domemaster3D Custom Environment Vars Windows
-    // for Maya 2015
-    // 2014-10-03 05.26 pm
+    // for Maya 2016
+    // 2015-04-17
     // ---------------------------------------------------------------------
-    DOMEMASTER3D_MAYA_TARGET=2015
+    DOMEMASTER3D_MAYA_TARGET=2016
 
     //Domemaster3D Install directory
     DOMEMASTER3D_DIR=C:\Program Files\Domemaster3D
@@ -102,7 +102,6 @@ As an example, here is the contents of the Domemaster3D Maya.env file that is in
     DOMEMASTER3D_SOURCEIMAGES_DIR=%DOMEMASTER3D_DIR%\sourceimages
 
     MAYA_SHELF_PATH=%DOMEMASTER3D_MAYA_DIR%\%DOMEMASTER3D_MAYA_TARGET%\shelves
-    MAYA_MODULE_PATH=%DOMEMASTER3D_MAYA_DIR%
     MAYA_SCRIPT_PATH=%DOMEMASTER3D_MAYA_DIR%\common\scripts;%DOMEMASTER3D_MAYA_DIR%\%DOMEMASTER3D_MAYA_TARGET%\scripts
     XBMLANGPATH =%DOMEMASTER3D_MAYA_DIR%\common\icons
     MAYA_PRESET_PATH=%DOMEMASTER3D_MAYA_DIR%\common\presets
@@ -213,8 +212,7 @@ The Maya.env files for each specific Maya version are named:
 To use the appropriate Maya.env file you need to select the right one
 for your platform, rename it to "Maya.env", and copy it to your user
 account's "Maya version-x64" folder:  
-`~/Library/Preferences/Autodesk/maya/<Maya Version Number>-x64/Maya.env`
-
+`~/Library/Preferences/Autodesk/maya/<Maya Version Number>/Maya.env`
 
 **Step 3.** If you are running Mac OS X 10.8, 10.9, and 10.10 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run. This will allow Maya to run the unsigned Domemaster3D shader.
 
@@ -291,7 +289,7 @@ Mac OS X Mental Ray Satellite include Install Path:
 `/Applications/Autodesk/mrsat<version number>-maya<version number>/include/`
 
 Linux Mental Ray Satellite include Install Path:  
-`/usr/autodesk/mentalraysat<version number>-x64/include/`
+`/usr/autodesk/mentalraysat<version number>/include/`
 
 Linux Mental Ray Standalone include Install Path:  
 `/usr/local/mi/ray-<version number>/include/`
