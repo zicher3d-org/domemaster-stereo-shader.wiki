@@ -2,6 +2,17 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.7.3 - April 16, 2015 ##
+
+### Maya ###
+
+  Maya 2016 Compatibility Release - Updated the Maya 2016 install paths, the Maya 2016 Visor tab script (visorPanel.mel), the MR physical sky files (AEmia_physicalskyTemplate.mel & createMentalRayIndirectLightingTab.mel), and the mental ray for Maya 2016 mentalrayCustomNodeClass.mel script.
+	
+  Updated the dome diagnostics tool to support Vray for Maya on Mac OS X environment variables
+  
+  Updated the Domemaster3D module file entry line for the Maya version specific Python Path:  
+  PYTHONPATH+:=../2016/scripts
+
 ## Version 1.7.2 - April 12, 2015 ##
 
 ### Maya ###
