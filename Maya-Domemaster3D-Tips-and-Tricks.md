@@ -411,8 +411,28 @@ In recent versions of Maya, the `misss_physical` shader can be found in the Hype
 
 Mental Ray lens shaders can have a dark streaky line artifact occur when you are rendering with a camera inside a Maya Fluid Effects volume. If you are rendering with the LatLongStereo shader you can reduce the visibility of the artifact with the help of the LatLongStereo shader's **Zenith Mode** checkbox. 
 
-To adjust the Zenith mode, start by selecting the base camera rig object in the outliner. Then select the center camera lens shader in the attribute editor window. When you enable the Zenith mode, mental ray will render the camera rig with an orientation that faces the camera upright so it looks upwards on the Y-Axis and this moves the lens shader artifact into a 1 pixel high band that is barely noticeable along the center of the  horizontal axis.
-
 ![Enable the Zenith Mode](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fluid-effects/fluid-effects-zenith-fix.png)
+
+To compare the difference with the Zenith Mode enabled/disabled, lets add a Maya Fluid Effects 3D container to a Maya Scene. Change the scale of the **fluid1** object to a ScaleX/ScaleY/ScaleZ value of 10. 
+
+To get a starting fluid effect value to test the lens shader, open the Attribute Editor, and apply the **skyFog** preset to the container.
+
+Then add a LatLongStereo camera rig to the scene using the Domemaster3D shelf.
+
+To adjust the Zenith mode, start by selecting the base **LatLongStereoCamera** camera rig object in the outliner. Then select the center camera lens shader in the attribute editor window.
+
+Since the Zenith Mode checkbox is turned **OFF** by default, when you do a rendering you will see an image with a lens shader artifact like this:
+
+![Zenith Mode Off](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fluid-effects/fluid-zenith-mode-off.png)
+
+Select the `Center_LatLong_Stereo` tab in the attribute editor, and turn **ON** the Zenith Mode checkbox.
+
+When you enable the Zenith mode, mental ray will render the camera rig with an orientation that faces the camera upright so it looks upwards on the Y-Axis and this moves the lens shader artifact into a 1 pixel high band that is barely noticeable along the center of the  horizontal axis.
+
+Since the **Zenith Mode** checkbox will render the camera in an upright position, we need to rotate the camera rig's transform node with a **Rotate X** 90 value to get the same look as the default LatLong Stereo shader has with the Zenith Mode disabled.
+
+If we do a render at this point the lens shader artifact is greatly reduced and is a lot less visible:
+
+![Zenith Mode Off](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fluid-effects/fluid-zenith-mode-on.png)
 
 
