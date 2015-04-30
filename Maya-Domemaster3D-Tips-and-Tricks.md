@@ -6,6 +6,7 @@
 - [Native Maya Surface Materials Blurry Streak Fix](#native-maya-surface-materials-blurry-streak-fix)
 - [Using Mental Ray Physical Sun & Sky](#using-mental-ray-physical-sun--sky)
 - [Mental Ray Subsurface Shading and Lens Shaders](#mental-ray-subsurface-shading-and-lens-shaders)
+- [Maya Fluid Effects and Mental Ray Lens Shaders](#maya-fluid-effects-and-mental-ray-lens-shaders)
 
 # Setting up a new Maya Project #
 
@@ -405,3 +406,13 @@ The other mental ray SSS materials like `misss_fast_simple` and `misss_fast_skin
 In recent versions of Maya, the `misss_physical` shader can be found in the Hypershade's Create Bar under the **mental ray > Legacy** folder.
 
 ![misss_physical Node](http://www.andrewhazelden.com/projects/domemaster3D/wiki/subsurface/hypershade_createbar_misss_physical.png)
+
+## Maya Fluid Effects and Mental Ray Lens Shaders ##
+
+Mental Ray lens shaders can have a dark streaky line artifact occur when you are rendering with a camera inside a Maya Fluid Effects volume. If you are rendering with the LatLongStereo shader you can reduce the visibility of the artifact with the help of the LatLongStereo shader's **Zenith Mode** checkbox. 
+
+To adjust the Zenith mode, start by selecting the base camera rig object in the outliner. Then select the center camera lens shader in the attribute editor window. When you enable the Zenith mode, mental ray will render the camera rig with an orientation that faces the camera upright so it looks upwards on the Y-Axis and this moves the lens shader artifact into a 1 pixel high band that is barely noticeable along the center of the  horizontal axis.
+
+![Enable the Zenith Mode](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fluid-effects/fluid-effects-zenith-fix.png)
+
+
