@@ -437,7 +437,7 @@ Since the Zenith Mode checkbox is turned **OFF** by default, when you do a rende
 
 ![Zenith Mode Off](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fluid-effects/fluid-zenith-mode-off.png)
 
-Then select the center camera's lens shader in the attribute editor window by clicking on the `Center_LatLong_Stereo` tab in the attribute editor. Scroll down in the `Center_LatLong_Stereo` settings and turn **ON** the Zenith Mode checkbox.
+Select the center camera's lens shader in the attribute editor window by clicking on the `Center_LatLong_Stereo` tab in the attribute editor. Scroll down in the `Center_LatLong_Stereo` settings and turn **ON** the Zenith Mode checkbox.
 
 ![Enable the Zenith Mode](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fluid-effects/zenith-mode-checkbox.png)
 
