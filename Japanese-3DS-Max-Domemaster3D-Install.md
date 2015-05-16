@@ -157,12 +157,14 @@ Domemaster3Dレンズシェーダーはメンタルレイ用なので、「Rende
 # 3DS Max 2009～2015 64bit版への手動インストール #
 
 **ステップ 1.**  ZIPファイルを展開し、その中の"Domemaster3D"フォルダを以下の場所にコピーします。
+
 `C:\Program Files\Domemaster3D\`
 
 
 **ステップ 2.** 拡張子.miのインクルードファイルを3DS Maxのメンタルレイインクルードフォルダにコピーします。
 
 Domemaster3Dの.miインクルードファイルは下記の場所にあります。
+
 `C:\Program Files\Domemaster3D\max\shaders\include\`
 
 このDomemaster3Dメンタルレイシェーダーの.miインクルードファイルを、下記のいずれかの3DS Maxフォルダにコピーします。
@@ -178,6 +180,7 @@ Domemaster3Dの.miインクルードファイルは下記の場所にありま�
 **ステップ 3.** 拡張子.dllのライブラリファイルを3DS Maxメンタルレイライブラリフォルダにコピーします。
 
 Domemaster3Dの.dllシェーダーライブラリファイルは下記の場所にあります。
+
 `C:\Program Files\Domemaster3D\max\shaders\lib\`
 
 このDomemaster3Dメンタルレイシェーダーの.dllライブラリファイルを、下記のいずれかの3DS Maxフォルダにコピーします。
@@ -215,6 +218,7 @@ Domemaster3Dの.dllシェーダーライブラリファイルは下記の場所�
 スタートメニュー内の`Domemaster3D`フォルダにあるアンインストーラーから、**Domemaster3D**シェーダーのすべてのファイルを削除することができます。
 
 Windowsでは、Domemaster3Dのアンインストーラーは下記の場所にあります。
+
 `C:\Program Files\Domemaster3D\uninstall.exe`
 
 もしインストールを複数回行なっていると、アンインストール後にもいくつかの復元ファイルが`Domemaster3D`フォルダ内に残る場合があります。アンインストール後にこれらのファイルやフォルダを削除しても問題ありません。
