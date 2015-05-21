@@ -492,11 +492,11 @@ You can check your compiled .so architecture with the following commands:
 
 You can check your compiled .so architecture with the following commands:
 
-otool -L libvray_LatLongStereo.so  
-lipo -info libvray_LatLongStereo.so   
+	otool -L libvray_LatLongStereo.so  	
+	lipo -info libvray_LatLongStereo.so   
 
-otool -L libvray_DomemasterStereo.so  
-lipo -info libvray_DomemasterStereo.so   
+	otool -L libvray_DomemasterStereo.so  
+	lipo -info libvray_DomemasterStereo.so 
 
 ### Linux 64-bit ###
 
