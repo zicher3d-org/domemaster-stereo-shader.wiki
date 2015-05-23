@@ -18,23 +18,15 @@
         *    [Windows Parameters](#windows-parameters)
         *    [Mac Parameters](#mac-parameters)
         *    [Linux Parameters](#linux-parameters)
-*    [Rendering the Example Scenes](#rendering-the-example-scenes)      
+*    [Rendering the Example Scenes](#rendering-the-example-scenes)
 
-*    [Credits](#credits)
-*    [Version History](#version-history)
-*    [To Do List](#to-do-list)
-    +    [DomemasterStereo To Dos](#domemasterstereo-to-dos)
-    +    [Vray for Maya To Dos](#vray-for-maya-to-dos)
-    +    [Vray for 3DS Max To Dos](#vray-for-3ds-max-to-dos)
-    +    [Shader Testing To Dos](#shader-testing-to-dos)
-
-## Overview ##
+## <a name="overview"></a>Overview ##
 
 The Domemaster Stereo Shader is a set of fulldome stereo and latlong stereo production lens shaders for 3DS Max, Maya, Softimage, Houdini, Maxwell Studio, Mental Ray Standalone, Vray Standalone, and Arnold Standalone. The lens shaders are available for Mental Ray, Vray, and Arnold, and comes integrated in Maxwell Render version 3.1+.
 
 This guide covers the Vray Standalone version of the Domemaster3D Shaders.
 
-## Known Issues ##
+## <a name="known-issues"></a>Known Issues ##
 
 The current version of the Vray Domemaster3D shaders (as of 2015-05-23 ) is a development build.
 
@@ -42,13 +34,13 @@ The Vray Standalone version generally works without too many issues.
 
 More work needs to be done to apply a black overlay to the circular outside area of the domemaster frame. Right now the DomemasterStereo shader will fill the outside circular area in the frame with a solid color based upon the current data at the 0/0/0 X/Y/Z ray angle. Also the shader doesn't apply a circular alpha channel overlay yet.
 
-## Vray Standalone ##
+## <a name="vray-standalone"></a>Vray Standalone ##
 
 Right now the DomemasterStereo and LatLongStereo shaders are accessible from Vray Standalone and Vray RT version 2.5 / 3.0 using the `vray.exe` command line program. Until the Maya and 3DS Max shader integrations are complete you will have to add the DomemasterStereo and LatLongStereo camera parameters to your .vrscene files manually. 
 
 Andrew Hazelden's [Vray Syntax Highlighter](https://github.com/AndrewHazelden/Vray-Scene-Syntax-Highlighter) module for Notepad++, GEDIT, BBEdit, and TextWrangler is a good tool for simplifying the process of editing a .vrscene file.
 
-### DomemasterStereo in a VRSCENE File ###
+### <a name="domemasterstereo-in-a-vrscene-file"></a>DomemasterStereo in a VRSCENE File ###
 
 ![DomemasterStereo Renderings](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_standalone_domemasterStereo_render.png)
 
@@ -76,7 +68,7 @@ You can test this code out using the included vray example scene "vray 2 Domemas
      
 	vray.exe -sceneFile="vray 2 DomemasterStereo.vrscene"
 
-### LatLongStereo in a VRSCENE File ###
+### <a name="latlongstereo-in-a-vrscene-file"></a>LatLongStereo in a VRSCENE File ###
 
 ![LatLongStereo Renderings](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_standalone_LatLongStereo_render.png)
 
@@ -100,7 +92,7 @@ You can test this code out using the included vray example scene "vray 2 LatLong
       
     vray.exe -sceneFile="vray 2 LatLongStereo.vrscene" 
 
-## Vray Standalone Shader Installation ##
+## <a name="vray-standalone-shader-installation"></a>Vray Standalone Shader Installation ##
 
 ### Windows 64-bit ###
 
@@ -125,10 +117,9 @@ For Vray Standalone 2.5 the standard `VRAY_PLUGINS_x64` setting would be:
 `C:\Program Files\Chaos Group\V-Ray\Standalone for x64\bin\x64\vc101\plugins`
 
 
+## <a name="verify-the-shader-is-loaded-in-vray"></a>Verify the Shader is Loaded in Vray ##
 
-## Verify the Shader is Loaded in Vray ##
-
-### Vray Shader Parameters Screenshot ###
+### <a name="vray-shader-parameters-screenshot"></a>Vray Shader Parameters Screenshot ###
 
 ![Plgparams Listing the Shader Parameters](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_plugin_parameters.png)  
 
@@ -136,29 +127,29 @@ For Vray Standalone 2.5 the standard `VRAY_PLUGINS_x64` setting would be:
 
 ![Plgparams Listing the Shader Parameters on the Mac 2](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_mac_plugin_params_domemasterstereo.png)  
 
-### Listing the Nodes ###
+### <a name="listing-the-nodes"></a>Listing the Nodes ###
 
 You can list all of the active Vray Shader nodes using the plugin parameters tool:
 
-#### Windows Node List ####
+#### <a name="windows-node-list"></a>Windows Node List ####
 
 `cd C:\Program Files\Chaos Group\V-Ray\Standalone for x64\bin\x64\vc101\`  
 `plgparams.exe -list`
 
-#### Mac Node List ####
+#### <a name="mac-node-list"></a>Mac Node List ####
 
 `cd /Applications/ChaosGroup/V-Ray/Standalone_for_snow_leopard_x86/bin/snow_leopard_x86/gcc-4.2/`  
 `./plgparams.bin -list`
 
-#### Linux Node List ####
+#### <a name="linux-node-list"></a>Linux Node List ####
 
 `./plgparams.bin -list`
 
-### Node Parameters ###
+### <a name="node-parameters"></a>Node Parameters ###
 
 If you run the plgparams with the shader name listed you can see the individual node parameters. If you get a plgparams error asking for the -plugindir that means you are missing the vray plugins environment variable such as `VRAY_PLUGINS_x64` or `VRAY_PLUGINS_x86`.
 	
-#### plgparams.exe DomemasterStereo ####
+#### <a name="plgparamsexe-domemasterstereo"></a>plgparams.exe DomemasterStereo ####
 
 	Parameters for plugin 'DomemasterStereo'
 	  camera: integer = 0, Center, Left, Right Camera Views
@@ -175,7 +166,7 @@ If you run the plgparams with the shader name listed you can see the individual 
 	  flip_y: bool = false, Flip Y
     neck_offset: float = 0, Neck Offset
 
-#### plgparams.exe LatLongStereo ####
+#### <a name="plgparamsexe-latlongstereo"></a>plgparams.exe LatLongStereo ####
 
 	Parameters for plugin 'LatLongStereo'
 	  camera: integer = 0, Center, Left, Right Camera Views
@@ -197,23 +188,23 @@ If you run the plgparams with the shader name listed you can see the individual 
     // Error: Error loading plugin library "C:\Program Files\Autodesk\Maya2015\vray\vrayplugins\vray_DomemasterStereo.dll" (127): The specified procedure could not be found. //   
     // Error: Error loading plugin library "C:\Program Files\Autodesk\Maya2015\vray\vrayplugins\vray_LatLongStereo.dll" (127): The specified procedure could not be found. //   
 
-#### Windows Parameters ####
+#### <a name="windows-parameters"></a>Windows Parameters ####
 
 `plgparams.exe DomemasterStereo`  
 `plgparams.exe LatLongStereo`  
 
-#### Mac Parameters ####
+#### <a name="mac-parameters"></a>Mac Parameters ####
 
 `./plgparams.bin DomemasterStereo`  
 `./plgparams.bin LatLongStereo`  
 
-#### Linux Parameters ####
+#### <a name="linux-parameters"></a>Linux Parameters ####
 
 `./plgparams.bin DomemasterStereo`  
 `./plgparams.bin LatLongStereo`  
 
 
-## Rendering the Example Scenes ##
+## <a name="rendering-the-example-scenes"></a>Rendering the Example Scenes ##
 
 If you navigate to the Domemaster3D vray scenes folder you can try rendering the sample vray standalone vrscene files.
 
