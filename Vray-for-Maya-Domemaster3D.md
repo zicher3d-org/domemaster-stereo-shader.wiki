@@ -7,21 +7,21 @@
     +    [VRay LatLongStereo Camera](#vray-latlongstereo-camera)
     +    [Removing a Lens Shader](#removing-a-lens-shader)
 *    [Maya Shader Installation](#maya-shader-installation)
-    +    [Windows 64-bit](#windows-64-bit-2)
-    +    [Mac 64-bit](#mac-64-bit)
+    +    [Windows 64-bit](#windows-64-bit)
+    +    [Mac OS 64-bit](#mac-os-64-bit)
     +    [Linux 64-bit](#linux-64-bit)
 *    [Compiling Instructions](#compiling-instructions)
-    +    [Windows 64-bit](#windows-64-bit-3)
-    +    [Mac OS X 64-bit](#mac-os-x-64-bit)
-    +    [Linux 64-bit](#linux-64-bit-1)
+    +    [Windows 64-bit](#windows-64-bit-compile)
+    +    [Mac OS 64-bit](#mac-os-64-bit-compile)
+    +    [Linux 64-bit](#linux-64-bit-compile)
 
-## Overview ##
+## <a name="overview"></a>Overview ##
 
 The Domemaster Stereo Shader is a set of fulldome stereo and latlong stereo production lens shaders for 3DS Max, Maya, Softimage, Houdini, Maxwell Studio, Mental Ray Standalone, Vray Standalone, and Arnold Standalone. The lens shaders are available for Mental Ray, Vray, and Arnold, and comes integrated in Maxwell Render version 3.1+.
 
 This guide covers the Vray for Maya version of the Domemaster3D Shaders.
 
-## Known Issues ##
+## <a name="known-issues"></a>Known Issues ##
 
 The current version of the Vray Domemaster3D shaders (as of 2015-05-23 ) is a development build.
 
@@ -29,7 +29,7 @@ More work needs to be done to apply a black overlay to the circular outside area
 
 The Maya integration is still a work in progress. The Domemaster3D shaders are now active in the Maya render view and the custom Vray Extra Attributes are linked into the Vray for Maya .vrscene exporter when the lens shaders are added as Vray Extra Attributes on the camera shape node.
 
-## Adding a Vray Lens Shader in Maya #
+## <a name="adding-a-vray-lens-shader-in-maya"></a>Adding a Vray Lens Shader in Maya #
 
 You can add a custom Vray lens shader to a Maya camera using the **VRay Extra Attributes** feature. 
 
@@ -49,16 +49,16 @@ The `Post Translate Python Script` field is set to use the following python code
     reload(domeVrayRender)
     domeVrayRender.domeVrayTranslator()
 
-### VRay DomemasterStereo Camera ###
+### <a name="vray-domemasterstereo-camera"></a>VRay DomemasterStereo Camera ###
 
 ![VRay DomemasterStereo Camera](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_DomemasterStereoCamera.png)
 
-### VRay LatLongStereo Camera ###
+### <a name="vray-latlongstereo-camera"></a>VRay LatLongStereo Camera ###
 
 ![VRay LatLongStereo Camera](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_LatLongStereoCamera.png)
 
 
-### Removing a Lens Shader ###
+### <a name="removing-a-lens-shader"></a>Removing a Lens Shader ###
 
 You can remove a vray lens shader from a Maya camera by opening the `Attributes > VRay` menu and unchecking the specific lens shader. This will remove the lens shader's attributes that are listed in the `Extra VRay Attributes` section.
 
@@ -67,9 +67,9 @@ You can remove a vray lens shader from a Maya camera by opening the `Attributes 
 You can also delete the python code in the **Mel/Python Callbacks** `Post Translate Python Script` field if you want to completly remove all references to the Domemaster3D shader elements from the Maya scene file.
 ![Clearing the Python Translator](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/clear-post-translate-python-script.png)
 
-## Maya Shader Installation ##
+## <a name="maya-shader-installation"></a>Maya Shader Installation ##
 
-### Windows 64-bit ###
+### <a name="windows-64-bit"></a>Windows 64-bit ###
 
 **Step 1.** Download the [Visual Studio 2013 (VC++ 12.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=40784).
 
@@ -98,7 +98,7 @@ Vray Script Files:
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
 
-### Mac 64-bit ###
+### <a name="mac-64-bit"></a>Mac 64-bit ###
 
 **Step 1.**
 Copy the .so files to the vray-plugins directory:  
@@ -126,7 +126,7 @@ Vray Script Files:
 
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-### Linux 64-bit ###
+### <a name="linux-64-bit"></a>Linux 64-bit ###
 
 **Step 1.**
 Copy the .so files to the vray-plugins directory:  
@@ -154,9 +154,9 @@ Vray Script Files:
     
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-## Compiling Instructions ##
+## <a name="compiling-instructions"></a>Compiling Instructions ##
 
-### Windows 64-bit ###
+### Windows 64-bit Compile ###
 
 **Step 1.** Install Visual Studio 2013 Community Edition and Vray Standalone (which includes a copy of the Vray plugin SDK).
 
@@ -178,7 +178,7 @@ If you are running an older version of Visual Studio you can use the legacy Micr
 `vray_LatLongStereo.dsp`  
 
 
-### Mac OS X 64-bit ###
+### <a name="mac-os-64-bit-compile"></a>Mac OS X 64-bit Compile ###
 
 The first version of Vray for Mac OS X support has been added to the lens shaders. Mac OS X 10.9 Mavericks or 10.10 Yosemite is required to use the lens shaders.
 
@@ -208,6 +208,6 @@ You can check your compiled .so architecture with the following commands:
 	lipo -info libvray_DomemasterStereo.so 
 
 
-### Linux 64-bit ###
+### <a name="linux-64-bit-compile"></a>Linux 64-bit Compile ###
 
 At this point a few of the required Vray on Linux shader compiling details are not known by the Domemaster3D developer. This means Linux support is currently a work-in-progress endeavour.
