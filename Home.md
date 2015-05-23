@@ -71,4 +71,5 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 -  [Vray for Maya Domemaster3D](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Vray-for-Maya-Domemaster3D)
 -  [Vray for Max Domemaster3D](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Vray-for-Max-Domemaster3D)
 -  [Vray Standalone Domemaster3D Install](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Vray-Standalone-Domemaster3D-Install)
+-  [Vray Domemaster3D Version History](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Vray-Domemaster3D-Version-History)
 
