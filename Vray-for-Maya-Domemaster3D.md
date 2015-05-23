@@ -8,7 +8,7 @@
     +    [Removing a Lens Shader](#removing-a-lens-shader)
 *    [Maya Shader Installation](#maya-shader-installation)
     +    [Windows 64-bit](#windows-64-bit)
-    +    [Mac OS 64-bit](#mac-os-64-bit)
+    +    [Mac OS 64-bit](#mac-64-bit)
     +    [Linux 64-bit](#linux-64-bit)
 *    [Compiling Instructions](#compiling-instructions)
     +    [Windows 64-bit](#windows-64-bit-compile)
