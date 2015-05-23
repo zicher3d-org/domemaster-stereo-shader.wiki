@@ -6,13 +6,13 @@
 *    [Vray RT for 3DS Max Shader Installation](#vray-rt-for-3ds-max-shader-installation)
 *    [Vray for 3DS Max Lens Shaders](#vray-for-3ds-max-lens-shaders)
 
-## Overview ##
+## <a name="overview"></a>Overview ##
 
 The Domemaster Stereo Shader is a set of fulldome stereo and latlong stereo production lens shaders for 3DS Max, Maya, Softimage, Houdini, Maxwell Studio, Mental Ray Standalone, Vray Standalone, and Arnold Standalone. The lens shaders are available for Mental Ray, Vray, and Arnold, and comes integrated in Maxwell Render version 3.1+.
 
 This guide covers the Vray for 3DS Max version of the Domemaster3D Shaders.
 
-## Known Issues ##
+## <a name="known-issues"></a>Known Issues ##
 
 The current version of the Vray Domemaster3D shaders (as of 2015-05-23 ) is a development build.
 
@@ -20,7 +20,7 @@ More work needs to be done to apply a black overlay to the circular outside area
 
 The first working version of the 3DS Max source code has been added and there are development shader builds for Vray 3.0 on 3DS Max 2015 and 3DS Max 2014, and Vray 2.5 for 3DS Max 2015, and Vray 2.4 for 3DS Max 2013.
 
-## Vray for 3DS Max Shader Installation ##
+## <a name="vray-for-3ds-max-shader-installation"></a>Vray for 3DS Max Shader Installation ##
 
 There are now Vray 2.4 for 3DS Max 2013, Vray 2.5 for 3DS Max 2015, Vray 3.0 for 3DS Max 2015, and Vray 3.0 for 3DS Max 2014 builds of the Domemaster3D shaders.
 
@@ -51,7 +51,7 @@ If you get an "Error Loading Plugin-DLL" error message in 3DS Max when when you 
 
 ![Visual Studio 2013 Library Missing Error](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray-max-no-vs2013-libs.png)
     
-## Vray RT for 3DS Max Shader Installation ##
+## <a name="vray-rt-for-3ds-max-shader-installation"></a>Vray RT for 3DS Max Shader Installation ##
 
 ### Windows 64-bit ###
 
@@ -80,7 +80,7 @@ Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in
 
 Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
 
-## Vray for 3DS Max Lens Shaders ##
+## <a name="vray-for-3ds-max-lens-shaders"></a>Vray for 3DS Max Lens Shaders ##
 
 Here are two screenshots showing the Vray for 3DS Max beta versions of the Domemaster3D lens shaders.
 
