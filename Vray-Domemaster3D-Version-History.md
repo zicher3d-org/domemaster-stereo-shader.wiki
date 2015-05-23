@@ -1,11 +1,12 @@
-## Credits ##
+## <a name="credits"></a>Credits ##
 
-- Roberto Ziche created the original `domeAFL_FOV_Stereo` and `LatLong_Stereo` shader for mental ray on 3DS Max.
-- Andrew Hazelden ported the shader to Vray.
+- Roberto Ziche created the original `domeAFL_FOV_Stereo` and `LatLong_Stereo` shader for mental ray on 3DS Max, and finished the Vray for Max shader port.
+- Andrew Hazelden ported the shaders to Maya and Softimage, and added support for Vray and Arnold.
 - Daniel Ott created the original 2D `domeAFL_FOV` for mental ray.
 - Thanks to Trygve Wastvedt for his help in getting the Vray for 3DS Max port started.
+- Thanks to Toshiyuki Takahei for preparing the Japanese translations of the Domemaster3D Wiki pages.
 
-## To Do List ##
+## <a name="todo-list"></a>To Do List ##
 
 ### DomemasterStereo To Dos ###
 
@@ -29,7 +30,7 @@
 - Generate a .vrscene file with screen space texture maps linked into the DomemasterStereo and LatLongStereo attributes. Verify the Maya/3DS Max/Softimage releases can all work with Vray Standalone.
 
 
-## Version History ##
+## <a name="version-history"></a>Version History ##
 
 ### 2015-05-21 ###
 
