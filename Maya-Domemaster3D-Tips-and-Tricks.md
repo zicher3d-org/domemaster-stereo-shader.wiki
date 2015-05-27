@@ -261,7 +261,7 @@ This is a cropped fisheye rendering of a planet that is textured using a mia_mat
 
 The mental ray file texturing node connections can be tedious to set up so three new material presets were added to the Domemaster3D shelf.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/Domemaster3D-shelf-materials.jpg)
+![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/Domemaster3D-shelf-materials-v1.7.jpg)
  
 ## Color Material Node Connections ##
 
