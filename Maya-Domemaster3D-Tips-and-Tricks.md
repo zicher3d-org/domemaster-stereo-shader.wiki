@@ -259,7 +259,7 @@ This is a cropped fisheye rendering of a planet that is textured using a mia_mat
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/blurry-streak-artifact-mental-ray-mia_material.jpg)
 
-The mental ray file texturing node connections can be tedious to set up so two new material presets were added to the Domemaster3D shelf.
+The mental ray file texturing node connections can be tedious to set up so three new material presets were added to the Domemaster3D shelf.
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/Domemaster3D-shelf-materials.jpg)
  
