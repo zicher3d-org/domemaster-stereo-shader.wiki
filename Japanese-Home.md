@@ -30,10 +30,10 @@ This is the Japanese Wiki table of contents section. You can read the [English v
 -  [3DS Max Domemaster3D Install](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-3DS-Max-Domemaster3D-Install)
 -  [3DS Max Domemaster3D Tips and Tricks](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-3DS-Max-Domemaster3D-Tips-And-Tricks)
 -  [Bundled Assets](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Bundled-Assets)
+-  [Starglobe Tool](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Starglobe-Tool)
 
 <!-- English Comment: Maya Wiki Pages Section -->
 ## Maya Wiki Pages ##
-
 
 -  [Maya Domemaster3D Install](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Install)
 -  [Maya Domemaster3D Shelf](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Shelf)
