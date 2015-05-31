@@ -12,7 +12,7 @@
 
 # 3DS Maxへのインストール方法 #
 
-インストーラーを使えば、64bit版のDomemaster3Dレンズシェーダーを3DS Max 2009-2015に簡単にインストールすることができます。インストールの際に、どのバージョンの3DS Maxでシェーダーを利用するか選択できます。
+インストーラーを使えば、64bit版のDomemaster3Dレンズシェーダー（以下、Domemaster3Dと呼びます）を3DS Max 2009-2015に簡単にインストールすることができます。インストールの際に、どのバージョンの3DS Maxでシェーダーを利用するか選択できます。
 
 ![3DS Maxインストール設定](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/3dsmax-installer-options.png)
 
@@ -20,19 +20,19 @@
 
 ![3DS Maxシェーダー格納場所の指定](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/3dsmax-installer-shaders-directory.png)
 
-Domemaster3Dレンズシェーダーのインストーラーは、ハードディスクに新しいフォルダを作ってマニュアルやテクスチャ画像、ソースコード、アンインストーラーなどを格納します。
+Domemaster3Dのインストーラーは、ハードディスクに新しいフォルダを作ってマニュアル、テクスチャ画像、ソースコード、アンインストーラーなどを格納します。
 
 このフォルダは下記の場所に作成されます。
 
 `C:\Program Files\Domemaster3D`
 
-Domemaster3Dレンズシェーダーのlibおよびincludeファイルは下記のフォルダにコピーされます。3DS Maxのレンダーノードとしてこれらを手動でインストールすることもできます。
+Domemaster3Dのlibおよびincludeファイルは下記のフォルダにコピーされます。3DS Maxのレンダーノードとしてこれらを手動でインストールすることもできます。
 
 `C:\Program Files\Domemaster3D\max\shaders`
 
 ## インストーラー ##
 
-Domemaster3Dレンズシェーダーのインストーラーはオープンソースの[Bitrock InstallBuilderの](http://installbuilder.bitrock.com/)によって作成されています。
+Domemaster3Dのインストーラーはオープンソースの[Bitrock InstallBuilderの](http://installbuilder.bitrock.com/)によって作成されています。
 
 ![Bitrock InstallBuilder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bitrock_installer.png)
 
@@ -47,7 +47,7 @@ Domemaster3Dレンズシェーダーのインストーラーはオープンソ�
 - `LatLong Stereo Shader`
 - `rob_lookup_background`
 
-Domemaster3Dレンズシェーダーはメンタルレイ用なので、「Render Setup」ウィンドウを開いて使用するレンダラ―を[NVIDIA mental ray]に変更する必要があります。
+Domemaster3Dはメンタルレイ用なので、「Render Setup」ウィンドウを開いて使用するレンダラ―を[NVIDIA mental ray]に変更する必要があります。
 
 ![使用するレンダラ―の変更](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/1-max-render-setup-assign-renderer.png)
 
@@ -55,7 +55,7 @@ Domemaster3Dレンズシェーダーはメンタルレイ用なので、「Rende
 
 [レンズ]パラメーターの横にボタンがあります。接続されているノードがあれば、レンズシェーダーの名前がボタンに表示されます。接続されていなければ[None]と表示されているはずです。
 
-新しくレンズシェーダーを追加するには、レンズシェーダーボタンをクリックして「Material/Map Browser」ウィンドウにレンズシェーダーの一覧を表示します。Domemaster3Dレンズシェーダーは緑色に強調表示されています。
+新しくレンズシェーダーを追加するには、レンズシェーダーボタンをクリックして「Material/Map Browser」ウィンドウにレンズシェーダーの一覧を表示します。下図ではDomemaster3Dのレンズシェーダーを緑色に強調表示しています。
 
 ![Map Browser内のレンズシェーダー](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/2-max-render-setup-camera-shaders-lens.png)
 
@@ -85,23 +85,17 @@ Domemaster3Dレンズシェーダーはメンタルレイ用なので、「Rende
 
 **Dome Radius** (焦点面): カメラからの視線が交差する距離を設定します。これは視差がゼロになる距離を表しており、実際のドーム半径というわけではありません。
 
-**Dome Forward Tilt**: ドームの傾斜角を設定します。この値は
-
-**Dome Tilt Compensation**が有効な場合に使用されます。
+**Dome Forward Tilt**: ドームの傾斜角を設定します。この値は**Dome Tilt Compensation**が有効な場合に使用されます。
 
 **Camera Separation**: 左右のカメラ間の距離を設定します。
 
-**Separation Multiplier**: ０から1までの値で
-
-**Camera Separation**に乗算されます。このパラメータはスクリーン座標系にグレースケールのテクスチャー画像をマッピングすることで使用されます。これにより、部分的に立体視効果を強調したり除去したりすることができます。
+**Separation Multiplier**: ０から1までの値で**Camera Separation**に乗算されます。このパラメータはスクリーン座標系にグレースケールのテクスチャー画像をマッピングすることで使用されます。これにより、部分的に立体視効果を強調したり除去したりすることができます。
 
 **Turn Multiplier**: ０から1までの乗算値で首の向きを設定します。このパラメータはスクリーン座標系にグレースケールのテクスチャー画像をマッピングすることで使用されます。例えば、ドームの天頂を見上げる時には正面を向いている、などの設定に使用されます。
 
 **Head Tilt**: ０から1までの乗算値（0.5が通常状態）でカメラ(または首）の左右の傾きを設定します。このパラメータはスクリーン座標系にグレースケールのテクスチャー画像をマッピングすることで使用されます。０で90度左に、1で90度右に傾きます。
 
-**Dome Tilt Compensation**: このパラメータを有効化することで、
-
-**Dome Forward Tilt**パラメータで指定した角度だけすべての計算値をずらします。これによってドームが前傾している場合にも全天周カメラや観客の頭が水平を向くようになります。
+**Dome Tilt Compensation**: このパラメータを有効化することで、**Dome Forward Tilt**パラメータで指定した角度だけすべての計算値をずらします。これによってドームが前傾している場合にも全天周カメラや観客の頭が水平を向くようになります。
 
 注意: 各種のMultiplier用のテクスチャ画像や傾斜設定は、ドームの傾斜ごとに適切なものを作成する必要があります。
 
@@ -126,9 +120,7 @@ Domemaster3Dレンズシェーダーはメンタルレイ用なので、「Rende
 
 **Camera Separation**: 左右のカメラ間の距離を設定します。
 
-**Separation Multiplier**: ０から1までの値で
-
-**Camera Separation**に乗算されます。このパラメータはスクリーン座標系にグレースケールのテクスチャー画像をマッピングすることで使用されます。これにより、部分的に立体視効果を強調したり除去したりすることができます。
+**Separation Multiplier**: ０から1までの値で**Camera Separation**に乗算されます。このパラメータはスクリーン座標系にグレースケールのテクスチャー画像をマッピングすることで使用されます。これにより、部分的に立体視効果を強調したり除去したりすることができます。
 
 **Zenith Mode**: `LatLong Stereo`レンズシェーダーでの立体効果の適用方法を設定します。Zenith Modeのチェックを外すと、水平方向のみに立体視を適用します。チェックを入れると、`DomeAFL FOV`や`Domemaster Stereo Shader`と同様に垂直方向で天頂まで見上げられる立体視効果を適用します。
 
@@ -165,17 +157,15 @@ Domemaster3Dレンズシェーダーはメンタルレイ用なので、「Rende
 # 3DS Max 2009～2015 64bit版への手動インストール #
 
 **ステップ 1.**  ZIPファイルを展開し、その中の"Domemaster3D"フォルダを以下の場所にコピーします。
-
 `C:\Program Files\Domemaster3D\`
 
 
 **ステップ 2.** 拡張子.miのインクルードファイルを3DS Maxのメンタルレイインクルードフォルダにコピーします。
 
 Domemaster3Dの.miインクルードファイルは下記の場所にあります。
-
 `C:\Program Files\Domemaster3D\max\shaders\include\`
 
-このDomemaster3Dメンタルレイシェーダーの.miインクルードファイルを、下記のいずれかの3DS Maxフォルダにコピーします。
+このDomemaster3Dの.miインクルードファイルを、下記のいずれかの3DS Maxフォルダにコピーします。
 
     C:\Program Files\Autodesk\3ds Max 2015\NVIDIA\shaders_autoload\mentalray\include
     C:\Program Files\Autodesk\3ds Max 2014\NVIDIA\shaders_autoload\mentalray\include
@@ -188,7 +178,6 @@ Domemaster3Dの.miインクルードファイルは下記の場所にありま�
 **ステップ 3.** 拡張子.dllのライブラリファイルを3DS Maxメンタルレイライブラリフォルダにコピーします。
 
 Domemaster3Dの.dllシェーダーライブラリファイルは下記の場所にあります。
-
 `C:\Program Files\Domemaster3D\max\shaders\lib\`
 
 このDomemaster3Dメンタルレイシェーダーの.dllライブラリファイルを、下記のいずれかの3DS Maxフォルダにコピーします。
@@ -210,11 +199,11 @@ Domemaster3Dの.dllシェーダーライブラリファイルは下記の場所�
 
 # アンインストールの詳細 #
 
-インストーラーは**Domemaster3D**シェーダーのフォルダをスタートメニュー内に作成します。**Domemaster3D**をアンインストールする場合には、Windowsの**スタートメニュー**からこの`Domemaster3D`フォルダ内にあるアンインストーラーを実行します。
+インストーラーはDomemaster3Dのフォルダをスタートメニュー内に作成します。Domemaster3Dをアンインストールする場合には、Windowsの**スタートメニュー**からこの`Domemaster3D`フォルダ内にあるアンインストーラーを実行します。
 
 ## スタートメニューからのアンインストール ##
 
-古いバージョンの**Domemaster3D**をアンインストールするには、スタートメニューからアンインストーラーを実行するのが一番簡単です。
+古いバージョンのDomemaster3Dをアンインストールするには、スタートメニューからアンインストーラーを実行するのが一番簡単です。
 
 ![スタートメニュー](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/Domemaster3D-Uninstaller.png)
 
@@ -223,10 +212,12 @@ Domemaster3Dの.dllシェーダーライブラリファイルは下記の場所�
 
 ![Domemaster3Dプログラムフォルダ](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/Domemaster-Program-Folder.png)
 
-スタートメニュー内の`Domemaster3D`フォルダにあるアンインストーラーから、**Domemaster3D**シェーダーのすべてのファイルを削除することができます。
+スタートメニュー内の`Domemaster3D`フォルダにあるアンインストーラーから、Domemaster3Dシェーダーのすべてのファイルを削除することができます。
 
-Windowsでは、Domemaster3Dのアンインストーラーは下記の場所にあります。
-
+Domemaster3Dのアンインストーラーは下記の場所にあります。
 `C:\Program Files\Domemaster3D\uninstall.exe`
 
 もしインストールを複数回行なっていると、アンインストール後にもいくつかの復元ファイルが`Domemaster3D`フォルダ内に残る場合があります。アンインストール後にこれらのファイルやフォルダを削除しても問題ありません。
+
+
+<bt><br><div style="text-align: right;">（翻訳: 株式会社オリハルコンテクノロジーズ 高幣俊之）</div>
