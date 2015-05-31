@@ -25,6 +25,7 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 -  [3DS Max Domemaster3D Install](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/3DS-Max-Domemaster3D-Install)
 -  [3DS Max Domemaster3D Tips and Tricks](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/3DS-Max-Domemaster3D-Tips-And-Tricks)
 -  [Bundled Assets](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Bundled-Assets)
+-  [Starglobe Tool](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Starglobe-Tool)
 
 ## Maya Wiki Pages ##
 
