@@ -55,7 +55,7 @@ This is the Japanese Wiki table of contents section. You can read the [English v
 -  [Maya Getting Started Guide](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Getting-Started-Guide)
 -  [Maya Histogram](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Histogram)
 -  [Maya mentalrayTexture Image Sequences](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-mentalrayTexture-Image-Sequences)
--  [StarglobeTool](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-StarglobeTool)
+-  [Starglobe Tool](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Starglobe-Tool)
 
 <!-- English Comment: Softimage Wiki Pages Section -->
 ## Softimage Wiki Pages ##
@@ -66,7 +66,7 @@ This is the Japanese Wiki table of contents section. You can read the [English v
 -  [Softimage Domemaster3D Dome Viewer](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-DomeViewer)
 -  [Softimage Domemaster3D Version History](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Softimage-Domemaster3D-Version-History)
 -  [Softimage LatLong 2D](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Softimage-LatLong)
--  [StarglobeTool](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-StarglobeTool)
+-  [Starglobe Tool](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Starglobe-Tool)
 
 <!-- English Comment: Arnold Wiki Pages Section -->
 ## Arnold Wiki Pages ##
