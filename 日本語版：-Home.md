@@ -53,7 +53,6 @@
 -  [Maya版のドーム映像ネットワークレンダリング（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Fulldome-Network-Rendering)
 -  [Maya版のFulldomeIBL（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-FulldomeIBL)
 -  [Maya版の銀河生成ツール（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Galaxy-Creator)
--  [Maya版のスタートガイド（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Getting-Started-Guide)
 -  [Maya版のHistogramツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Histogram)
 -  [Maya版のLatLong_Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：Maya-LatLong_Stereo)
 -  [Maya版のmentalrayTexture連番画像（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-mentalrayTexture-Image-Sequences)
