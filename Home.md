@@ -2,7 +2,7 @@
 
 Click the **[Pages Tab](_pages)** to start browsing the fulldome stereo wiki contents. If you are new to Domemaster3D based fulldome production, you can read the [Maya Domemaster3D Tips and Tricks](Maya-Domemaster3D-Tips-and-Tricks) page or the  [`Maya DomeAFL_FOV_Stereo`](Maya-DomeAFL_FOV_Stereo) page for a summary of the general rendering workflow.
 
-This Wiki table of contents section is in English, you can read the [Japanese translated version here](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Home).
+This Wiki table of contents section is in English, you can read the [Japanese translated version here](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Home).
 
 ## Installation Topics ##
 
