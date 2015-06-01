@@ -7,9 +7,9 @@ This is the Japanese Wiki table of contents section. You can read the [English v
 <!-- English Comment: Installation Topics Section-->
 ## Installation Topics ##
 
--  [3DS Max Domemaster3D Install](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-3DS-Max-Domemaster3D-Install)  
--  [Maya Domemaster3D Install](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Install)  
--  [Softimage Domemaster3D Install](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Softimage-Domemaster3D-Install) 
+-  [3DS Max版 Domemaster3Dのインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-3DS-Max-Domemaster3D-Install)  
+-  [Maya版 Domemaster3Dのインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Install)  
+-  [Softimage版 Domemaster3Dのインストール (翻訳中)](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Softimage-Domemaster3D-Install) 
 
 <!-- English Comment: General Topics Section -->
 ## General Topics ##
