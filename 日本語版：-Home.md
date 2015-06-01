@@ -44,7 +44,7 @@
 -  [ドーム内反射のシミュレーション](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-CrossBounce-Simulation)
 -  [Maya版の診断ツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Dome-Diagnostics-Tool)
 -  [Maya版のDomeAFL_FOV_Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-DomeAFL_FOV_Stereo)
--  [Maya版のLatLong_Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-LatLong_Stereo)
+-  [Maya版のLatLong_Stereo（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-LatLong_Stereo)
 -  [Maya版のDomeGridツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-DomeGrid)
 -  [DomeViewerツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-DomeViewer)
 -  [Maya版のコンパイル](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Shader-Compiling)
