@@ -213,7 +213,7 @@ Mayaのビューポートで作業する際、カメラリグを通して見た�
 
 もしレンダリング結果でサーフェースマテリアルのテクスチャ上にぼやけた線状のゴミが発生したら、これはMayaの標準のファイルテクスチャノードによるメンタルレイのテクスチャサンプリングエラーが原因です。この問題の解決法は、標準の`mentalrayTexture`ノードを使ってサーフェースマテリアルにテクスチャを貼ることです。
 
-このメンタルレイのドームマスターレンダリング時に発生するテクスチャのゴミの問題について、詳細はwiki [domeAFL向けに最適化されたサーフェースマテリアルの作成](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks jp#domeAFL向けに最適化されたサーフェースマテリアルの作成)を参照して下さい。
+このメンタルレイのドームマスターレンダリング時に発生するテクスチャのゴミの問題について、詳細はwiki [domeAFL向けに最適化されたサーフェースマテリアルの作成](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Tips-and-Tricks#domeAFL向けに最適化されたサーフェースマテリアルの作成)を参照して下さい。
 
 Domemaster3Dシェルフには`Color Material`、`Color + Bump Material`, and `Color Image Sequence Material`という３つのツールが用意されており、簡単にmentalrayTextureを使ったメンタルレイのシェーディングネットワークを作り始めることができます。
 
