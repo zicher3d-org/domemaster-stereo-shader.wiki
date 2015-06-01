@@ -1,3 +1,5 @@
+**Note:** This Wiki page is a legacy article. The suggested way to set up a new scene with the Domemaster3D shaders is to use the Domemaster3D shelf tools, or the Domemaster3D menu items that are accessible in the rendering menu set. This page is being retained in the Wiki as it provides a bit of insight into the connection methods that are used by the Domemaster3D internal MEL script functions.
+
 # Table of Contents #
 
 -  [Introduction](#introduction)
