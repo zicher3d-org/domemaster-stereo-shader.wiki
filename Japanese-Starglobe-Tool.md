@@ -34,38 +34,37 @@ Maya版のStarglobeツールはDomemaster3Dシェルフ内にあり、わずか�
 
 ![Maya版のStarglobeシェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/starglobe-shelf-item.png)
 
-When you run the starglobe tool you can use the *Attach to Camera* options menu to select a camera in your scene. This menu item will cause the starglobe mesh to be point constrained to your fulldome camera rig.
+Starglobeツールを実行する際に、*[Attach to Camera]*プルダウンメニューを使ってシーン内のカメラを選択し、星空メッシュをこのカメラの位置にコンストレイン設定をすることができます。
 
-This point constrain technique creates the impression of an infinitely large starry backdrop by causing the starglobe to follow the camera around the scene. The point constraint still allows you to rotate the view freely around the night sky backdrop using the standard Maya view navigation tools.
+このコンストレイン設定によってカメラの動きに星空の背景が追従し、無限遠の星空のように見せることができます。コンストレイン設定をしてもMayaのナビゲーションツールで星空の背景を自由に見回すことはできます。
 
-![Starglobe tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/starglobe-1.4b7.png)
+![Starglobeツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/starglobe-1.4b7.png)
 
-The new starglobe tool is based upon Jason Fletcher's starglobe texture map that is explained on the blog post "Stars to Surround the Scene":
-
+新しいStarglobeツールはJason Fletcherのブログ記事"Stars to Surround the Scene"にある星空テクスチャ画像を使用しています。
 [http://thefulldomeblog.com/2013/06/22/stars-to-surround-the-scene/](http://thefulldomeblog.com/2013/06/22/stars-to-surround-the-scene/)
 
-# Starglobe Resources #
+# Starglobeのリソース #
 
-## Models ##
-The starglobe models are stored in the `C:\Program Files\Domemaster3D\sourceimages` folder on Windows.
+## モデル ##
+星空モデルはWindows版では`C:\Program Files\Domemaster3D\sourceimages`フォルダに置かれています。
 
-The model `starglobe.obj` is an all quads based polygon sphere with a custom UV layout that is optimized to avoid texture pinching at the poles.
+`starglobe.obj`モデルは独自のUV座標系を持つ四辺形ポリゴンベースの球体メッシュで、軸付近でテクスチャ画像がねじ曲ったように歪でしまうことがないよう最適化されています。
 
-The model `starglobe_mesh.ma` has the same geometry as the starglobe.obj model but is stored in a Maya ascii file.
+`starglobe_mesh.ma`モデルはstarglobe.objモデルと同じもので、MayaのASCIIフォーマットで保存されています。
 
-![quadsphere mesh](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/quadsphere-geometry.png)
+![四辺形ポリゴンベースの球体メッシュ](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/quadsphere-geometry.png)
 
-## Textures ##
+## テクスチャ画像 ##
 
-The starglobe textures are stored in the `C:\Program Files\Domemaster3D\sourceimages` folder on Windows.
+星空テクスチャ画像はWindows版では`C:\Program Files\Domemaster3D\sourceimages`フォルダに置かれています。
 
-The texture map named `starglobe_quadsphere_2k.jpg` is a 2048x2048 resolution starglobe image in the custom quadsphere UV layout.
+`starglobe_quadsphere_2k.jpg`ファイルは2048x2048解像度の星空テクスチャ画像で、星空メッシュのUV座標に合わせて展開されています。
 
-The texture map named `starglobe_quadsphere_8k.jpg` is a 8192x8192 resolution starglobe image in the custom quadsphere UV layout.
+`starglobe_quadsphere_8k.jpg`ファイルは8192x8192解像度の星空テクスチャ画像で、星空メッシュのUV座標に合わせて展開されています。
 
-The texure map named `starglobe_equirect_8k.jpg` is a 8192x4096 resolution starglobe image in the latitude/longitude equirectangular format.
+`starglobe_equirect_8k.jpg`ファイルは8192x4096解像度の星空テクスチャ画像で、緯度経度の正距円筒図法で展開されています。
 
-# Starglobe Texture Mapping #
+# Starglobeのテクスチャマッピング #
 
 The Maya Starglobe Shelf tool uses a novel approach to texture mapping where an incandescent Lambert material is used in the realtime viewports and a mental ray native `mia_material_x_passes` shading network is used at render time.
 
