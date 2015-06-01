@@ -1,4 +1,4 @@
-## Domemaster3Dの日本語ページへようこそ ##
+## Domemaster3DのWikiページへようこそ ##
 
 すべてのドキュメントを一覧するには右の**[Pages](_pages)**タブをクリックしてください。ドーム映像制作に初めてDomemaster3Dを使う方は、[Maya版のテクニック](Japanese-Maya-Domemaster3D-Tips-and-Tricks)ページや[Maya版のDomeAFL_FOV_Stereo](Japanese-Maya-DomeAFL_FOV_Stereo)ページをご覧になると、一般的なワークフローがわかります。
 
@@ -27,10 +27,10 @@
 <!-- English Comment: 3DS Max Wiki Pages Section -->
 ## Domemaster3D 3DS Max版について ##
 
--  [3DS Max版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-3DS-Max-Domemaster3D-Install)
--  [3DS Max版のテクニック](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-3DS-Max-Domemaster3D-Tips-And-Tricks)
--  [付属ファイルについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Bundled-Assets)
--  [Starglobeツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Starglobe-Tool)
+-  [3DS Max版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-3DS-Max-Domemaster3D-Install)
+-  [3DS Max版のテクニック](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-3DS-Max-Domemaster3D-Tips-And-Tricks)
+-  [付属ファイルについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Bundled-Assets)
+-  [Starglobeツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Starglobe-Tool)
 
 <!-- English Comment: Maya Wiki Pages Section -->
 ## Domemaster3D Maya版について ##
