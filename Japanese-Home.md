@@ -8,7 +8,7 @@
 ## インストール方法 ##
 
 -  [3DS Max版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-3DS-Max-Domemaster3D-Install)  
--  [Maya版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Install)  
+-  [Maya版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Install)  
 -  [Softimage版のインストール (翻訳中)](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Softimage-Domemaster3D-Install) 
 
 <!-- English Comment: General Topics Section -->
