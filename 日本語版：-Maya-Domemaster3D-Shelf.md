@@ -17,15 +17,15 @@ Maya版のDomemaster3Dレンズシェーダー（以下、Domemaster3Dと呼び�
 
 **[AutoMagic]**ツールは`domeAFL_FOV_Stereo`を使用した立体ドーム映像用のカメラリグを作成し、さらにシーンに参照用の半球グリッドを追加します。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-stereo-rig.png) Domemaster3D ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeAFL_FOV_Stereo) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-stereo-rig.png) Domemaster3D ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-DomeAFL_FOV_Stereo) ##
 
 `domeAFL_FOV_Stereo`を使用した立体ドーム映像用のカメラリグを作成します。
  
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-dome-texture.png) Dome Texture ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#screen-space-texture) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-dome-texture.png) Dome Texture ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Tips-and-Tricks#screen-space-texture) ##
 
 **[Dome Texture]**ツールはスクリーン座標系テクスチャ画像ファイルを作成します。これは`domeAFL_FOV_Stereo`シェーダー用の制御用テクスチャ画像ファイルを読み込むのに便利です。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-dome-ramp.png) Dome Ramp ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#screen-space-ramp) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-dome-ramp.png) Dome Ramp ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Tips-and-Tricks#screen-space-ramp) ##
 
 **[Dome Ramp]**ツールはスクリーン座標系のランプテクスチャを作成します。これは`domeAFL_FOV_Stereo`の制御用テクスチャ画像としてグラデーション画像を作成するのに便利です。
 
@@ -41,28 +41,28 @@ Maya版のDomemaster3Dレンズシェーダー（以下、Domemaster3Dと呼び�
 
 **[LatLong]**ツールは`latlong_lens`を使用した全球/正距円筒図法/緯度経度映像用のカメラリグを作成します。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-latlong_stereo.png) LatLong Stereo ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-LatLong_Stereo) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-latlong_stereo.png) LatLong Stereo ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-LatLong_Stereo) ##
 **[LatLong Stereo]**ツールは`LatLong_Stereo`を使用した立体視対応の全球/正距円筒図法/緯度経度映像用のカメラリグを作成します。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-color-material.png) Color Material ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-color-material.png) Color Material ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials) ##
 
 **[Color Material]**ツールはカラーテクスチャファイルのために、`mia_material_x_passes`によるメンタルレイ シェーディングネットワークを作成します。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-color-bump-material.png) Color + Bump Material ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#color--bump-material-node-connections) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-color-bump-material.png) Color + Bump Material ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Tips-and-Tricks#color--bump-material-node-connections) ##
 
 **[Color + Bump Material]**ツールはカラーおよびバンプテクスチャファイルのために、`mia_material_x_passes`によるメンタルレイ シェーディングネットワークを作成します。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-color-image-sequence-material.png) Color Image Sequence Material ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mentalrayTexture-Image-Sequences)  ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-color-image-sequence-material.png) Color Image Sequence Material ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-mentalrayTexture-Image-Sequences)  ##
 
 **[Color Image Sequence Material]**ツールはカラーテクスチャファイルのために、`mia_material_x_passes`によるメンタルレイ シェーディングネットワークを作成します。mentalrayTextureノードは連番画像を作成するための追加アトリビュートを持っています。
 
 **注意:** 連番画像モードでは、バッチレンダリングソフトウェアはパケット/レンダースライスごとに１フレームを使用したレンダリングジョブを分配するために、連番画像のフレームごとに新しい画像を読み込む必要があります。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-starglobe.png) Starglobe ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/StarglobeTool#maya-starglobe) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-starglobe.png) Starglobe ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-StarglobeTool#maya-starglobe) ##
 
 **[Starglobe]**ツールは`mia_material_x_passes`を使用した星空背景をドーム映像シーンに追加します。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-fulldomeibl.png) FulldomeIBL ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-FulldomeIBL) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-fulldomeibl.png) FulldomeIBL ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-FulldomeIBL) ##
 
 **[FulldomeIBL]**ツールは180度ドームマスター画像や連番画像をメンタルレイのIBLノードの球状テクスチャ入力に読み込んで、mentalrayTextureを使用したシェーディングネットワークを作成します。
 
@@ -74,27 +74,27 @@ Maya版のDomemaster3Dレンズシェーダー（以下、Domemaster3Dと呼び�
 
 **注意:** 連番画像モードでは、バッチレンダリングソフトウェアはパケット/レンダースライスごとに１フレームを使用したレンダリングジョブを分配するために、連番画像のフレームごとに新しい画像を読み込む必要があります。*FulldomeIBL*ツールはMaya 2015の新しい進化したLight Emission IBL光源システムでも動作します。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-domegrid.png) DomeGrid ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeGrid) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-domegrid.png) DomeGrid ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-DomeGrid) ##
 
 **[DomeGrid]**ツールは黄色いワイヤーフレームで参照用の半球グリッドを作成します。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-galaxy-creator.png) Galaxy Creator ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Galaxy-Creator) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-galaxy-creator.png) Galaxy Creator ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Galaxy-Creator) ##
 
 **[Galaxy Creator]**ツールはダイナミックパーティクルを使用した銀河モデルを作成します。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-dometext.png) DomeText ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeText) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-dometext.png) DomeText ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-DomeText) ##
 
 **[DomeText]**ツールはドーム映像や立体視ドーム映像用に平面タイトルや流れるクレジットを作成します。このツールではImageMagickを利用して、システムにインストールされているフォントを使ったタイトルグラフィックスのレンダリングを行います。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-crossbounce.png) CrossBounce ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/CrossBounce-Simulation) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-crossbounce.png) CrossBounce ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-CrossBounce-Simulation) ##
 
 ドームシアターで映像を投影した時に起こる「ドーム内反射」によるコントラストの低下をシミュレートします。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-domeviewer.png) DomeViewer ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/DomeViewer#domeviewer-for-maya-introduction) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-domeviewer.png) DomeViewer ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-DomeViewer#domeviewer-for-maya-introduction) ##
 
 **[DomeViewer]**ツールはドーム映像やパノラマ映像をインタラクティブに確認できるビューア―です。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-histogram.png) Histogram ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Histogram) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-histogram.png) Histogram ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Histogram) ##
 
 **[Histogram]**ツールはImageMagikを使用して、現在の「レンダービュー」で表示されている画像のヒストグラム解析を行います。[Refresh the Histogram]ボタンを押すことでヒストグラムが更新されます。
 
@@ -130,7 +130,7 @@ Maya版のDomemaster3Dレンズシェーダー（以下、Domemaster3Dと呼び�
 
 **[rLog]**ボタンは現在の`MayaRenderLog.txt`ファイルをテキストエディタで開き、レンダリングについての統計情報を表示します。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-diagnostics.png) Diagnostics ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Dome-Diagnostics-Tool) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-diagnostics.png) Diagnostics ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Dome-Diagnostics-Tool) ##
 
 **[Diag]**ボタンは`Maya Diagnostics Report`を作成し、デスクトップに保存します。これはMayaとDomemaster3Dについて問題があったときの解決に役立ちます。
 
