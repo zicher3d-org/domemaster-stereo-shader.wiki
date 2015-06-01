@@ -58,7 +58,7 @@ Maya版のDomemaster3Dレンズシェーダー（以下、Domemaster3Dと呼び�
 
 **注意:** 連番画像モードでは、バッチレンダリングソフトウェアはパケット/レンダースライスごとに１フレームを使用したレンダリングジョブを分配するために、連番画像のフレームごとに新しい画像を読み込む必要があります。
 
-## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-starglobe.png) Starglobe ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-StarglobeTool#maya-starglobe) ##
+## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-starglobe.png) Starglobe ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Starglobe-Tool#maya-starglobe) ##
 
 **[Starglobe]**ツールは`mia_material_x_passes`を使用した星空背景をドーム映像シーンに追加します。
 
