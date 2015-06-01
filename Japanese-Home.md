@@ -53,7 +53,7 @@
 -  [Maya版のFulldomeIBL（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-FulldomeIBL)
 -  [Maya版の銀河生成ツール（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Galaxy-Creator)
 -  [Maya版のスタートガイド（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Getting-Started-Guide)
--  [Maya版のHistogramツール（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Histogram)
+-  [Maya版のHistogramツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Histogram)
 -  [Maya版のmentalrayTexture連番画像（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-mentalrayTexture-Image-Sequences)
 -  [Starglobeツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Starglobe-Tool)
 
