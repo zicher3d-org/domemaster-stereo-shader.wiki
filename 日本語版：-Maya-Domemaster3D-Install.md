@@ -39,7 +39,7 @@ Windows版のDomemaster3D v1.7は、Visual Studio 2012を使ってコンパイ�
 ## Mac OS Xの互換性について ##
 配布されているDomemaster3Dは、コンパイルに使用したXcodeと.dylibライブラリファイルのバージョンに依存しており、Mac OS X 10.8以降でのみ実行できます。
 
-もしそれ以前のMac OS Xで利用する必要がある場合、[お手元の古いMac OS Xの環境でMakefileからコンパイルを行なう](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Shader-Compiling#compiling-a-mac-os-x-build-jp)ことにより、Mac OS X 10.6以降の環境で実行することができるようになります。
+もしそれ以前のMac OS Xで利用する必要がある場合、[お手元の古いMac OS Xの環境でMakefileからコンパイルを行なう](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Shader-Compiling#compiling-a-mac-os-x-build-jp)ことにより、Mac OS X 10.6以降の環境で実行することができるようになります。
 
 ## インストーラー ##
 
@@ -69,9 +69,9 @@ Mac OS Xでは、Domemaster3Dフォルダは下記の場所に作成されます
 Linuxでは、Domemaster3Dフォルダは下記の場所に作成されます。
 `/opt/Domemaster3D`
 
-Domemaster3Dフォルダに含まれるモデルやテクスチャ画像の詳細については、**[バンドルアセット wiki ページ](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Bundled-Assets-jp)**を参照してください。
+Domemaster3Dフォルダに含まれるモデルやテクスチャ画像の詳細については、**[バンドルアセット wiki ページ](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Bundled-Assets)**を参照してください。
 
-Domemaster3Dフォルダに含まれるアトリビュートプリセットの詳細については、**[Maya Domemaster3D プリセット wiki ページ](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Presets-jp)**を参照してください。
+Domemaster3Dフォルダに含まれるアトリビュートプリセットの詳細については、**[Maya Domemaster3D プリセット wiki ページ](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Presets)**を参照してください。
 
 ## Mayaの環境ファイル ##
 
