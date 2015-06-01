@@ -1,6 +1,4 @@
-# 更新履歴 #
-
-Maya用のDomemaster3Dの更新履歴です。
+# Maya版の更新履歴 #
 
 ## Version 1.7.3 - April 16, 2015 ##
 
