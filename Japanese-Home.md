@@ -30,7 +30,7 @@
 -  [3DS Max版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-3DS-Max-Domemaster3D-Install)
 -  [3DS Max版のテクニック](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-3DS-Max-Domemaster3D-Tips-And-Tricks)
 -  [付属ファイルについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Bundled-Assets)
--  [星空描画ツールについて（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Starglobe-Tool)
+-  [Starglobeツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Starglobe-Tool)
 
 <!-- English Comment: Maya Wiki Pages Section -->
 ## Domemaster3D Maya版について ##
@@ -55,7 +55,7 @@
 -  [Maya版のスタートガイド（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Getting-Started-Guide)
 -  [Maya版のHistogramツール（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Histogram)
 -  [Maya版のmentalrayTexture連番画像（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-mentalrayTexture-Image-Sequences)
--  [Starglobeツールについて（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Starglobe-Tool)
+-  [Starglobeツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Starglobe-Tool)
 
 <!-- English Comment: Softimage Wiki Pages Section -->
 ## Domemaster3D Softimage版について ##
@@ -66,7 +66,7 @@
 -  [DomeViewerツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-DomeViewer)
 -  [Softimage版の更新履歴（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Softimage-Domemaster3D-Version-History)
 -  [Softimage版のLatLong2D（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Softimage-LatLong)
--  [Starglobeツールについて（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Starglobe-Tool)
+-  [Starglobeツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Starglobe-Tool)
 
 <!-- English Comment: Arnold Wiki Pages Section -->
 ## Domemaster3D Arnold版について ##
