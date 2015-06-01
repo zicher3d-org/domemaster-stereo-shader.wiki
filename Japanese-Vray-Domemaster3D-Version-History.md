@@ -1,4 +1,4 @@
-# VRay用Domemaster3D 更新履歴 #
+# VRay版の更新履歴 #
 
 ## <a name="credits"></a>Credits ##
 
