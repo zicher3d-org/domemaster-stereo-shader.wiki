@@ -1,7 +1,7 @@
 # 目次 #
 - [はじめに](#はじめに)
 - [Sourceimagesフォルダの場所](#Sourceimagesフォルダの場所)
-- [同梱ファイルの内容](#同梱ファイルの内容)
+- [付属ファイルの内容](#付属ファイルの内容)
 	- [3Dモデル](#3Dモデル)
 		- [OBJメッシュ](#OBJメッシュ)
 	    - [Maya ASCIIメッシュ](#Maya-ASCIIメッシュ)
@@ -19,7 +19,7 @@
 
 # はじめに #
 
-Domemaster3Dシェーダーには、ドーム映像制作に役立つ様々な同梱ファイルがあります。これらの同梱ファイルはレンダーファームの各ノードや制作用ワークステーションのsourceimagesフォルダに置かれており、テクスチャ画像や調整用のグリッド画像、3Dモデルなどが含まれています。
+Domemaster3Dシェーダーには、ドーム映像制作に役立つ様々な付属ファイルがあります。これらの付属ファイルはレンダーファームの各ノードや制作用ワークステーションのsourceimagesフォルダに置かれており、テクスチャ画像や調整用のグリッド画像、3Dモデルなどが含まれています。
 
 ![Sourceimagesフォルダ](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/sourceimages-folder-view.png)
 
@@ -39,7 +39,7 @@ Linux環境でのsourceimagesフォルダの場所:
 	/opt/Domemaster3D/sourceimages
 
 
-# 同梱ファイルの内容 #
+# 付属ファイルの内容 #
 
 ## 3Dモデル ##
 
