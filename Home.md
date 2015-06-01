@@ -46,7 +46,6 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 -  [Maya Fulldome Network Rendering](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Fulldome-Network-Rendering)
 -  [Maya FulldomeIBL](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-FulldomeIBL)
 -  [Maya Galaxy Creator](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Galaxy-Creator)
--  [Maya Getting Started Guide](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Getting-Started-Guide)
 -  [Maya Histogram](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Histogram)
 -  [Maya LatLong_Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-LatLong_Stereo)
 -  [Maya mentalrayTexture Image Sequences](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mentalrayTexture-Image-Sequences)
