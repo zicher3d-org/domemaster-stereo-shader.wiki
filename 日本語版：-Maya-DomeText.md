@@ -175,8 +175,8 @@ DomeTextツールではすでに中国語の文字セットと"Traditional Chine
 
 Mayaの通常のファイルテクスチャノードを使用する際、レンダリング結果にぼやけた線状のゴミが発生する可能性があります。この回避方法については、こちらのTips & Tricks Wikiの記事を参照して下さい。
 
-- [domeAFL向けに最適化されたサーフェースマテリアルの作成](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks-jp#domeAFL向けに最適化されたサーフェースマテリアルの作成)
-- [Mayaの通常マテリアルで線状のゴミを修正する](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks-jp#Mayaの通常マテリアルで線状のゴミを修正する)
+- [domeAFL向けに最適化されたサーフェースマテリアルの作成](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Tips-and-Tricks#domeAFL向けに最適化されたサーフェースマテリアルの作成)
+- [Mayaの通常マテリアルで線状のゴミを修正する](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Tips-and-Tricks#Mayaの通常マテリアルで線状のゴミを修正する)
 
 **[Texture Node]**プルダウンメニューで[Skip Node Creation]を選択すると、新しいDomeText画像を生成する際にファイルテクスチャノードをシーンに追加しません。注意: [Update Existing Node]はまだ実装されていません。
 
