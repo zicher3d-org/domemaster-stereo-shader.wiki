@@ -9,20 +9,20 @@
 
 -  [3DS Max版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-3DS-Max-Domemaster3D-Install)  
 -  [Maya版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Install)  
--  [Softimage版のインストール (翻訳中)](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Softimage-Domemaster3D-Install) 
+-  [Softimage版のインストール (翻訳中)](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Softimage-Domemaster3D-Install) 
 
 <!-- English Comment: General Topics Section -->
 ## 共通のトピック ##
 
--  [立体ドーム映像のシミュレーション](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Fulldome-Stereo-Math)
--  [付属ファイルについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Bundled-Assets)
+-  [立体ドーム映像のシミュレーション](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：--Fulldome-Stereo-Math)
+-  [付属ファイルについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：--Bundled-Assets)
 
 
 <!-- English Comment: Quick Toolbar/Shelf Summary Section -->
 ## クイックツールバー/シェルフについて ##
 
--  [Maya版のシェルフツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Shelf)  
--  [Softimage版のツールバー（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Softimage-Domemaster3D-Toolbar)
+-  [Maya版のシェルフツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Shelf)  
+-  [Softimage版のツールバー（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Softimage-Domemaster3D-Toolbar)
 
 <!-- English Comment: 3DS Max Wiki Pages Section -->
 ## Domemaster3D 3DS Max版について ##
