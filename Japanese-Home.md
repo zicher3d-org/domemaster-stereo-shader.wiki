@@ -14,7 +14,7 @@
 <!-- English Comment: General Topics Section -->
 ## 共通のトピック ##
 
--  [立体ドーム映像の計算](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Fulldome-Stereo-Math)
+-  [立体ドーム映像のシミュレーション](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Fulldome-Stereo-Math)
 -  [付属ファイルについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Bundled-Assets)
 
 
@@ -38,7 +38,7 @@
 -  [Maya版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Install)
 -  [Maya版のシェルフツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Shelf)
 -  [Maya版のテクニック](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Tips-and-Tricks)
--  [Domemaster3D Maya版の更新履歴](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Version-History)
+-  [Maya版の更新履歴](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Version-History)
 -  [Maya版のプリセット](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Presets)
 -  [付属ファイルについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Bundled-Assets)
 -  [ドーム内反射のシミュレーション](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-CrossBounce-Simulation)
@@ -83,7 +83,7 @@
 -  [VRay for Max版について](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Vray-for-Max-Domemaster3D)
 -  [VRay for Softimage版について](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Vray-for-Softimage-Domemaster3D)
 -  [VRay Standalone版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Vray-Standalone-Domemaster3D-Install)
--  [Vray版の更新履歴](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Vray-Domemaster3D-Version-History)
+-  [VRay版の更新履歴](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Vray-Domemaster3D-Version-History)
 
 <!-- English Comment: Notes Section -->
 ## 謝辞 ##
