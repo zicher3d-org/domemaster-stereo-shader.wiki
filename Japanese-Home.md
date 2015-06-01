@@ -1,8 +1,8 @@
-## Welcome to the Japanese Domemaster3D Wiki ##
+## Domemaster3Dの日本語ページへようこそ ##
 
-Click the **[Pages Tab](_pages)** to start browsing the fulldome stereo wiki contents. If you are new to Domemaster3D based fulldome production, you can read the [Maya Domemaster3D Tips and Tricks](Maya-Domemaster3D-Tips-and-Tricks) page or the  [`Maya DomeAFL_FOV_Stereo`](Maya-DomeAFL_FOV_Stereo) page for a summary of the general rendering workflow.
+すべてのドキュメントを一覧するには**[Pagesタブ](_pages)**をクリックしてください。ドーム映像制作に初めてDomemaster3Dを使う方は、[Maya版のテクニック](Japanese-Maya-Domemaster3D-Tips-and-Tricks)ページや[Maya版のDomeAFL_FOV_Stereo](Japanese-Maya-DomeAFL_FOV_Stereo)ページをご覧になると、一般的なワークフローがわかります。
 
-This is the Japanese Wiki table of contents section. You can read the [English version](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki) here.
+以下は日本語版ドキュメントの目次です。英語版はこちらの[English version](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki)をご覧ください。
 
 <!-- English Comment: Installation Topics Section-->
 ## インストール方法 ##
@@ -19,7 +19,7 @@ This is the Japanese Wiki table of contents section. You can read the [English v
 
 
 <!-- English Comment: Quick Toolbar/Shelf Summary Section -->
-## クイックツールバー/シェルフのまとめ ##
+## クイックツールバー/シェルフについて ##
 
 -  [Maya版のシェルフツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Maya-Domemaster3D-Shelf)  
 -  [Softimage版のツールバー（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Softimage-Domemaster3D-Toolbar)
@@ -86,7 +86,6 @@ This is the Japanese Wiki table of contents section. You can read the [English v
 -  [Vray版の更新履歴](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Japanese-Vray-Domemaster3D-Version-History)
 
 <!-- English Comment: Notes Section -->
-## Notes ##
+## 謝辞 ##
 
-Special thanks to Toshiyuki Takahei for his kindness in preparing the Japanese translations of the Domemaster3D Wiki pages.
-<bt><br><div style="text-align: right;">（翻訳: 株式会社オリハルコンテクノロジーズ 高幣俊之）</div>
+Domemaster3D Wikiページを日本語に翻訳してくれた株式会社オリハルコンテクノロジーズの高幣俊之氏に感謝します。
