@@ -54,9 +54,9 @@ CrossBounce SimulationスクリプトはDomemaster3DシェーダーのFulldomeIB
 
 ![ハイパーシェード内でのテクスチャ画像参照の修正](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/relink-the-mentalray-texture-node.png)
 
-CrossBounce Simulationツールは画像の読み込みに[Domemaster3DシェーダーのFulldomeIBLツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-FulldomeIBL)を使用しているので、レンダーファームでは1フレームごとのレンダージョブパケットを使用する必要があります。これによりメンタルレイが1フレームごとに連番画像テクスチャ画像を更新していきます。
+CrossBounce Simulationツールは画像の読み込みに[Domemaster3DシェーダーのFulldomeIBLツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-FulldomeIBL)を使用しているので、レンダーファームでは1フレームごとのレンダージョブパケットを使用する必要があります。これによりメンタルレイが1フレームごとに連番画像テクスチャ画像を更新していきます。
 
-**注意**: mentalrayTextureは「アトリビュートエディタ」の[追加のアトリビュート]欄を使用して[連番画像の読み込み](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mentalrayTexture-Image-Sequences)を制御しています。
+**注意**: mentalrayTextureは「アトリビュートエディタ」の[追加のアトリビュート]欄を使用して[連番画像の読み込み](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-mentalrayTexture-Image-Sequences)を制御しています。
 
 ![mentalrayTextureの追加のアトリビュート](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/mentalraytexture-extra-attributes.png)
 
@@ -113,7 +113,7 @@ Light Emissionの機能を使う場合には、ファイナルギャザリング
 
 Light Emissionの機能を使う場合には「ハイパーシェード」内の`dome_remapColor`という名前のremapColorノードも調整する必要があります。これは、ドーム内反射シミュレーションの結果が「レンダービュー」内でひどく色あせて見えるような場合に必要な手順です。他のremapColorノードのアトリビュートプリセットを使って低ダイナミックレンジから高ダイナミックレンジへの変換を試してみてください。
 
-Wikiのこちらのページ[Maya Domemaster3D presets - remapColor](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Presets-jp#remapcolor)で、さらに詳細な設定方法を説明しています。
+Wikiのこちらのページ[Maya Domemaster3D presets - remapColor](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Presets#remapcolor)で、さらに詳細な設定方法を説明しています。
 
 
 <bt><br><div style="text-align: right;">（翻訳: 株式会社オリハルコンテクノロジーズ 高幣俊之）</div>
