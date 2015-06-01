@@ -14,8 +14,8 @@
 <!-- English Comment: General Topics Section -->
 ## 共通のトピック ##
 
--  [立体ドーム映像のシミュレーション](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：--Fulldome-Stereo-Math)
--  [付属ファイルについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：--Bundled-Assets)
+-  [立体ドーム映像のシミュレーション](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Fulldome-Stereo-Math)
+-  [付属ファイルについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Bundled-Assets)
 
 
 <!-- English Comment: Quick Toolbar/Shelf Summary Section -->
