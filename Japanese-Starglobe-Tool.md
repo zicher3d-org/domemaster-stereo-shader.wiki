@@ -66,26 +66,29 @@ Starglobeツールを実行する際に、*[Attach to Camera]*プルダウンメ
 
 # Starglobeのテクスチャマッピング #
 
-The Maya Starglobe Shelf tool uses a novel approach to texture mapping where an incandescent Lambert material is used in the realtime viewports and a mental ray native `mia_material_x_passes` shading network is used at render time.
+MayaのStarglobeツールは、リアルタイム表示とメンタルレイの`mia_material_x_passes`シェーディングネットワークによるレンダリングで使える自発光ランバートマテリアルの新しいテクスチャマッピング手法を使っています。
 
-![Complete starglobe shading network](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/Domemaster3D-Maya-Starglobe.png)
+![Starglobeシェーディングネットワークの全体像](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/Domemaster3D-Maya-Starglobe.png)
 
-The benefit of this approach is the 2048x2048 texture map is linked to the realtime version of the Lambert shader and at 8192x8192 texture map is used at render time with the mental ray shader.The mental ray shading nodes have the additional feature of avoiding the common "blurry-line" artifact.
+この手法の利点は、リアルタイム表示でのランバートシェーダーでは2048x2048解像度のテクスチャ画像を使い、メンタルレイでのレンダリング時には8192x8192解像度のテクスチャが使用されるということです。メンタルレイのシェーディングノードでは、よくある"ぼやけた線状のゴミ"の問題を回避するための機能も追加されています。
 
-## Light Linking ##
+## 光源とのリンク ##
 
-In order to avoid lighting issues on the starglobe mesh a custom light linking mode was used in the `mia_material_x_passes` shader. This should remove the need to manually stop the starglobe from interacting with the lights in your Maya scene.
+光源に関する問題を避けるため、星空メッシュは`mia_material_x_passes`シェーダーで独自の光源リンクモードを使用しています。これにより、Mayaのシーンにある光源からの影響を手動で無効化する必要が無くなります。
 
-![light linking in mental ray](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/mia_material_x_passes_light_linking.png)
+![メンタルレイでの高原リンク](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/mia_material_x_passes_light_linking.png)
 
-## Starglobe Brightness Controls ##
+## Starglobeの輝度の調整 ##
 
-The Domemaster3D v1.5 release adds another component to the starglobe shading network: a remapColor node that can be used to adjust the exposure of the render time starglobe texture map.
+Domemaster3D v1.5にはシェーディングネットワークに新たな要素が追加されました。これによりremapColorノードでレンダリング時の星空テクスチャの露出を調整することができるようになりました。
 
-![starglobe shading network](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya-starglobe-shading-network.png)  
+![Starglobeのシェーディングネットワーク](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya-starglobe-shading-network.png)  
 
-If the starglobe night sky background texture looks dark for your tastes, you can use the starglobe_remapColor node to brighten the texture map at render time.
+もしStarglobeによる星空背景が暗く感じたら、starglobe_remapColorノードを使ってテクスチャ画像を明るくすることができます。
 
-To adjust the overall night sky image exposure, select the starglobe_remapColor node in the hypershade and expand the remapColor node's **Input and Output Ranges** section. The **Output Max** attribute is a direct multiplier for the image brightness. A value of 2.0 will make the image 200% brighter, a value of 4.0 will make the image 400% brighter, and a value of 0.5 will make the image 50% as bright.
+夜空全体の露出を調整するには、「ハイパーシェード」でstarglobe_remapColorノードを選択し、remapColorノードの**[入力と出力の範囲]**欄を開きます。この**[出力最大値]**は画像の輝度に直接乗算されます。2.0で輝度が200%に、3.0で400%の明るさになり、0.5では50%の暗さになります。
 
-![starglobe_remapColor brightness adjustments](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya-starglobe-remapcolor-brightness.png)
+![starglobe_remapColorによる輝度の調整](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya-starglobe-remapcolor-brightness.png)
+
+
+<bt><br><div style="text-align: right;">（翻訳: 株式会社オリハルコンテクノロジーズ 高幣俊之）</div>
