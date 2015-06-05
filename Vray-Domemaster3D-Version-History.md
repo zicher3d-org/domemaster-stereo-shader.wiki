@@ -1,3 +1,5 @@
+# Vray Domemaster3D Version History #
+
 ## <a name="credits"></a>Credits ##
 
 - Roberto Ziche created the original `domeAFL_FOV_Stereo` and `LatLong_Stereo` shader for mental ray on 3DS Max, and finished the Vray for Max shader port.
@@ -5,6 +7,7 @@
 - Daniel Ott created the original 2D `domeAFL_FOV` for mental ray.
 - Thanks to Trygve Wastvedt for his help in getting the Vray for 3DS Max port started.
 - Thanks to Toshiyuki Takahei for preparing the Japanese translations of the Domemaster3D Wiki pages.
+
 
 ## <a name="todo-list"></a>To Do List ##
 
@@ -31,6 +34,17 @@
 
 
 ## <a name="version-history"></a>Version History ##
+
+
+### 2015-06-05 ###
+
+**Vray for Maya**
+
+- Updated the Linux Makefiles to better link against the lib files.
+
+- Added a new Linux Vray 3.0 for Maya build of the Domemaster3D shaders. The shader .so files were compiled with CentOS 6.4 but they should work fine with any Redhat/CentOS/Fedora/etc... Linux version that supports Vray 3.0 for Maya.
+
+- Updated the Domemaster3D Vray Maya shelf file to fix an icon file name capitalization issue that would occur on case sensitive file systems.
 
 ### 2015-06-01 ###
 
@@ -116,5 +130,3 @@ Note: The Domemaster3D Vray for Maya shader parameters have been updated and may
 ### Version 0.1 - 2014-11-14 ###
 
 - Initial Vray support.
-
-
