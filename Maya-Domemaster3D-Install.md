@@ -218,6 +218,14 @@ account's "Maya version-x64" folder:
 
 **Step 4.** (Optional) If you are interested in using the DomeText tool or the Dome Histogram tool on Mac OS X, the ImageMagick library has to be installed separately. This only has to be done on the artist's workstation system and is not required on render farm systems.
 
+The Cactus Lab website has an Imagemagick for Mac OS X build that works with Mac OS X 10.5 to 10.10. You want the first download item `ImageMagick 6.9.1-0 for Mac OS X 10.5 – 10.10` listed on the Cactus Lab webpage:
+
+[http://cactuslab.com/imagemagick/](http://cactuslab.com/imagemagick/)
+
+The Imagemagick Project also hosts a Mac OS X Yosemite build version of the library:
+ 
+[http://www.imagemagick.org/script/binary-releases.php#macosx](http://www.imagemagick.org/script/binary-releases.php#macosx)
+
 For the technically inclined Mac user you can install ImageMagick using Xcode and the Mac Ports tool ( https://www.macports.org/ ) with the terminal command:  
     sudo ports install ImageMagick
 
