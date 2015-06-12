@@ -4,17 +4,17 @@
 
 ### 3DS Max ###
 
-  Updated the installer to remove the word "Beta" from the 3DS Max 2016 Support option.
+  Updated the installer to remove the word "Beta" from the 3DS Max 2016 Support option
 
 ### Maya ###
 
-  Updated the installer to remove the word "Beta" from the Maya 2016 Support option.
+  Updated the installer to remove the word "Beta" from the Maya 2016 Support option
 
   Updated the Domemaster3D shelf directory buttons "SCN", "IMG", and "TMP" so they open and run a Nautilus file browser window as a non blocking task on Linux
   
-  Updated the Domemaster3D for Maya Wiki page link to use the new GitHub Wiki table of contents.
+  Updated the Domemaster3D for Maya Wiki page link to use the new GitHub Wiki table of contents
   
-  Updated the Dome Diagnostics tool for improved renderer support.
+  Updated the Dome Diagnostics tool for improved renderer support
 
 ## Version 1.7.3 - April 16, 2015 ##
 
