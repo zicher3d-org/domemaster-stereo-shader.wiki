@@ -8,9 +8,9 @@
    *  [Maya Environment File](#maya-environment-file)
    *  [Moving the Installation Directory](#moving-the-installation-directory)
    *  [Render Farm Note](#render-farm-note)
-   *  [Manual Install for Maya 2010 to 2015 on Linux](#manual-install-for-maya-2010-to-2015-on-linux)
-   *  [Manual Install for Maya 2011 to 2015 x64 on Mac OS X](#manual-install-for-maya-2011-to-2015-x64-on-mac-os-x)
-   *  [Manual Install for Maya 2010 to 2015 x64 on Windows](#manual-install-for-maya-2010-to-2015-x64-on-windows)
+   *  [Manual Install for Maya 2010 to 2016 on Linux](#manual-install-for-maya-2010-to-2016-on-linux)
+   *  [Manual Install for Maya 2011 to 2016 x64 on Mac OS X](#manual-install-for-maya-2011-to-2016-x64-on-mac-os-x)
+   *  [Manual Install for Maya 2010 to 2016 x64 on Windows](#manual-install-for-maya-2010-to-2016-x64-on-windows)
    *  [Manual Install for Mental Ray Standalone and Maya Satellite](#manual-install-for-mental-ray-standalone-and-maya-satellite)
 
 -  [Uninstaller Details](#uninstaller-details)
@@ -21,7 +21,7 @@
 
 ![Domemaster3D Installer](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/domemaster-installer1.png)
 
-The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with Maya 2010-2015 on Windows and Maya 2011-2015 on Mac OS X. The installer allows you to choose which versions of Maya you want to use with the fulldome rendering shader.
+The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with Maya 2010-2016 on Windows and Maya 2011-2016 on Mac OS X. The installer allows you to choose which versions of Maya you want to use with the fulldome rendering shader.
 
 **Note:** You should quit Maya before you run the installer so the Domemaster3D shelf and mental ray shaders will be installed correctly.
 
@@ -84,7 +84,7 @@ On Linux the Maya.Env file is located in:
 
 The Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and  the icons folders.
 
-As an example, here is the contents of the Domemaster3D Maya.env file that is installed for Maya 2015 on Windows:
+As an example, here is the contents of the Domemaster3D Maya.env file that is installed for Maya 2016 on Windows:
     
     // ---------------------------------------------------------------------
     // Domemaster3D Custom Environment Vars Windows
@@ -157,7 +157,7 @@ If the render farm customer is rendering a 3D fulldome scene have them run the f
 This will make sure the camera's field of view is correct and the stereo rig is ready to render.
 
 
-## Manual Install for Maya 2010 to 2015 on Linux ##
+## Manual Install for Maya 2010 to 2016 on Linux ##
 
 **Step 1.** Extract the ZIP file and copy the included "Domemaster3D" folder to:  
 `/opt/Domemaster3D/`
@@ -194,7 +194,7 @@ The Domemaster3D shader v1.5 was compiled using CentOS Linux 6.4.
 If there are any issues with running the shader, the developer can be reached at: 
 andrew@andrewhazelden.com
 
-##  Manual Install for Maya 2011 to 2015 x64 on Mac OS X ##
+##  Manual Install for Maya 2011 to 2016 x64 on Mac OS X ##
 
 **Step 1.** Extract the ZIP file and copy the included "Domemaster3D" folder to:  
 `/Applications/Domemaster3D/`
@@ -230,7 +230,7 @@ For the technically inclined Mac user you can install ImageMagick using Xcode an
     sudo ports install ImageMagick
 
 
-##  Manual Install for Maya 2010 to 2015 x64 on Windows ##
+##  Manual Install for Maya 2010 to 2016 x64 on Windows ##
 
 **Step 1.** Extract the ZIP file and copy the included "Domemaster3D" folder to:  
 `C:\Program Files\Domemaster3D\`
