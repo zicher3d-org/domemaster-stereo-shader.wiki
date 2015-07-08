@@ -2,6 +2,26 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.8 - July 7, 2015 ##
+
+The Vray and Arnold shader beta files are now included with the standard Domemaster3D installer so they are easier to access and manually install on your system.
+
+### Arnold ###
+
+The Arnold shader files are now placed in the folder:   
+
+`C:\Program Files\Domemaster3D\arnold`
+
+### Vray ###
+
+The Vray shader files are now placed in the folder: 
+
+`C:\Program Files\Domemaster3D\vray`
+
+### Maya ###
+
+An issue was fixed with the Maya Domemaster3D shader’s LatLong Stereo menu item so it now works correctly.
+
 ## Version 1.7.4 - June 12, 2015 ##
 
 ### 3DS Max ###
