@@ -29,7 +29,7 @@ The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader wit
 
 ## Windows VC++ Runtime Library ##
 
-The Domemaster3D v1.7 release for Windows has been compiled with Visual Studio 2012. If your system doesn't have the Visual Studio 2012 (VC++ 11.0) x64 Redistributable Package installed you can download it here:
+The Domemaster3D v1.8 release for Windows has been compiled with Visual Studio 2012. If your system doesn't have the Visual Studio 2012 (VC++ 11.0) x64 Redistributable Package installed you can download it here:
 [http://www.microsoft.com/en-us/download/details.aspx?id=30679](http://www.microsoft.com/en-us/download/details.aspx?id=30679)
 
 ## Mac OS X Compatibility ##
