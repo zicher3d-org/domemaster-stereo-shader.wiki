@@ -2,6 +2,20 @@ The **LatLong Stereo Shader** shader is a stereoscopic spherical/equirectagular/
 
 If you set the camera mode to **Center** you can render an optimized 2D `LatLong Shader` style image.
 
+## Adding a LatLong Stereo Camera ##
+
+A LatLong Stereo camera rig is added to your Maya scene using either the Domemaster3D menu in the rendering menu set, or the "Latitude Longitude Stereo" tool in the Domemaster3D shelf.
+
+![Adding a LatLong Stereo Camera](http://www.andrewhazelden.com/projects/domemaster3D/wiki/latlong_stereo/adding-latlong-stereo-camera.png)
+
+Once a rig has been added to your scene, you can edit the lens shader settings by selecting the "LatLongStereoCamera" in the outliner.
+
+![Maya Outliner](http://www.andrewhazelden.com/projects/domemaster3D/wiki/latlong_stereo/maya_outliner_latlong_stereo.png)
+
+Next, you need to open the attribute editor window to the `center_LatLong_Stereo` tab. The `LatLong_Stereo` node controls are now visible.
+
+Note: The attributes on the left and right camera's `Stereo` nodes are driven using an expression from the `center_LatLong_Stereo` control.
+
 ## LatLong Stereo Shader Controls ##
 
 ![Maya LatLong_Stereo Shader GUI](http://www.andrewhazelden.com/projects/domemaster3D/wiki/latlong_stereo/maya_latlong_stereo_attribute_editor.png)
