@@ -8,13 +8,13 @@ Let's explore the Maya user interface for the render node.
 
 # Adding a Fulldome Stereo Camera #
 
-A stereo fulldome camera rig is added to your Maya scene using either the Domemaster3D menu in the rendering menu set, or the "stereo rig" tool in the Domemaster3D shelf.
+A stereo fulldome camera rig is added to your Maya scene using either the Domemaster3D menu in the rendering menu set, or the "Fulldome Stereo Rig" tool in the Domemaster3D shelf.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/fulldome_stereo_rig_shelf_tool.png)
+![Adding a Fulldome Stereo Camera](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/fulldome_stereo_rig_shelf_tool.png)
 
 Once a rig has been added to your scene, you can edit the fulldome settings by selecting the "DomeStereoCamera" in the outliner.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_outliner_domestereocamera.png)
+![Maya Outliner](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_outliner_domestereocamera.png)
 
 Next, you need to open the attribute editor window to the `center_domeAFL_FOV_Stereo` tab. The `domeAFL_FOV_Stereo` node controls are now visible.
 
