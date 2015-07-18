@@ -9,7 +9,7 @@
 	    - [3DS MAXメッシュ](#3DS-MAXメッシュ)
 	- [2Dテクスチャ画像](#2Dテクスチャ画像)
 		- [立体ドーム映像の立体効果修正マップ](#立体ドーム映像の立体効果修正マップ)
-		- [立体緯度経度映像の立体効果修正マップ](#立体緯度経度映像の立体効果修正マップ)
+		- [立体全天球映像の立体効果修正マップ](#立体全天球映像の立体効果修正マップ)
 	    - [グリッドテストパターン](#グリッドテストパターン)
 	    - [その他のテクスチャ画像](#その他のテクスチャ画像)
 	    - [ドーム・パノラマ画像](#ドーム・パノラマ画像)
@@ -121,13 +121,13 @@ sourceimagesフォルダにある3Dモデルの多くは、DomeViewerツール�
 	
 ![立体ドーム映像の立体効果修正マップ](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/domemaster-control-maps.png)
 
-### 立体緯度経度映像の立体効果修正マップ ###
+### 立体全天球映像の立体効果修正マップ ###
 
 `latlong_separation_map.png`  
 
-立体緯度経度映像の立体効果修正マップは、`LatLong_Stereo`シェーダーで立体効果のかかり具合を調整するために使われるデフォルトのテクスチャ画像です。
+立体全天球映像の立体効果修正マップは、`LatLong_Stereo`シェーダーで立体効果のかかり具合を調整するために使われるデフォルトのテクスチャ画像です。
 
-![立体緯度経度映像の立体効果修正マップ](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/latlong-control-maps.png)
+![立体全天球映像の立体効果修正マップ](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/latlong-control-maps.png)
 
 
 ### グリッドテストパターン ###
@@ -178,7 +178,7 @@ sourceimagesフォルダにある3Dモデルの多くは、DomeViewerツール�
 星空テクスチャ画像を使うと、シーンの背景に簡単に星空を追加できます。`starglobe_quadsphere_2k.jpg`と`starglobe_quadsphere_8k.jpg`は[Domemaster3D Starglobe]ツールで使用され、`starglobe_mesh.ma`、`starglobe_mesh.obj`、`starglobe_mesh_2K/8K.max`または`starglobe_mesh_2K/8K.fbx`モデルに適用されます。星空テクスチャの画像はこちらのサイトから入手できます:
 [Jason FletcherのTheFulldomeBlog.comウェブサイト](http://thefulldomeblog.com/2013/11/13/background-stars-v2/).
 
-`starglobe_equirect_8k.jpg`および`starglobe_equirect_reversed_16x8k.jpg`は、全球/正距円筒図法/緯度経度形式の星空テクスチャ画像です。
+`starglobe_equirect_8k.jpg`および`starglobe_equirect_reversed_16x8k.jpg`は、全天球/正距円筒図法/緯度経度形式の星空テクスチャ画像です。
 `starglobe_equirect_reversed_16x8k.jpg`テクスチャ画像は水平方向に反転されており、球体のモデルに適用して内側から見ることで正しく表示されます。
 
 ![星空テクスチャ画像](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/starglobe-textures.png)
@@ -232,4 +232,4 @@ Domemaster3Dのバイザー用サンプルシーンを読み込む際は、あ�
 ![Maya 読み込みオプション](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bundled-assets/visor-import-namespace-options.png)
 
 
-<bt><br><div style="text-align: right;">（翻訳: 株式会社オリハルコンテクノロジーズ 高幣俊之）</div>
+<br><div style="text-align: right;">（翻訳: 株式会社オリハルコンテクノロジーズ 高幣俊之）</div>
