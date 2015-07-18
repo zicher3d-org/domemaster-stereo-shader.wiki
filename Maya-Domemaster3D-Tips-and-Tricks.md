@@ -10,9 +10,12 @@
 
 # Setting up a new Maya Project #
 
-When you set up a new Maya project you need to add the default supporting image files for the Domemaster3D shader.
+When you set up a new Maya project you need to add either a [Fulldome](Maya-DomeAFL_FOV_Stereo) or [LatLong](Maya-LatLong_Stereo) camera to the scene using one of the Domemaster3D Shelf tools. This will link in a set of stereo control texture maps that allow you to sculpt the stereo depth settings. The control texture maps are stored in the Domemaster3D shader's sourceimage folder by default:
 
-After you install the Domemaster3D shader for Maya you will find the default images in the `C:\Program Files\Domemaster3D\sourceimages folder`, on Windows or the `/Applications/Domemaster3D/sourceimages` folder on Mac OS X.
+After you install the Domemaster3D shader for Maya you will find the default images in the `C:\Program Files\Domemaster3D\sourceimages folder` on Windows, or the `/Applications/Domemaster3D/sourceimages` folder on Mac OS X, or the `/opt/Domemaster3D/sourceimages` folder on Linux.
+
+If you used the Domemaster3D shelf tools to add either a fulldome stereo or LatLong stereo camera rig you will also notice a set of entries in the Pre Render MEL and Post-Render MEL section in the Render Settings window. These attrributes are explained in more detail on the [Fulldome](Maya-DomeAFL_FOV_Stereo) or [LatLong](Maya-LatLong_Stereo) shader's wiki pages.
+
 
 ## Default domeAFL_FOV_Stereo Textures ##
 
