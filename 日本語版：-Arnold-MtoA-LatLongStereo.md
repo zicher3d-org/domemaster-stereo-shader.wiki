@@ -18,11 +18,11 @@ LatLongStereoシェーダーはほぼ問題なく動作します。唯一の注�
 
 ![LatLongStereo Shader Attributes](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/latlongstereo_attributes.png)
 
-**[Camera]**: レンダリングに使用するカメラを**Center**/**Left**/**Right**のいずれかで選択します。**Center**は90%の計算を省略することで、非常に最適化された緯度経度レンダリングを行います。
+**[Camera]**: レンダリングに使用するカメラを**Center**/**Left**/**Right**のいずれかで選択します。**Center**は90%の計算を省略することで、非常に最適化された全天球レンダリングを行います。
 
-**[Field of View Vertical]**: 緯度経度レンダリングの垂直方向の視野角を設定します。
+**[Field of View Vertical]**: 全天球レンダリングの垂直方向の視野角を設定します。
 
-**[Field of View Horizontal]**: 緯度経度レンダリングの垂直方向の視野角を設定します。
+**[Field of View Horizontal]**: 全天球レンダリングの垂直方向の視野角を設定します。
 
 **[Zero Parallax Sphere]** (焦点面): 左目と右目の視線が交差する点までの距離を設定します。
 
