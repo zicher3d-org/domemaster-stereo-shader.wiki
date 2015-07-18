@@ -1,6 +1,6 @@
 ## Domemaster3DのWikiページへようこそ ##
 
-すべてのドキュメントを一覧するには右の**[Pages](_pages)**タブをクリックしてください。ドーム映像制作に初めてDomemaster3Dを使う方は、[Maya版のテクニック](日本語版：-Maya-Domemaster3D-Tips-and-Tricks)ページや[Maya版のDomeAFL_FOV_Stereo](日本語版：-Maya-DomeAFL_FOV_Stereo)ページをご覧になると、一般的なワークフローがわかります。
+すべてのドキュメントを一覧するには右の**[Pages](_pages)**タブをクリックしてください。ドーム映像や360度映像制作に初めてDomemaster3Dを使う方は、[Maya版のテクニック](日本語版：-Maya-Domemaster3D-Tips-and-Tricks)ページや[Maya版のDomeAFL_FOV_Stereo](日本語版：-Maya-DomeAFL_FOV_Stereo)ページ、[Maya版のLatLong_Stereo](日本語版：-Maya-LatLong_Stereo)ページ、をご覧になると、一般的なワークフローがわかります。
 
 以下は日本語版ドキュメントの目次です。英語版はこちらの[English version](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki)をご覧ください。
 
