@@ -20,7 +20,7 @@ DomemasterStereoシェーダーは立体ドーム映像をレンダリングで�
 
 ![DomemasterStereo Shaderアトリビュート](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/domemasterstereo_attributes.png)
 
-**[Camera]**: レンダリングに使用するカメラを**Center**/**Left**/**Right**のいずれかで選択します。**Center**は90%の計算を省略することで、非常に最適化された緯度経度レンダリングを行います。
+**[Camera]**: レンダリングに使用するカメラを**Center**/**Left**/**Right**のいずれかで選択します。**Center**は90%の計算を省略することで、非常に最適化された全天球レンダリングを行います。
 
 **[Field of View]**: ドームマスターレンダリングの視野角を設定します。180度で半球のドームマスター映像、360で全球のドームマスター映像になります。
 
@@ -59,4 +59,4 @@ LatLongStereoおよびDomemasterStereoシェーダーで適用される立体視
 `Domemaster Stereo`シェーダーの**[Separation Multiplier]**、**[Turn Multiplier]**および**[Head Tilt]**アトリビュートは修正マップを利用します。このテクスチャ画像はスクリーン座標系で作成されている必要があります。
 
 
-<bt><br><div style="text-align: right;">（翻訳: 株式会社オリハルコンテクノロジーズ 高幣俊之）</div>
+<br><div style="text-align: right;">（翻訳: 株式会社オリハルコンテクノロジーズ 高幣俊之）</div>
