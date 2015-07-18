@@ -65,9 +65,9 @@ Domemaster3Dはメンタルレイ用なので、「Render Setup」ウィンド�
 
 **Domemaster Stereo Shader**は立体視用のドームマスター画像をレンダリングするために使用します。**Camera**パラメーターで**Left**または**Right**のどちらの視点をレンダリングするかを指定します。**Center**を指定した場合は、最適化された非立体視の`DomeAFL FOV`方式でドームマスター画像がレンダリングされます。
 
-**LatLong Shader**は全球/正距円筒図法/緯度経度レンズシェーダーで、パノラマ形式のシーン背景やHDRI画像をレンダリングするために利用できます。
+**LatLong Shader**は全天球/正距円筒図法/緯度経度レンズシェーダーで、パノラマ形式のシーン背景やHDRI画像をレンダリングするために利用できます。
 
-**LatLong Stereo Shader**は立体視用の全球/正距円筒図法/緯度経度レンズシェーダーで、シーンを全周囲を立体視できる高没入空間としてレンダリングします。**Camera**パラメーターで**Left**または**Right**のどちらの視点をレンダリングするかを指定します。**Center**を指定した場合は、最適化された非立体視の`LatLong Shader`方式でパノラマ画像がレンダリングされます。
+**LatLong Stereo Shader**は立体視用の全天球/正距円筒図法/緯度経度レンズシェーダーで、シーンを全周囲を立体視できる高没入空間としてレンダリングします。**Camera**パラメーターで**Left**または**Right**のどちらの視点をレンダリングするかを指定します。**Center**を指定した場合は、最適化された非立体視の`LatLong Shader`方式でパノラマ画像がレンダリングされます。
 
 **rob lookup background**レンズシェーダーは**Domemaster Stereo Shader**でレンダリングする前に**Separation Multiplier**、**Turn Multiplier**および**Head Tilt**のテクスチャー画像をスクリーン座標系に投影してチェックするための確認用レンズシェーダーです。
 
@@ -106,15 +106,15 @@ Domemaster3Dはメンタルレイ用なので、「Render Setup」ウィンド�
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/max-latlong_stereo-node.png)
 
 
-**Field of View Vertical**: レンダリングする緯度経度画像の垂直画角（度）を設定します。
+**Field of View Vertical**: レンダリングする全天球画像の垂直画角（度）を設定します。
 
-**Field of View Horizontal**: レンダリングする緯度経度画像の水平画角（度）を設定します。
+**Field of View Horizontal**: レンダリングする全天球画像の水平画角（度）を設定します。
 
 **Flip X**: 水平方向に反転します。
 
 **Flip Y**: 垂直方向に反転します。
 
-**Camera**: **Center**/**Left**/**Right**のいずれかを選択して、レンダリングする視点を設定します。**Center**は90%の計算をスキップし、非常に最適化された緯度経度レンダリングを行います。
+**Camera**: **Center**/**Left**/**Right**のいずれかを選択して、レンダリングする視点を設定します。**Center**は90%の計算をスキップし、非常に最適化された全天球レンダリングを行います。
 
 **Zero Parallax Distance** (焦点面): カメラからの視線が交差する距離を設定します。
 
@@ -220,4 +220,4 @@ Domemaster3Dのアンインストーラーは下記の場所にあります。
 もしインストールを複数回行なっていると、アンインストール後にもいくつかの復元ファイルが`Domemaster3D`フォルダ内に残る場合があります。アンインストール後にこれらのファイルやフォルダを削除しても問題ありません。
 
 
-<bt><br><div style="text-align: right;">（翻訳: 株式会社オリハルコンテクノロジーズ 高幣俊之）</div>
+<br><div style="text-align: right;">（翻訳: 株式会社オリハルコンテクノロジーズ 高幣俊之）</div>
