@@ -44,7 +44,6 @@
 -  [ドーム内反射のシミュレーション](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-CrossBounce-Simulation)
 -  [Maya版の診断ツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Dome-Diagnostics-Tool)
 -  [Maya版のDomeAFL_FOV_Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-DomeAFL_FOV_Stereo)
--  [Maya版のLatLong_Stereo（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-LatLong_Stereo)
 -  [Maya版のDomeGridツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-DomeGrid)
 -  [DomeViewerツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-DomeViewer)
 -  [Maya版のコンパイル](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Shader-Compiling)
@@ -54,7 +53,7 @@
 -  [Maya版のFulldomeIBL（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-FulldomeIBL)
 -  [Maya版の銀河生成ツール（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Galaxy-Creator)
 -  [Maya版のHistogramツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Histogram)
--  [Maya版のLatLong_Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：Maya-LatLong_Stereo)
+-  [Maya版のLatLong_Stereo（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-LatLong_Stereo)
 -  [Maya版のmentalrayTexture連番画像（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-mentalrayTexture-Image-Sequences)
 -  [Starglobeツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Starglobe-Tool)
 
