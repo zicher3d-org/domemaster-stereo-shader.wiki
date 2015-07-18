@@ -39,10 +39,10 @@ Maya版のDomemaster3Dレンズシェーダー（以下、Domemaster3Dと呼び�
 
 ## ![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-latlong.png) LatLong ボタン ##
 
-**[LatLong]**ツールは`latlong_lens`を使用した全球/正距円筒図法/緯度経度映像用のカメラリグを作成します。
+**[LatLong]**ツールは`latlong_lens`を使用した全天球/正距円筒図法/緯度経度映像用のカメラリグを作成します。
 
 ## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-latlong_stereo.png) LatLong Stereo ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-LatLong_Stereo) ##
-**[LatLong Stereo]**ツールは`LatLong_Stereo`を使用した立体視対応の全球/正距円筒図法/緯度経度映像用のカメラリグを作成します。
+**[LatLong Stereo]**ツールは`LatLong_Stereo`を使用した立体視対応の全天球/正距円筒図法/緯度経度映像用のカメラリグを作成します。
 
 ## [![シェルフツール](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-color-material.png) Color Material ボタン](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials) ##
 
