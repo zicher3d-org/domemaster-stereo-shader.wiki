@@ -10,11 +10,11 @@
 
 [レンダリング]メニューセットの[Domemaster3D]メニューか、[Domemaster3D]シェルフの[Fulldome Stereo Rig]ツールを選択することで、シーンに立体ドーム映像のためのカメラリグが追加されます。
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/fulldome_stereo_rig_shelf_tool.png)
+![立体ドーム映像カメラを追加](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/fulldome_stereo_rig_shelf_tool.png)
 
 シーンにカメラリグが追加された後は、「アウトライナ」から"DomeStereoCamera"を選択してドーム映像の設定を編集することができます。
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_outliner_domestereocamera.png)
+![Mayaアウトライナ](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_outliner_domestereocamera.png)
 
 次に、「アトリビュートエディタ」で`center_domeAFL_FOV_Stereo`タブを開きます。`domeAFL_FOV_Stereo`ノードの設定が見えるようになりました。
 
