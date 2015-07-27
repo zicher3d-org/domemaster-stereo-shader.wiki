@@ -12,7 +12,7 @@ This is the version history for the Maya Domemaster3D shader.
 
 ### Maya ###
 
-  Fixed an issue that would occur with the domeAFL_FOV and DomeAFL_FOV_Stereo shader's preview hemisphere mesh alignment when linking the lens shader to an existing camera that is tipped away from the upright initial position.
+  Fixed an issue that would occur with the domeAFL_FOV and DomeAFL_FOV_Stereo shader's preview hemisphere mesh alignment when linking the lens shader to an existing camera that is tipped away from the upright initial position.  Special thanks goes out to Jason Fletcher for noticing this issue and bringing it to my attention.
 
 ## Version 1.8 - July 7, 2015 ##
 
