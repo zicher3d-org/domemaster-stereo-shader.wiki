@@ -49,8 +49,8 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 -  [Maya Histogram](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Histogram)
 -  [Maya LatLong_Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-LatLong_Stereo)
 -  [Maya mentalrayTexture Image Sequences](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mentalrayTexture-Image-Sequences)
--  [Starglobe Tool](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Starglobe-Tool)
 -  [Maya mOculus Compatibility](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mOculus-Compatibility)
+-  [Starglobe Tool](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Starglobe-Tool)
 
 ## Softimage Wiki Pages ##
 
