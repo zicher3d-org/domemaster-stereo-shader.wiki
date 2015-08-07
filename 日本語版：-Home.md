@@ -30,7 +30,6 @@
 -  [3DS Max版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-3DS-Max-Domemaster3D-Install)
 -  [3DS Max版のテクニック](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-3DS-Max-Domemaster3D-Tips-And-Tricks)
 -  [付属ファイルについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Bundled-Assets)
--  [Maya mOculus Compatibility](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mOculus-Compatibility)
 -  [Starglobeツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Starglobe-Tool)
 
 <!-- English Comment: Maya Wiki Pages Section -->
@@ -56,6 +55,7 @@
 -  [Maya版のHistogramツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Histogram)
 -  [Maya版のLatLong_Stereo（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-LatLong_Stereo)
 -  [Maya版のmentalrayTexture連番画像（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-mentalrayTexture-Image-Sequences)
+-  [Maya mOculus Compatibility](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mOculus-Compatibility)
 -  [Starglobeツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Starglobe-Tool)
 
 <!-- English Comment: Softimage Wiki Pages Section -->
