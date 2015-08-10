@@ -93,7 +93,7 @@ Vray Plugin Files:
     vray_DomemasterStereo.dll
     vray_LatLongStereo.dll
 
-**Step 3.** Copy the Maya Vray script files to the Vray scripts folder:  
+**Step 3.** Copy the Vray script files to the Vray scripts folder:  
 
 `C:\Program Files\Autodesk\Maya<Version>\vray\scripts`
 
@@ -137,7 +137,7 @@ Vray Plugin Files:
     vray_LatLongStereo.so
 
 **Step 2.**
-Copy the Maya Vray script files to the Vray scripts folder:  
+Copy the Vray script files to the Vray scripts folder:  
 
 `/Applications/Autodesk/maya<Version>/vray/scripts`
 
@@ -165,7 +165,7 @@ Copy the Maya script files to your user account's Maya scripts folder, or a shar
 **Step 5.**
 Copy the Maya shelf files to your user account's Maya shelf folder:
 
-`~/Library/Preferences/Autodesk/maya/<Version>/prefs\shelves`
+`~/Library/Preferences/Autodesk/maya/<Version>/prefs/shelves`
 
 
 
@@ -182,7 +182,7 @@ Vray Plugin Files:
     vray_LatLongStereo.so
 
 **Step 2.**
-Copy the Maya Vray script files to the Vray scripts folder:  
+Copy the Vray script files to the Vray scripts folder:  
 
 `/usr/Autodesk/Maya<Version>/vray/scripts`
 
