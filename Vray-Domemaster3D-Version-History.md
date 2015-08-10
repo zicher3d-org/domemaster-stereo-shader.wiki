@@ -35,6 +35,12 @@
 
 ## <a name="version-history"></a>Version History ##
 
+### 2015-08-10 ###
+
+- Added Vray 3.1 for Maya support.
+
+- Updated the wiki link in the Vray Domemaster3D Maya shelf tool.
+
 ### 2015-07-09 ###
 
 **Vray for Max**
@@ -135,5 +141,4 @@ Note: The Domemaster3D Vray for Maya shader parameters have been updated and may
 ### Version 0.1 - 2014-11-14 ###
 
 - Initial Vray support.
-
 
