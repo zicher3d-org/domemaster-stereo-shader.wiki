@@ -118,6 +118,10 @@ The 2:1 aspect ratio resolution buttons are optimized for the `LatLong` and `Lat
 
 The **SCN** button opens the `scenes` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilus (Linux).
 
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-open-sourceimages.png) Open Sourceimages Folder Button ##
+
+The **SRC** button opens the `sourceimages` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilus (Linux).
+
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-open-images.png) Open Images Folder Button ##
 
 The **IMG** button opens the `images` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilus (Linux).
