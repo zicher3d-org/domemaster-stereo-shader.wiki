@@ -22,9 +22,9 @@ This updated model fixes the self-illuminating texture issue that was present in
 
 ![Softimage Starglobe Toolbar](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/softimage-starglobe.png)
 
-A Starglobe is available in the Domemaster3D for Softimage toolbar. 
+A Starglobe is available in the Domemaster3D for Softimage toolbar.
 
-The default texture applied is a 2K resolution starglobe texture map. You can upgrade the default 2K texture map to an 8K texture map by linking in the `starglobe_quadsphere_8k.jpg` file that is stored in the Softimage Addons folder: 
+The default texture applied is a 2K resolution starglobe texture map. You can upgrade the default 2K texture map to an 8K texture map by linking in the `starglobe_quadsphere_8k.jpg` file that is stored in the Softimage Addons folder:
 
 `C:\Users\<username>\Autodesk\Softimage_<version-number>\Addons\domemaster3D\Application\bitmaps`
 
@@ -71,7 +71,7 @@ The Maya Starglobe Shelf tool uses a novel approach to texture mapping where an 
 
 ![Complete starglobe shading network](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/Domemaster3D-Maya-Starglobe.png)
 
-The benefit of this approach is the 2048x2048 texture map is linked to the realtime version of the Lambert shader and at 8192x8192 texture map is used at render time with the mental ray shader.The mental ray shading nodes have the additional feature of avoiding the common "blurry-line" artifact.
+The benefit of this approach is the 2048x2048 texture map is linked to the realtime version of the Lambert shader and at 8192x8192 texture map is used at render time with the mental ray shader. The mental ray shading nodes have the additional feature of avoiding the common "blurry-line" artifact.
 
 ## Light Linking ##
 
@@ -90,3 +90,29 @@ If the starglobe night sky background texture looks dark for your tastes, you ca
 To adjust the overall night sky image exposure, select the starglobe_remapColor node in the hypershade and expand the remapColor node's **Input and Output Ranges** section. The **Output Max** attribute is a direct multiplier for the image brightness. A value of 2.0 will make the image 200% brighter, a value of 4.0 will make the image 400% brighter, and a value of 0.5 will make the image 50% as bright.
 
 ![starglobe_remapColor brightness adjustments](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya-starglobe-remapcolor-brightness.png)
+
+## Starglobe + Maya 2016 Color Management ##
+
+If you are rendering to PNG output in Maya 2016 with Mental Ray you have to adjust the color management settings in the Maya Render Settings window to avoid visible color shifts in your renderings.
+
+To render a PNG 8-bit per channel output in Maya 2016 you need to do the following steps:
+
+1. Start by opening the Render Settings window and switch to the common tab.
+
+2. Expand the Color Management section and enable the **Apply Output Transform** to Render checkbox. Then set the **Output Transform** options menu to `RAW`.
+
+  ![Output Transform](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya2016-output-transform-raw.png)
+
+3. To avoid warnings about mental ray framebuffer conversions at render time we need to change the framebuffer from the default EXR style 16-bit half float format to use an 8-bit per channel PNG friendly option.
+
+  Switch to the **Scene** tab in the Render Settings window and then expand the **Canvas** section, and then expand the **Primary Framebuffer** section too.
+
+  Set the **Data Type** option to `RGBA (Byte) 4x8 Bit`.
+
+  ![Framebuffer Settings](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya2016-framebuffer-data-type.png)
+
+4. If you want the real-time viewport windows in Maya to show the textures and materials with the same 8-bit per channel "PNG friendly" color management settings used in step 3 with mental ray, we need to set the viewport to use the `RAW` setting as well.
+
+  In the viewport window toolbar in maya 2016 there is a color manegement options menu. Select the `RAW` setting and the textures will look the same as they will appear when rendered in mental ray.
+
+  ![RAW Viewport Color Management](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya2016-viewport-color-settings.png)
