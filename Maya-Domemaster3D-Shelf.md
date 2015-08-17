@@ -9,7 +9,7 @@
 
 The Maya version of the Domemaster3D shader includes a custom shelf with 32 tools that help automate the fulldome and VR production process, and features a matching Domemaster3D Menu system.
 
-![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster-v1.6.1-shelf.png)
+![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.8.2-shelf.png)
 
 # Domemaster3D Shelf Tools #
 
@@ -56,7 +56,12 @@ The **Color + Bump Material** tool creates a `mia_material_x_passes` based menta
 
 The **Color Image Sequence Material** tool creates a `mia_material_x_passes` based mental ray shading network with support for color file textures. The mentalrayTexture node has extra attributes applied that allow you to create image sequences. 
 
-**Note:** The image sequence mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence.  
+**Note:** The image sequence mode requires your batch rendering software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence. 
+
+ 
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-hybrid-material.png) Hybrid MR + Maya Color Material Button  ##
+
+The new *Hybrid mentalrayTexture + Maya Color Material* tool creates a shading network that combines the render time improvements of a mental ray texture based surface material for reducing blurry streak artifacts when rendering with lens shaders, and a real-time high resolution preview benefit of a stock maya file texture node. The shading group uses the "Suppress all Maya Shaders" setting to make sure the mentalrayTexture is used at render time in a similar fashion to how the Starglobe surface material works. A place2dTexture node is used to drive the placement of both the mentalrayTexture and the Maya file texture nodes. Note: The place2dTexture WrapU and WrapV attributes are not supported by the mentalrayTexture node so it is a good idea to keep the rotate frame setting to 0/90/180/270, and the RepeatUV values in the range of 0-1 so the texture map doesn't expose the blank area outside the image area when transformed.
 
 ## [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-starglobe.png) Starglobe Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/StarglobeTool#maya-starglobe) ##
 
