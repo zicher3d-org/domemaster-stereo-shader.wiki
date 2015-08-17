@@ -2,6 +2,27 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.8.2 - August 17, 2015 ##
+
+### Vray ###
+  Added the Vray 3.1 for Maya Domemaster3D shader beta files to the folder:
+
+    C:\Program Files\Domemaster3D\vray
+
+### Arnold ###
+  Added the first working version of the Cinema4D C4DtoA Domemaster3D shader beta files to the folder:
+
+    C:\Program Files\Domemaster3D\arnold\c4dtoa
+
+### Maya ###
+  Updated the Dome Diagnostics tool to include a check for the Maya "MAYA_DISABLE_IDLE_LICENSE" env variable detection
+  
+  Added a domeOpenSourceImagesDirectory() function to open the sourceimages directory. This is used by the Domemaster3D Maya shelf tool "SRC".
+  
+  Added a Maya Domemaster3D Hybrid MR + Maya Color Material. The new Hybrid mentalrayTexture material shading network combines the render time improvements of a mental ray texture based surface material for reducing blurry streak artifacts when rendering with lens shaders, and a real-time high resolution preview benefit of a stock maya file texture node. The shading group uses the "Suppress all Maya Shaders" setting to make sure the mentalrayTexture is used at render time in a similar fashion to how the Starglobe surface material works.
+  
+  Added two new mia_material_x_passes material presets "Gold" and "AmberCrystalGlass". They do a really good job of demonstrating the new Maya 2016 Hypershade material preview viewport window's mental ray rendering mode.
+
 ## Version 1.8.1 - July 27, 2015 ##
 
 ### Vray ###
