@@ -74,13 +74,13 @@ For gamma corrected RGB color swatches you would connect the gamma correct node 
 
 The refractive water material presets have been prepared specially for use with the `mia_material_x_passes` mental ray shader. They would typically be applied to a water mesh generated either with Bifrost, RealFlow RealWave, or a polygon/NURBS surface with a water ripple bump/displacement map applied.
 
-The first pair of presets are named "WaterBlueWideOceanDeep" and "WaterBlueWideOceanShallow" and are designed for rendering wide open ocean scenes with that tropical blue water effect that colors the water as it gets deeper using a control called color absorption. The "WaterBlueWideOceanShallow" preset has the color at max distance value set to 2 units. The "WaterBlueWideOceanDeep" preset has the color at max distance value set to 50 units.
+The first pair of presets are named "WaterBlueWideOceanDeep" and "WaterBlueWideOceanShallow" and are designed for rendering wide open ocean scenes with a tropical blue water effect called color absorption that colors the water as it gets deeper. The "WaterBlueWideOceanShallow" preset has the color at max distance value set to 2 units. The "WaterBlueWideOceanDeep" preset has the color at max distance value set to 50 units.
 
-The second pair of presets are named "WaterRustyIronLakeDeep" and "WaterRustyIronLakeShallow" are similar to the wide open ocean material but are designed for rendering lakes that have that classic reddish iron water tint of murky fresh water bodies. The "WaterRustyIronLakeShallow" preset has the color at max distance value set to 2 units. The "WaterRustyIronLakeDeep" preset has the color at max distance value set to 50 units.
+The second pair of presets are named "WaterRustyIronLakeDeep" and "WaterRustyIronLakeShallow" are similar to the wide open ocean material but are designed for rendering lakes that have a classic reddish iron water tint of murky fresh water bodies. The "WaterRustyIronLakeShallow" preset has the color at max distance value set to 2 units. The "WaterRustyIronLakeDeep" preset has the color at max distance value set to 50 units.
 
-If you have a scene that uses a different world scale where the color absorption effect is either too strong or too weak, you may want to measure the distance from the water surface mesh to the sea floor surface or lake bottom and then enter that value as the color at max distance setting.
+If you have a scene that uses a different world scale where the color absorption effect is either too strong or too weak, you may want to measure the distance from the water surface mesh to the sea floor or lake bottom and then enter that value as the color at max distance setting.
 
-When these water materials are applied to animated water meshes it looks simply awesome. They work really well for LatLong and fulldome VR scenes as water is a perfect way to fill a fairly sparse Maya world out to the horizon.
+When these water materials are applied to animated water meshes it looks simply awesome. The presets work really well for LatLong and fulldome VR scenes as water is a perfect way to fill a fairly sparse Maya world out to the horizon.
 
 ## mib_texture_remap ##
     angular_180_degree_remap
