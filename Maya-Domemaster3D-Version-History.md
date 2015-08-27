@@ -2,17 +2,37 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.8.3 - August 27, 2015 ##
+
+### Arnold ###
+  Added the Maya AE python template resources to the MtoA shader release that is included with the Domemaster3D installer.
+
+### Maya ###
+  Added a "Add Pre/Post Render Mel" and "Remove Pre/Post Render Mel" set of menu items to the Domemaster3D menu and shelf buttons labelled "ADD" and "REM". The "Add" shelf button adds the Domemaster3D pre-render mel scripts to the render settings window. This is used for the LatLongStereo and DomeAFL_FOV_Stereo shaders to switch the stereo camera rig between the realtime anaglyph stereo mode in the viewport and the mental ray lens shader controlled stereo mode at render time. The "Rem" button removes the Domemaster3D pre-render mel scripts from the render settings window and disables the realtime anaglyph viewport preview mode. This is used to prepare a scene that might be submitted to an online render farm service that doesn't allow pre/post render mel scripts to be included with a scene file.
+  
+  Added a "MAYA" shelf tool and the "Launch Another Maya Instance" Domemaster3D menu item will launch an additional copy of Maya that will run independently. This is handy if you want to work in two separate Maya sessions at the same time. The MEL command used by the shelf tool is: source "domeDiagnostics.mel"; domeLaunchMayaInstance();
+
+  Updated the DomeAFL_FOV_Stereo and LatLong_Stereo python camera rig scripts to use a default camera separation of 6.5 cm.
+  
+  Added the `AddPrePostRenderScript()` and `RemovePrePostRenderScript()` functions to the domeCamera.py script to make it easier to set up the Domemaster3D pre render and post render mel scripts in the Maya render settings window.
+  
+  Added several new mia_material_x_passes material presets for rendering water simulation meshes:
+  -  The `WaterBlueWideOceanDeep` preset is a refractive ocean water material with the color at max distance value set to 50 units. 
+  -  The `WaterBlueWideOceanShallow` preset is a refractive ocean water material with the color at max distance value set to 2 units.
+  -  The `WaterRustyIronLakeDeep` preset is a refractive lake water material with the color at max distance value set to 50 units.
+  -  The `WaterRustyIronLakeShallow` preset is a refractive lake water material with the color at max distance value set to 2 units.
+
 ## Version 1.8.2 - August 17, 2015 ##
 
 ### Vray ###
   Added the Vray 3.1 for Maya Domemaster3D shader beta files to the folder:
 
-    C:\Program Files\Domemaster3D\vray
+    `C:\Program Files\Domemaster3D\vray`
 
 ### Arnold ###
   Added the first working version of the Cinema4D C4DtoA Domemaster3D shader beta files to the folder:
 
-    C:\Program Files\Domemaster3D\arnold\c4dtoa
+    `C:\Program Files\Domemaster3D\arnold\c4dtoa`
 
 ### Maya ###
   Updated the Dome Diagnostics tool to include a check for the Maya "MAYA_DISABLE_IDLE_LICENSE" env variable detection
@@ -21,7 +41,7 @@ This is the version history for the Maya Domemaster3D shader.
   
   Added a Maya Domemaster3D Hybrid MR + Maya Color Material. The new Hybrid mentalrayTexture material shading network combines the render time improvements of a mental ray texture based surface material for reducing blurry streak artifacts when rendering with lens shaders, and a real-time high resolution preview benefit of a stock maya file texture node. The shading group uses the "Suppress all Maya Shaders" setting to make sure the mentalrayTexture is used at render time in a similar fashion to how the Starglobe surface material works.
   
-  Added two new mia_material_x_passes material presets "Gold" and "AmberCrystalGlass". They do a really good job of demonstrating the new Maya 2016 Hypershade material preview viewport window's mental ray rendering mode.
+  Added two new `mia_material_x_passes` material presets "Gold" and "AmberCrystalGlass". They do a really good job of demonstrating the new Maya 2016 Hypershade material preview viewport window's mental ray rendering mode.
 
 ## Version 1.8.1 - July 27, 2015 ##
 
