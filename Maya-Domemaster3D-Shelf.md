@@ -9,7 +9,7 @@
 
 The Maya version of the Domemaster3D shader includes a custom shelf with 32 tools that help automate the fulldome and VR production process, and features a matching Domemaster3D Menu system.
 
-![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.8.2-shelf.png)
+![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.8.3-shelf.png)
 
 # Domemaster3D Shelf Tools #
 
@@ -155,6 +155,19 @@ The **Upgr** / "Upgrade Domemaster Node IDs" button will look in your .mb Maya B
 
 Lens shader nodes that need to be updated will have their icons replaced in the Hypershade with the red text that reads "NodeID Upgrade Required."
 
+
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-add.png) Add Pre/Post Render Mel Button ##
+
+Add the Domemaster3D shader Pre/Post render mel scripts to the Maya Render Settings window.
+
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-remove.png) Remove Pre/Post Render Mel Button ##
+
+Remove the Domemaster3D shader Pre/Post render mel scripts from the Maya Render Settings window.
+
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-maya-instance.png) Launch Another Maya Instance Button ##
+
+This tool will launch an additional copy of Maya that will run independently. This is handy if you want to work in two separate Maya sessions at the same time.
+
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-load-mental-ray.png) Load Mental Ray Plugin Button ##
 
 The **Load MentalRay Plugin** tool forces mental ray to reload. This button can fix issues if Maya didn't startup correctly or the mental ray plugin isn't set to autoload.  
@@ -171,7 +184,7 @@ The **Version Info** tool shows the current version number for the Domemaster St
 
 The same tools that are in the Domemaster3D shelf are also accessible as menu items. To access the Domemaster3D Menu you need to be in the Rendering Menu Set.
 
-![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.8.2-menus-maya-2016.png)
+![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.8.3-menus-maya-2016.png)
 
 If you want to add the Domemaster3D menu items to your own custom shelves, it is possible to use the "Control + Shift + Menu Item Click" technique. The selected menu item will then appear in the current shelf tab and have the correct icon applied for the specific tool.
 
