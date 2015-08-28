@@ -65,6 +65,9 @@ The `gamma_dot_4545_correction` preset applies a 0.4545 gamma correction to an R
 For gamma corrected RGB color swatches you would connect the gamma correct node to a surface material and the gamma nodes' color swatch would be used with the 0.4545 gamma value being applied at render time.
 
 ## mia_material_x_passes ##
+    GlassAmberCrystal
+    GlassFogged
+    Gold
     WaterBlueWideOceanDeep
     WaterBlueWideOceanShallow
     WaterRustyIronLakeDeep
@@ -81,6 +84,10 @@ The second pair of presets are named "WaterRustyIronLakeDeep" and "WaterRustyIro
 If you have a scene that uses a different world scale where the color absorption effect is either too strong or too weak, you may want to measure the distance from the water surface mesh to the sea floor or lake bottom and then enter that value as the color at max distance setting.
 
 When these water materials are applied to animated water meshes it looks simply awesome. The presets work really well for LatLong and fulldome VR scenes as water is a perfect way to fill a fairly sparse Maya world out to the horizon.
+
+The Gold material preset looks best if their is an environment in the scene or an IBL image that is visible for the reflection. You can assign a bump map to the gold material if you are trying to simulate the effect of a gold foil shielding that might be used on a space craft or satellite.
+
+The new Maya 2016 Hypershade **Look Dev** preview window does a nice job previewing these shaders in realtime with raytracing and refractions visible when the mental ray rendering mode is enabled and an IBL background is active in the Hypershade. 
 
 ## mib_texture_remap ##
     angular_180_degree_remap
