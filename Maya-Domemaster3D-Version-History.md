@@ -16,7 +16,7 @@ This is the version history for the Maya Domemaster3D shader.
   
   Added the `AddPrePostRenderScript()` and `RemovePrePostRenderScript()` functions to the domeCamera.py script to make it easier to set up the Domemaster3D pre render and post render mel scripts in the Maya render settings window.
   
-  Added several new mia_material_x_passes material presets for rendering water simulation meshes:
+  Added [several new mia_material_x_passes material presets](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Presets#mia_material_x_passes) for rendering water simulation meshes:
   -  The `WaterBlueWideOceanDeep` preset is a refractive ocean water material with the color at max distance value set to 50 units. 
   -  The `WaterBlueWideOceanShallow` preset is a refractive ocean water material with the color at max distance value set to 2 units.
   -  The `WaterRustyIronLakeDeep` preset is a refractive lake water material with the color at max distance value set to 50 units.
