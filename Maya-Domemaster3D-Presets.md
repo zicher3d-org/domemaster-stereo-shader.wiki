@@ -85,9 +85,9 @@ If you have a scene that uses a different world scale where the color absorption
 
 When these water materials are applied to animated water meshes it looks simply awesome. The presets work really well for LatLong and fulldome VR scenes as water is a perfect way to fill a fairly sparse Maya world out to the horizon.
 
-The Gold material preset looks best if their is an environment in the scene or an IBL image that is visible for the reflection. You can assign a bump map to the gold material if you are trying to simulate the effect of a gold foil shielding that might be used on a space craft or satellite.
+The gold material preset looks best if there is an environment in the scene or an IBL image that is visible for the reflection. You should assign a bump map or displacement map to the gold material if you are trying to simulate the look of gold foil shielding that might be used on a space craft or satellite.
 
-The new Maya 2016 Hypershade **Look Dev** preview window does a nice job previewing these shaders in realtime with raytracing and refractions visible when the mental ray rendering mode is enabled and an IBL background is active in the Hypershade. 
+**Note:** The new Maya 2016 Hypershade **Look Dev** preview window does a nice job previewing these shaders in realtime with raytracing and refractions visible when the mental ray rendering mode is enabled and an IBL background is active in the Hypershade. 
 
 ## mib_texture_remap ##
     angular_180_degree_remap
