@@ -14,9 +14,10 @@ The new Domemaster3D for Maya Image Sequence add-on makes it possible to create 
 
 The reason this technique is so useful is that avoiding stock Maya file texture nodes during a fulldome Maya/mental ray production will reduce the risk of [mental ray lens shader induced "blurry grey line streak" artifacts](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials) happening in your mental ray fulldome or latlong renderings.
 
-The mentalrayTexture based image sequence feature is available in three of the Domemaster3D shelf tools:
+The mentalrayTexture based image sequence feature is available in four of the Domemaster3D shelf tools:
 
 - ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-color-image-sequence-material.png) **Color Image Sequence Material Button (Covered on this page)**  
+- ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-hybrid-material.png) **Hybrid MR + Maya Color Material Button**  
 - [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-fulldomeibl.png) **FulldomeIBL Button**](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-FulldomeIBL)  
 - ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-hemirect-ibl.png) **HemirectIBL Button**  
 
