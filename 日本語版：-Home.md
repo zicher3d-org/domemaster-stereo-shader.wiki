@@ -9,7 +9,7 @@
 
 -  [3DS Max版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-3DS-Max-Domemaster3D-Install)  
 -  [Maya版のインストール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Install)  
--  [Softimage版のインストール (翻訳中)](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Softimage-Domemaster3D-Install) 
+-  [Softimage版のインストール (翻訳中)](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Softimage-Domemaster3D-Install) 
 
 <!-- English Comment: General Topics Section -->
 ## 共通のトピック ##
@@ -22,7 +22,7 @@
 ## クイックツールバー/シェルフについて ##
 
 -  [Maya版のシェルフツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Shelf)  
--  [Softimage版のツールバー（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Softimage-Domemaster3D-Toolbar)
+-  [Softimage版のツールバー（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Softimage-Domemaster3D-Toolbar)
 
 <!-- English Comment: 3DS Max Wiki Pages Section -->
 ## Domemaster3D 3DS Max版について ##
@@ -49,11 +49,11 @@
 -  [Maya版のコンパイル](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Domemaster3D-Shader-Compiling)
 -  [Maya版のDomeStereoCameraリグ](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-DomeStereoCamera-Rig)
 -  [Maya版のDomeTextツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-DomeText)
--  [Maya版のドーム映像ネットワークレンダリング（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Fulldome-Network-Rendering)
+-  [Maya版のドーム映像ネットワークレンダリング（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/-Maya-Fulldome-Network-Rendering)
 -  [Maya版のFulldomeIBL（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-FulldomeIBL)
--  [Maya版の銀河生成ツール（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Galaxy-Creator)
+-  [Maya版の銀河生成ツール（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/-Maya-Galaxy-Creator)
 -  [Maya版のHistogramツール](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-Histogram)
--  [Maya版のLatLong_Stereo（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-LatLong_Stereo)
+-  [Maya版のLatLong_Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-LatLong_Stereo)
 -  [Maya版のmentalrayTexture連番画像（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-mentalrayTexture-Image-Sequences)
 -  [Maya版のmOculusプラグインとの併用](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya mOculus-Compatibility)
 -  [Starglobeツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Starglobe-Tool)
@@ -61,12 +61,12 @@
 <!-- English Comment: Softimage Wiki Pages Section -->
 ## Domemaster3D Softimage版について ##
 
--  [Softimage版のインストール（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Softimage-Domemaster3D-Install)
--  [Softimage版の修正マップ（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Softimage-Domemaster3D-Screen-Space-Weightmaps)
--  [Softimage版のツールバー（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Softimage-Domemaster3D-Toolbar)
+-  [Softimage版のインストール（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Softimage-Domemaster3D-Install)
+-  [Softimage版の修正マップ（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Softimage-Domemaster3D-Screen-Space-Weightmaps)
+-  [Softimage版のツールバー（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Softimage-Domemaster3D-Toolbar)
 -  [DomeViewerツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-DomeViewer)
--  [Softimage版の更新履歴（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Softimage-Domemaster3D-Version-History)
--  [Softimage版のLatLong2D（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Softimage-LatLong)
+-  [Softimage版の更新履歴（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Softimage-Domemaster3D-Version-History)
+-  [Softimage版のLatLong2D（翻訳中）](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Softimage-LatLong)
 -  [Starglobeツールについて](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Starglobe-Tool)
 
 <!-- English Comment: Arnold Wiki Pages Section -->
