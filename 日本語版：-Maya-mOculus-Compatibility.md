@@ -4,7 +4,7 @@ Dominik Capodieciの開発した[mOculus for Maya plugin](https://sellfy.com/moc
 
 ![mOculus for Maya](http://www.andrewhazelden.com/projects/domemaster3D/wiki/moculus/moculus-for-maya.png)
 
-普通にDomemaster3Dシェーダーをインストールすると、立体視リグはuserSetup.pyスクリプトによってLatLongStereoCameraまたはDomemasterStereoCameraのどちらかに設定されます。これらDomemaster3Dの[独自の立体視リグ](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版： Maya DomeStereoCamera Rig)は、シーンにパノラマの360度カメラが追加されると常に使用され、シーンに新しい立体視カメラが追加されると自動的にmental ray / Vray / Arnold用のパノラマレンズシェーダーを設定します。
+普通にDomemaster3Dシェーダーをインストールすると、立体視リグはuserSetup.pyスクリプトによってLatLongStereoCameraまたはDomemasterStereoCameraのどちらかに設定されます。これらDomemaster3Dの[独自の立体視リグ](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/日本語版：-Maya-DomeStereoCamera-Rig)は、シーンにパノラマの360度カメラが追加されると常に使用され、シーンに新しい立体視カメラが追加されると自動的にmental ray / Vray / Arnold用のパノラマレンズシェーダーを設定します。
 
 ## デフォルトの立体視リグの確認 ##
 
