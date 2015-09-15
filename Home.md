@@ -103,12 +103,12 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 
 ### IMERSA Summit ###
 
-- [Joe Eakin, Kyra Elliott, Brad Thompson, Paul Mowbray @ IMERSA 2014 - Fulldome Production Tools: Pipelines, 3D Apps, Renderers & Plugins](http://www.fddb.org/fulldome-production-tools-pipelines-3d-apps-renderers-plugins/)
-- [Robin Sip, Michael Daut, Paul Mowbray and Max Crow @ IMERSA 2014 - Stereoscopic Production: Fulldome 3D Demystified](http://www.fddb.org/video-stereoscopic-production-fulldome-3d-demystified/)
-- [Michael Daut, Drew Gilmore, Mark C. Petersen @ IMERSA 2014 - Fulldome Post Production: Best Practices](http://www.fddb.org/video-fulldome-post-production-best-practices-imersa2014/)
-- [Greg Downing and Eric Hanson @ IMERSA 2014 - Breaking the CGI barrier in Fulldome with DSLR’s] (http://www.fddb.org/breaking-the-cgi-barrier-in-fulldome-with-dslrs-imersa2014/)
-- [Brad Thompson @ IMERSA 2014 - Tools of Full Dome Production](http://www.fddb.org/video-tools-of-full-dome-production-imersa2014/)
-- [Micheal Daut @ IMERSA 2013 - Fulldome Production Pipeline](http://www.fddb.org/fulldome-production-pipeline-by-micheal-daut/)
+- [Fulldome Production Tools: Pipelines, 3D Apps, Renderers & Plugins by Joe Eakin, Kyra Elliott, Brad Thompson, and Paul Mowbray @ IMERSA 2014](http://www.fddb.org/fulldome-production-tools-pipelines-3d-apps-renderers-plugins/)
+- [Stereoscopic Production: Fulldome 3D Demystified by Robin Sip, Michael Daut, Paul Mowbray and Max Crow @ IMERSA 2014](http://www.fddb.org/video-stereoscopic-production-fulldome-3d-demystified/)
+- [Fulldome Post Production: Best Practices by Michael Daut, Drew Gilmore, and Mark C. Petersen @ IMERSA 2014](http://www.fddb.org/video-fulldome-post-production-best-practices-imersa2014/)
+- [Breaking the CGI barrier in Fulldome with DSLR’s by Greg Downing and Eric Hanson @ IMERSA 2014] (http://www.fddb.org/breaking-the-cgi-barrier-in-fulldome-with-dslrs-imersa2014/)
+- [Tools of Full Dome Production by Brad Thompson @ IMERSA 2014](http://www.fddb.org/video-tools-of-full-dome-production-imersa2014/)
+- [Fulldome Production Pipeline by Micheal Daut @ IMERSA 2013](http://www.fddb.org/fulldome-production-pipeline-by-micheal-daut/)
 
 ### NSC Creative ###
 
