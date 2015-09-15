@@ -114,7 +114,6 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 
 - [Fulldome 8k Research – Is There Any Point?](http://www.nsccreative.com/blog/2014/05/fulldome-8k-research-is-there-any-point/)
 
-
 ### Roberto Ziche ###
 
 - [Domemaster Stereo Shader](http://www.robertoziche.com/domemaster/)
@@ -130,6 +129,7 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 - [Controlling Texture Placement on mentalrayTexture Nodes](http://www.andrewhazelden.com/blog/2014/12/controlling-texture-placement-on-mentalraytexture-nodes/)
 - [Connecting multiple mental ray lens shaders in Maya](http://www.andrewhazelden.com/blog/2012/06/connecting-multiple-mental-ray-lens-shaders-in-maya/)
 - [Creating Mental Ray Screen-Space Image Overlays in Maya](http://www.andrewhazelden.com/blog/2012/12/creating-mental-ray-screen-space-image-overlays-in-maya/)
+- [How to Port an Arnold Lens Shader UI from Maya to Cinema4D](http://www.andrewhazelden.com/blog/2015/08/how-to-port-an-arnold-lens-shader-ui-from-maya-to-cinema4d/)
 
 ### Toshiyuki Takahei - Orihalcon Technologies ###
 
