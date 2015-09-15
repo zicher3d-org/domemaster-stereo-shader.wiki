@@ -133,4 +133,4 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 
 ### Toshiyuki Takahei - Orihalcon Technologies ###
 
-- [How to make Immersive Movies - Japanese Language](http://www.orihalcon.co.jp/technologies/documents/how_to_make_immersive_movies.html)
+- [How to Make Immersive Movies - Japanese Language](http://www.orihalcon.co.jp/technologies/documents/how_to_make_immersive_movies.html)
