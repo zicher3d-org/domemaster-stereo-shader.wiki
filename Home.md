@@ -101,9 +101,19 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 
 - [Stereoscopic Workflow for Immersive Cinema](http://www.luniere.com/2014/08/17/stereoscopic-workflow-for-immersive-cinema/)
 
-### Brad Thompson ###
+### IMERSA Summit ###
 
-- [Brad Thompson @ IMERSA 2014 - Tools of Full Dome Production](https://www.youtube.com/watch?v=D1W4KXTa7Hs)
+- [Joe Eakin, Kyra Elliott, Brad Thompson, Paul Mowbray @ IMERSA 2014 - Fulldome Production Tools: Pipelines, 3D Apps, Renderers & Plugins](http://www.fddb.org/fulldome-production-tools-pipelines-3d-apps-renderers-plugins/)
+- [Robin Sip, Michael Daut, Paul Mowbray and Max Crow @ IMERSA 2014 - Stereoscopic Production: Fulldome 3D Demystified](http://www.fddb.org/video-stereoscopic-production-fulldome-3d-demystified/)
+- [Michael Daut, Drew Gilmore, Mark C. Petersen @ IMERSA 2014 - Fulldome Post Production: Best Practices](http://www.fddb.org/video-fulldome-post-production-best-practices-imersa2014/)
+- [Greg Downing and Eric Hanson @ IMERSA 2014 - Breaking the CGI barrier in Fulldome with DSLR’s] (http://www.fddb.org/breaking-the-cgi-barrier-in-fulldome-with-dslrs-imersa2014/)
+- [Brad Thompson @ IMERSA 2014 - Tools of Full Dome Production](http://www.fddb.org/video-tools-of-full-dome-production-imersa2014/)
+- [Micheal Daut @ IMERSA 2013 - Fulldome Production Pipeline](http://www.fddb.org/fulldome-production-pipeline-by-micheal-daut/)
+
+### NSC Creative ###
+
+- [Fulldome 8k Research – Is There Any Point?](http://www.nsccreative.com/blog/2014/05/fulldome-8k-research-is-there-any-point/)
+
 
 ### Roberto Ziche ###
 
