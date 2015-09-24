@@ -411,6 +411,8 @@ In recent versions of Maya, the `misss_physical` shader can be found in the Hype
 
 ## Maya Fluid Effects and Mental Ray Lens Shaders ##
 
+**Update:** There is now a zenith mode camera rig preset available using the **Domemaster3D > Dome Cameras > LatLong Stereo Zenith Camera** menu item that is accessible in Maya's Rendering menu set.
+
 Mental Ray lens shaders can have a dark streaky line artifact occur when you are rendering with a camera inside a Maya Fluid Effects volume. If you are rendering with the LatLongStereo shader you can reduce the visibility of the artifact with the help of the LatLongStereo shader's **Zenith Mode** checkbox. 
 
 ![Enable the Zenith Mode](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fluid-effects/fluid-effects-zenith-fix.png)
