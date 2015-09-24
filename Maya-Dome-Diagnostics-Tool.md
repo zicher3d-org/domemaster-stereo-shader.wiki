@@ -66,7 +66,7 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 - Graphics
 	- Graphics Card Model
 	- Free GPU Memory
-	- Open GL version
+	- OpenGL version
 - Active Processes
 - Maya Details
 	- Maya Version + Platform
@@ -75,6 +75,7 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- Maya Locale (Codeset) Format
 	- `MAYA_LICENSE`
 	- `MAYA_LICENSE_METHOD`
+	- `MAYA_DISABLE_IDLE_LICENSE`
 	- `MAYA_ALT_EN`
 	- Rendering Software Available  
 	- Active Renderer
@@ -95,39 +96,69 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- `MAYA_PRESET_PATH`
 	- `XBMLANGPATH`
 	- `MAYA_PLUG_IN_PATH` 
+	- `MAYA_QUICKTIME_ENCODING_GAMMA`  
+	- `MAYA_NO_CONSOLE_WINDOW`  
+	- `MAYA_DISABLE_IDLE_LICENSE`  
 	- Loaded Maya Plugins
-	- Image Formats  
-- Domemaster3D Environment Variables
-	- `DOMEMASTER3D_MAYA_DIR`
+	- Image Formats 
+- Bifrost Environment Variables  
+	- `BIFROST_ECHO_GEOSHADER`  
+	- `BIFROST_ENABLE_GRAPH_EDITING`  
+- QT Support Environment Variables  
+	- `QT_HIGHDPI_AWARE`  
+	- `MAYA_ALIEN_WIDGETS`  
+- XGEN Environment Variables  
+	- `XGEN_CONFIG_PATH`  
+	- `XGEN_EXPORT_ARCHIVE_STANDALONE`  
+	- `XGEN_LOCATION`  
+	- `XGEN_ROOT`  
+	- `HDF5_DISABLE_VERSION_CHECK`  
+- SEEXPR Software Environment Variables  
+	- `SE_EXPR_PLUGINS`  
+- Domemaster3D Environment Variables  
+	- `DOMEMASTER3D_MAYA_DIR`  
 	- `DOMEMASTER3D_MAYA_TARGET`  
-- OS Environment Variables
+- OS Environment Variables  
 	- PATH
 	- TEMP
 	- USERPROFILE PATH  
-- Mental Ray Environment Variables
+	- `LD_LIBRARY_PATH`  
+- Mental Ray Environment Variables  
 	- `MI_CUSTOM_SHADER_PATH`
+	- `MI_CUSTOM_SHADER_SUPPRESS`
+	- `MI_MAYA_SOCKETS`
+	- `MI_MAYA_BATCH_OPTIONS`
 	- `MI_LIBRARY_PATH`
 	- `MENTALRAY_LOCATION`
 	- `MENTALRAY_BIN_LOCATION`
 	- `MENTALRAY_SHADERS_LOCATION`
 	- `MENTALRAY_INCLUDE_LOCATION`
-	- `MI_MAYA_SOCKETS`
 	- `MAYA_EXR_LONGNAME`
+	- `MAYATOMR`  
 	- Mental Ray Include Directory Contents
 	- Mental Ray Shader Directory Contents  
-- Arnold Environment Variables
-	- `solidangle_LICENSE`
-	- `ARNOLD_PLUGIN_PATH`
+- Arnold Environment Variables  
+	- `solidangle_LICENSE`  
+	- `ARNOLD_PATH`  
+	- `ARNOLD_PLUGIN_PATH`  
+	- `MTOA_TEMPLATES_PATH`  
 	- `MTOA_EXTENSIONS_PATH`  
-- PlayblastVR Variables and OptionVars
+	- `MTOA_PATH`  
+	- `MTOA_LOG_PATH`  
+	- `MTOA_SILENT_MODE`  
+	- `MTOA_COMMAND_PORT`  
+	- `ARNOLD_LICENSE_ATTEMPTS`  
+	- `ARNOLD_LICENSE_ATTEMPT_DELAY`  
+	- `K_SEARCH_PATH`  
+- PlayblastVR Variables and OptionVars  
 	- `PlayblastVR Panorama Format`
 	- `Show Batch Sequence viewer`
 	- `PlayblastVR Module Path`
-- Maxwell Environment Variables
+- Maxwell Environment Variables  
 	- `MAXWELL3_ROOT`
 	- `MAXWELL3_LICENSE_SERVER`
 	- `MAXWELL3_MATERIALS_DATABASE`  
-- Vray Environment Variables
+- Vray Environment Variables  
 	- `VRAY_PLUGINS_x64`
 	- `VRAY_AUTH_CLIENT_FILE_PATH`
 	- `VRAY_FOR_MAYA2010_MAIN_x64`
@@ -151,7 +182,7 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- `VRAY_FOR_MAYA2016_MAIN_x64`
 	- `VRAY_FOR_MAYA2016_PLUGINS_x64`
 	- `VRAY_TOOLS_MAYA2016_x64`
-- Fabric Engine Environment Variables
+- Fabric Engine Environment Variables  
 	- `FABRIC_CAPI_DIR`
 	- `FABRIC_DIR`
 	- `FABRIC_DOCUMENTATION_DIR`
@@ -161,6 +192,21 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- `FABRIC_EXTS_PATH`
 	- `FABRIC_SPLICE_UNGUARDED`
 	- `FABRIC_CUDA_LOG` 
+- RLM License Manager Environment Variables  
+	- `HTTP_PROXY`  
+	- `RLM_COMM_TIMEOUT`  
+	- `RLM_CONNECT_TIMEOUT`  
+	- `RLM_DEBUG`  
+	- `RLM_DIAGNOSTICS`  
+	- `RLM_EXTENDED_ERROR_MESSAGES`  
+	- `RLM_LICENSE`  
+	- `RLM_NO_UNLIMIT`  
+	- `RLM_LICENSE_PASSWORD`  
+	- `RLM_PATH_RANDOMIZE`  
+	- `RLM_PROJECT`  
+	- `RLM_QUEUE`  
+	- `RLM_ROAM`  
+	- `RLMSTAT`  
 
 # Viewing the Markdown Formatted Log #
 
