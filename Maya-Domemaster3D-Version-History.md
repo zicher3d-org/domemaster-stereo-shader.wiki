@@ -2,6 +2,80 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.9 - September 23, 2015 ##
+
+### Arnold ###
+
+  Translated the Arnold C4DtoA Cinema4D shader UI to Japanese
+
+### Maya ###
+
+  Added a new Domemaster3D menu item "LatLong Stereo Aim Camera" for making a camera rig that has an aim constraint applied for easier camera animation. Reminder: Maya has issues with using cameras that have aim constraints when you apply them to animation layers.
+  A LatLong Stereo Aim Camera can be created using the following python code:
+  
+    import domeCamera as domeCamera
+    reload(domeCamera)
+    domeCamera.createLatLongStereoAimRig()
+
+  Added a new Domemaster3D menu item "LatLong Stereo Zenith Camera" function for making a camera rig that has the "Zenith Mode" checkboxes enabled by default and a vertical orientation.
+  A LatLong Stereo Zenith Camera can be created using the following python code:
+  
+    import domeCamera as domeCamera
+    reload(domeCamera)
+    domeCamera.createLatLongStereoZenithRig()
+
+  Updated the dome Diagnostics tool with the following changes:
+    
+    Added detection for the Maya quicktime video encoding environment variable MAYA_QUICKTIME_ENCODING_GAMMA.
+    
+    Updated the PlayblastVR optionVar list for the batch sequence viewers
+    
+    Added detection for the MAYA_NO_CONSOLE_WINDOW environment variable. This environment variable lets you turn off the display of the Maya console window. It can effect the stability of batch renders that are launched with mayabatch if the console is disabled and anything is printed directly to the console window.
+
+    Added the Environment variable detection for the following Maya 3rd party modules and plugins:
+    
+    Bifrost Env Vars:
+
+      BIFROST_ECHO_GEOSHADER
+      BIFROST_ENABLE_GRAPH_EDITING
+    
+    QT Support Env Vars:
+
+      QT_HIGHDPI_AWARE
+      MAYA_ALIEN_WIDGETS
+    
+    Mental Ray Env Vars:
+
+      MI_MAYA_BATCH_OPTIONS
+      MI_CUSTOM_SHADER_PATH
+      MI_CUSTOM_SHADER_SUPPRESS - do not load suppressed files
+      MAYATOMR   - used for a pipe to the renderer
+    
+    Arnold Env Vars:
+
+      MTOA_SILENT_MODE 
+      MTOA_COMMAND_PORT
+      ARNOLD_LICENSE_ATTEMPTS
+      ARNOLD_LICENSE_ATTEMPT_DELAY
+      K_SEARCH_PATH
+      
+    XGEN Env Vars:
+
+      XGEN_CONFIG_PATH
+      XGEN_EXPORT_ARCHIVE_STANDALONE
+      XGEN_LOCATION
+      XGEN_ROOT
+      HDF5_DISABLE_VERSION_CHECK
+      
+    SEEXPR Software Env Vars:  
+
+      SE_EXPR_PLUGINS
+    
+    Mac & Linux Env Vars:
+
+      LD_LIBRARY_PATH
+
+
 ## Version 1.8.3 - August 27, 2015 ##
 
 ### Arnold ###
