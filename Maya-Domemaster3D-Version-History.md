@@ -26,11 +26,11 @@ This is the version history for the Maya Domemaster3D shader.
 
   Updated the dome Diagnostics tool with the following changes:
     
-   Added detection for the Maya quicktime video encoding environment variable MAYA_QUICKTIME_ENCODING_GAMMA.
+   Added detection for the Maya quicktime video encoding environment variable `MAYA_QUICKTIME_ENCODING_GAMMA`.
   
   Updated the PlayblastVR optionVar list for the batch sequence viewers
   
-  Added detection for the MAYA_NO_CONSOLE_WINDOW environment variable. This environment variable lets you turn off the display of the Maya console window. It can effect the stability of batch renders that are launched with mayabatch if the console is disabled and anything is printed directly to the console window.
+  Added detection for the `MAYA_NO_CONSOLE_WINDOW` environment variable. This environment variable lets you turn off the display of the Maya console window. It can effect the stability of batch renders that are launched with mayabatch if the console is disabled and anything is printed directly to the console window.
 
   Added the Environment variable detection for the following Maya 3rd party modules and plugins:
   
