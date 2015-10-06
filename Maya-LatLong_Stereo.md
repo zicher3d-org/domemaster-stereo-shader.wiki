@@ -30,7 +30,7 @@ Note: The attributes on the left and right camera's `Stereo` nodes are driven us
 
 **Camera**: Choices are **Center**/**Left**/**Right**. Selects the camera to use for rendering. **Center** skips 90% of the calculations and gives you a highly optimized standard latlong image.
 
-**Zero Parallax Distance** (focus plane): This is the distance at which the camera's line of sight converges.
+**Zero Parallax Distance** (focus plane): This control adjusts the distance in the scene where the depth converges in the left and right eye views. Objects placed closer to the camera than the Zero Parallax Distance appear to come out at the audience. Objects placed further away from the camera than the Zero Parallax Distance value appear to the viewer as if they are existing beyond the physical "wall" of the screen they are viewing.
 
 **Camera Separation**: The initial separation of the left and right cameras.
 
