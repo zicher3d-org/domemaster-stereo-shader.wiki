@@ -69,6 +69,12 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 -  [Arnold MtoA DomemasterStereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Arnold-MtoA-DomemasterStereo)
 -  [Arnold MtoA LatLongStereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Arnold-MtoA-LatLongStereo)
 
+## Maxwell Wiki Pages ##
+
+-  [Maxwell Studio Fisheye Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maxwell-Studio-Fisheye Stereo)
+-  [Maxwell Studio Lat-Long Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maxwell-Studio-Lat-Long Stereo)
+- [Maxwell Render PanoView](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maxwell-Render-PanoView)
+
 ## Vray Wiki Pages ##
 
 -  [Vray for Maya Domemaster3D](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Vray-for-Maya-Domemaster3D)
