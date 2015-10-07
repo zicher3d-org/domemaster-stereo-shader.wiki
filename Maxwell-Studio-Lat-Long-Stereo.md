@@ -12,4 +12,6 @@ This is due to the fact that Maxwell Studio uses meters internally and the scene
 
 ## Screen Space Texture Maps ##
 
+![Texture Picker](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/maxwell-studio-texture-picker.png)
+
 You can control the stereoscopic effect seen in the Lat-Long Stereo and Fisheye Stereo shaders with the help of control texture maps. 
