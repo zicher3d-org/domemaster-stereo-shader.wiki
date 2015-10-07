@@ -72,8 +72,8 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 ## Maxwell Wiki Pages ##
 
 -  [Maxwell Studio Fisheye Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maxwell-Studio-Fisheye Stereo)
--  [Maxwell Studio Lat-Long Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maxwell-Studio-Lat-Long Stereo)
-- [Maxwell Render PanoView](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maxwell-Render-PanoView)
+-  [Maxwell Studio LatLong Stereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maxwell-Studio-Lat-Long Stereo)
+- [PanoView for Maxwell Render](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/PanoView-for-Maxwell-Render)
 
 ## Vray Wiki Pages ##
 
