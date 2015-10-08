@@ -94,7 +94,7 @@ This attribute allows you to adjust the `LatLong Stereo` lens shader to work wit
 
 ## Screen Space Texture Maps ##
 
-![Texture Picker](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/maxwell-studio-texture-picker.png)
+![Texture Picker](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/maxwell-studio-texture-picker-latlong.png)
 
 You can control the stereoscopic effect seen in the Lat-Long Stereo and Fisheye Stereo shaders with the help of control texture maps.
 
