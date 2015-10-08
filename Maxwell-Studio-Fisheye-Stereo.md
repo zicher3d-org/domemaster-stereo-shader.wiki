@@ -64,7 +64,7 @@ This topic is discussed further down on this wiki page in the Screen Space Textu
 
 ![Vertical Mode](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/fisheye-vertical-mode-attr.png)
 
-The vertical mode checkbox can be used if you have a curved fulldome screen that is mounted vertically against a wall and the viewers look forward at the screen.
+The vertical mode control can be used if you have a curved fulldome screen that is mounted vertically against a wall and the viewers look forward at the screen.
 
 ### Dome Radius ###
 
@@ -88,7 +88,7 @@ This topic is discussed further down on this wiki page in the Screen Space Textu
 
 ![Dome Tilt Compensation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/fisheye-dome-tilt-compensation-attr.png)
 
-This checkbox enables or disables the effect of the Dome Tilt control.
+This control enables or disables the effect of the Dome Tilt attribute.
 
 ### Dome Tilt ###
 
