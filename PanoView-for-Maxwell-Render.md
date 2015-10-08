@@ -56,7 +56,7 @@ Note that only some of the viewing tools can handle EXR files natively but every
 
 ![Script Window](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/maxwell-render-script-window.png)
 
-**Step 4.** Hit the "play" triangle button to run the script with you have a fulldome or latlong image in the maxwell.exe render view.
+**Step 4.** Hit the "play" triangle button to run the script when you have a fulldome or latlong image in the maxwell.exe render view.
 
 ![Run the Script](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/maxwell-render-run-the-script.png)
 
