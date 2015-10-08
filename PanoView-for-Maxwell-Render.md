@@ -66,4 +66,4 @@ Note that only some of the viewing tools can handle EXR files natively but every
 - Quite a few of the viewing tools only support 8-bit per channel formats for panoramas like PNG or JPEG so you won't be able to display an .exr file unless you are using a program like RV that is up for the task.
 - This script can be launched with the `-postscript:[script path]` argument to run after a rendering finishes
 - You can optionally remove the MXI file after opening the image output in the panoramic media viewing tool using the line `removeMXIFile()`.
-- The script works only in Windows but can be easily ported to other systems by changing the executable path to a Linux or Mac URL path for the viewing tool.
+- The script works only in Windows but can be easily ported to other systems by changing the executable path to a Linux or Mac executable file path for the viewing tool.
