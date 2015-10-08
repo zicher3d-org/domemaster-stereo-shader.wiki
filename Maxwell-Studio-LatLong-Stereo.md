@@ -6,7 +6,7 @@ This is the Domemaster3D wiki section for the Maxwell Studio 3.2 integrated vers
 
 The `Parallax Distance` control in the initial Maxwell 3.2 Beta is in a different unit scale from the Maxwell Studio scene scale. 
 
-In Maxwell Studio the `Separation` control is set to 6.5 cm, you will want to have the `Parallax Distance` set to 3600 units in your Maxwell set up to equate to the same rendering result you would get in the traditional Maya/Domemaster3D shader settings of `Camera Separation` 6.5 / `Parallax Distance` 360.
+In Maxwell Studio if the `Separation` control is set to 6.5 cm, you will want to have the `Parallax Distance` set to 3600 units in your Maxwell set up to equate to the same rendering result you would get in the traditional Maya/Domemaster3D shader settings of `Camera Separation` 6.5 / `Parallax Distance` 360.
 
 This is due to the fact that Maxwell Studio uses meters internally and the scene translation feature in the lens shader needs to be updated to synchronize the scene units translation with the camera separation and parallax distance controls.
 
