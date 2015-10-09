@@ -1,4 +1,5 @@
 ![Domemaster3D Shader Running on MtoA](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/mtoa_domemasterstereo.png)
+
 ## Overview ##
 
 The Domemaster Stereo Shader is a set of fulldome stereo and latlong stereo production lens shaders for 3DS Max, Maya, Softimage, Houdini, Maxwell Studio, Mental Ray Standalone, and Arnold Standalone. The lens shaders are available for Mental Ray and Arnold, and comes integrated in Maxwell Render version 3.1+.
@@ -16,6 +17,25 @@ The LatLongStereo shader generally works fine. The only thing to note is that th
 The LatLongStereo shader should be rendered with a 2:1 aspect ratio to avoid vertically over-rendering the scene's FOV angle.
 
 At this point, the DomemasterStereo shader will render a stereo fulldome image but you will notice something that looks like a small "swirly region" in the zenith part of the fulldome frame. This is due to a lack of a screen space turn map texture. 
+
+
+## Shader Screenshots ##
+
+Here are a few screenshots of the Maya Shelf tools and the Arnold based **DomemasterStereo**, **DomemasterWxH**, and **LatLongStereo** shader GUIs for Maya.
+
+### Maya Shelf ###
+![Maya Shelf Icons](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/arnold-domemaster3d-shelf.png)
+
+
+### DomemasterStereo Shader ###
+![DomemasterStereo shader for Maya](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/domemasterstereo_attributes.png)
+
+### DomemasterWxH Shader ###
+![DomemasterWxH shader for Maya](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/domemasterwxh_attributes.png)
+
+### LatLongStereo Shader ###
+![LatLongStereo shader for Maya](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/latlongstereo_attributes.png)
+
 
 ## Maya Shader Installation ##
 
@@ -247,6 +267,7 @@ If you run Arnold's Kick utility with the info flag you can see the DomemasterSt
       FLOAT         exposure                          0
       STRING        name   
 
+![Rendering using Arnold Kick](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/arnold_kick_sample_mac_render.png)
 
 Assuming Arnold's kick tool is in your system PATH variable, you can check if the shader is installed correctly and read the default parameters using the following parameters:
 
@@ -366,6 +387,18 @@ Use the linux makefile to compile a new DomemasterStereo.so shader:
 - Daniel Ott created the original 2D `domeAFL_FOV`, and `domeAFL_WxH` lens shaders for mental ray.
 
 ## Version History ##
+
+### Version 1.7 - 2015-05-07 ###
+
+Updated the Maya shelf tools to add a new Automagic LatLong Stereo option
+
+Updated the python script that creates the Arnold LatLongStereo and DomeStereo cameras. The stereo rig manager defaultRig value is now switched automatically when a LatLongStereo or DomeStereo camera is created. This fixes an alignment issue that happened when the wrong stereo camera defaultRig was active when creating a new camera in Arnold.
+
+Updated the dome grid shape to use a full sphere as the default FOV value for the wireframe mesh geometry. This improves the rendering experience when a latlong shader is used.
+
+### Version 1.6.2 - 2015-04-08 ###
+
+Added the initial Cinema4D C4DtoA "res" support files for the lens shaders.
 
 ### Version 1.6.1 - 2015-02-23 ###
 
