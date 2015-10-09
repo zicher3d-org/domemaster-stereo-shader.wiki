@@ -7,7 +7,7 @@ To make it easier to review Maxwell Render based panoramic 360 &deg; images, [An
 Currently 9 of the most popular media player tools are supported in PanoView. You can read the script's source code for installation details and on what changes can be made to the tool's configuration.
 
 ## Download the Script ##
-You can download version 1.0 of the PanoView for Maxwell Render script here:
+You can download version 1.0.1 of the PanoView for Maxwell Render script here:
 
 [panoview-for-maxwell-render.zip](http://www.andrewhazelden.com/projects/domemaster3D/maxwell/panoview-for-maxwell-render.zip)
 
@@ -63,6 +63,8 @@ Note that only some of the viewing tools can handle EXR files natively but every
 **Step 5.** If any of the specific viewer tools fail to launch when selected, you may have to check that the executable path variable "viewerPath" is correct for the specific version of the viewer tool that is installed on your hard drive.
 
 ## Extra Notes ##
+
+- The default operating system for PanoView is Windows.  If you are on Mac or Linux, you should change the platform variable from "Windows" to either "Mac", or "Linux" so the correct viewing program is launched.
 
 - Uncomment the media viewing tool you want to use in the `mediaViewerTool()` function by adding or removing the // comment symbols.
 - Quite a few of the viewing tools only support 8-bit per channel formats for panoramas like PNG or JPEG so you won't be able to display an .exr file unless you are using a program like RV that is up for the task.
