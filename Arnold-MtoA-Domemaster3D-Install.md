@@ -9,9 +9,11 @@ This guide covers the Arnold version of the Domemaster Stereo Shader.
 
 ## Known Issues ##
 
-The current version of the Arnold Domemaster3D shaders (as of 2015-02-23) are a development build. At this point in time there is no easy way to create stereoscopic production centric screen space texture maps using Arnold's MtoA and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates.
+The current version of the Arnold Domemaster3D shaders (as of 2015-10-09) are a development build. At this point in time there is no easy way to create stereoscopic production centric screen space texture maps using Arnold's MtoA and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates.
 
-The LatLongStereo shader generally works fine. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute. The LatLongStereo shader should be rendered with a 2:1 aspect ratio to avoid vertically over-rendering the scene's FOV angle.
+The LatLongStereo shader generally works fine. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute. 
+
+The LatLongStereo shader should be rendered with a 2:1 aspect ratio to avoid vertically over-rendering the scene's FOV angle.
 
 At this point, the DomemasterStereo shader will render a stereo fulldome image but you will notice something that looks like a small "swirly region" in the zenith part of the fulldome frame. This is due to a lack of a screen space turn map texture. 
 
@@ -19,13 +21,17 @@ At this point, the DomemasterStereo shader will render a stereo fulldome image b
 
 ### Windows 64-bit ###
 
-**Step 1.**
-Download the [Visual Studio 2012 (VC++ 11.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=30679).
+**Step 1.** Download and install the [Visual Studio 2012 (VC++ 11.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=30679).
 
+**Step 2.** Download and install the file "Domemaster3D v1.9 for Maya + 3DS Max on Windows 64-bit" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
 
-**Step 2.**
-Copy the .dll and .mtd files to the Arnold shaders directory:
-`C:\solidangle\mtoadeploy\<Version>\shaders\`
+**Step 3.** Open up the new Domemaster3D folder:
+
+`C:\Program Files\Domemaster3D\arnold\mtoa\`
+
+Then copy the .dll and .mtd files from to the Domemaster3D mtoa "Shaders" folder to the Arnold shaders directory:
+
+`C:\solidangle\mtoa\<Version>\shaders\`
 
 Maya Shader Files:
 
@@ -36,36 +42,53 @@ Maya Shader Files:
     LatLongStereo.dll
     LatLongStereo.mtd
 
-**Step 3.**
-Copy the Maya AE template files to the Arnold AE folder:  
+**Step 4.** Copy the Maya module file "ArnoldDomemaster3D.mod" from the Domemaster3D "modules" folder to:
 
-`C:\solidangle\mtoadeploy\<Version>\scripts\mtoa\ui\ae`
+(Single User Modules Install)
 
-Note: The Maya AE Template path can be found using the following environment variable:  
+`C:\Users\<User Account>\Documents\maya\<Maya Version>\modules\`
 
-`%MTOA_TEMPLATES_PATH%` or `%MTOA_PATH%\scripts\mtoa\ui\ae\`
+If the modules folder doesn't exist in the destination folder path, then create the modules directory too.
 
-**Step 4.**
-Copy the Maya scripts from `Arnold-DomemasterStereo-src\install\maya\scripts` to your user account's Maya scripts folder.
+or
 
-**Step 5.**
-Copy the Maya shelf file from `Arnold-DomemasterStereo-src\install\maya\shelves` to your user account's Maya shelves folder.
+(System Wide Modules Install)
+
+`C:\Program Files\Common Files\Autodesk Shared\Modules\Maya\<Maya Version>\`
+
+**Step 5.** Copy the Maya shelf file from the Domemaster3D MtoA "common\shelves" folder to your user account's Maya shelves folder.
+
+`C:\Users\<User Account>\Documents\maya\<Maya Version>\prefs\shelves`
 
 **Step 6.**
-Copy the Maya icons from the `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
-
-**Step 7.**
 Edit your Windows Environment variables using the System Control Panel to include Arnold's env vars and path:  
 
-    PATH="C:\solidangle\mtoadeploy\2014\bin\"
-    ARNOLD_PLUGIN_PATH="C:\solidangle\mtoadeploy\2014\shaders"
-    MAYA_RENDER_DESC_PATH="C:\solidangle\mtoadeploy\2014\"
+    PATH=C:\solidangle\mtoadeploy\2016\bin\
+    ARNOLD_PLUGIN_PATH=C:\solidangle\mtoadeploy\2016\shaders
+    MAYA_RENDER_DESC_PATH=C:\solidangle\mtoadeploy\2016\
+    solidangle_LICENSE=5053@<Write Your RLM Server Address Here>
 
+**Step 6.** (Optional) Expand the Domemaster3D Maya / MtoA examples project that is located here:
+
+`C:\Program Files\Domemaster3D\arnold\scenes\MtoA_LatLong_Sample_Project.zip `
+
+and copy it to your Maya projects folder here:
+
+`C:\Users\<User Account>\Documents\maya\projects\`
 
 ### Mac 64-bit ###
 
-**Step 1.**
-Copy the .dylib and .mtd files to the Arnold shaders directory:
+**Step 1.** Download and install the file "Domemaster3D for Maya on Mac OS X" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
+
+**Step 2.** Open up the new Domemaster3D folder:
+`/Applications/Domemaster3D/arnold/mtoa/`
+
+Then copy the .dylib and .mtd files from to the Domemaster3D mtoa "Shaders" folder to the Arnold shaders directory:
+
+`/Applications/solidangle/mtoa/<Version>/shaders/`
+
+or
+
 `~/solidangle/mtoa/<Version>/shaders/`
 
 Maya Shader Files:
@@ -77,35 +100,49 @@ Maya Shader Files:
     LatLongStereo.dylib
     LatLongStereo.mtd
 
-**Step 2.**
-Copy the Maya AE template files to the Arnold AE folder:  
+**Step 3.** Copy the Maya module file "ArnoldDomemaster3D.mod" from the Domemaster3D mtoa "common/modules" folder to:
 
-`~/solidangle/mtoa/<Version>/scripts/mtoa/ui/ae/`
+(Single User Modules Install)
 
-Note: The Maya AE Template path can be found using the following environment variable:
-`$(MTOA_TEMPLATES_PATH)` or `$(MTOA_PATH)/scripts/mtoa/ui/ae/`
+`/Users/<User Account>/Library/Preferences/Autodesk/maya/<Maya Version>/modules/`
 
-**Step 3.**
-Copy the Maya scripts from `Arnold-DomemasterStereo-src\install\maya\scripts` to your user account's Maya scripts folder.
+or
 
-**Step 4.**
-Copy the Maya shelf file from `Arnold-DomemasterStereo-src\install\maya\shelves` to your user account's Maya shelves folder.
+(System Wide Modules Install)
 
-**Step 5.**
-Copy the Maya icons from the `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
+`/Users/Shared/Autodesk/modules/maya/<Maya Version>/`
 
-**Step 6.**
-Edit your `.bash_profile` to include Arnold's env vars and path:
+If the modules folder doesn't exist in the destination folder path, then create the modules directory too.
+
+**Step 4.** Copy the Maya shelf file from the Domemaster3D mtoa "common/shelves" folder to your user account's Maya shelves folder.
+
+`/Users/<User Account>/Library/Preferences/Autodesk/maya/<Maya Version>/prefs/shelves`
+
+**Step 5.** (Optional) Edit your `.bash_profile` to include Arnold's env vars and path:
 
     # Arnold Settings
-    export PATH="$PATH:$HOME/solidangle/mtoa/2014/bin/"
-    export ARNOLD_PLUGIN_PATH="$HOME/solidangle/mtoa/2014/shaders"
-    export MAYA_RENDER_DESC_PATH="$HOME/solidangle/mtoa/2014/"
+    export PATH="$PATH:/Applications/solidangle/mtoa/2016/bin/"
+    export ARNOLD_PLUGIN_PATH="/Applications/solidangle/mtoa/2016/shaders"
+    export MAYA_RENDER_DESC_PATH="/Applications/solidangle/mtoa/2016/"
+    export solidangle_LICENSE=5053@<Write Your RLM Server Address Here>
+
+**Step 6.** (Optional) Expand the Domemaster3D Maya / MtoA examples project that is located here:
+
+`/Applications/Domemaster3D/arnold/scenes/MtoA_LatLong_Sample_Project.zip `
+
+and copy it to your Maya projects folder here:
+
+`~/Documents/maya/projects/`
 
 ### Linux 64-bit ###
 
-**Step 1.**
-Copy the .so and .mtd files to the Arnold shaders directory:
+**Step 1.** Download and install the file "Domemaster3D Manual Install for Maya + 3DS Max + Mental Ray Standalone 64-bit on Windows, Mac, Linux" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
+
+**Step 2.** Open up the new Domemaster3D folder:
+
+`/opt/Domemaster3D/arnold/mtoa/`
+
+Copy the .so and .mtd files from to the Domemaster3D mtoa "Shaders" folder to the Arnold shaders directory:
 
 `/opt/solidangle/mtoa/<Version>/shaders/`
 
@@ -118,31 +155,33 @@ Maya Shader Files:
     LatLongStereo.so
     LatLongStereo.mtd
 
-**Step 2.**
-Copy the Maya AE template files to the Arnold AE folder:  
+**Step 3.** Copy the Maya module file "ArnoldDomemaster3D.mod" from the Domemaster3D "modules" folder to:
 
-`/opt/solidangle/mtoa/<Version>/scripts/mtoa/ui/ae/`
+(Single User Modules Install)
 
-Note: The Maya AE Template path can be found using the following environment variable:
-`$(MTOA_TEMPLATES_PATH)` or `$(MTOA_PATH)/scripts/mtoa/ui/ae/`
+`~/maya/<Maya Version>/modules/`
 
-**Step 3.**
-Copy the Maya scripts from `Arnold-DomemasterStereo-src\install\maya\scripts` to your user account's Maya scripts folder.
+If the modules folder doesn't exist in the destination folder path, then create the modules directory too.
 
-**Step 4.**
-Copy the Maya shelf file from `Arnold-DomemasterStereo-src\install\maya\shelves` to your user account's Maya shelves folder.
+**Step 4.** Copy the Maya shelf file from the Domemaster3D MtoA "common\shelves" folder to your user account's Maya shelves folder.
 
-**Step 5.**
-Copy the Maya icons from the `Arnold-DomemasterStereo-src\install\maya\icons` folder to your user account's Maya icons folder.
+`~/maya/<Maya Version>/prefs/shelves/`
 
-**Step 6.**
-Edit your .bash_profile to include Arnold's env vars and path:
+**Step 6.** Edit your .bash_profile to include Arnold's env vars and path:
 
     # Arnold Settings
-    export PATH="$PATH:/opt/solidangle/mtoa/2014/bin/"
-    export ARNOLD_PLUGIN_PATH="/opt/solidangle/mtoa/2014/shaders"
-    export MAYA_RENDER_DESC_PATH="/opt/solidangle/mtoa/2014/"
+    export PATH="$PATH:/opt/solidangle/mtoa/2016/bin/"
+    export ARNOLD_PLUGIN_PATH="/opt/solidangle/mtoa/2016/shaders"
+    export MAYA_RENDER_DESC_PATH="/opt/solidangle/mtoa/2016/"
+    export solidangle_LICENSE="5053@<Write Your RLM Server Address Here>"
 
+**Step 7.** (Optional) Expand the Domemaster3D Maya / MtoA examples project that is located here:
+
+`/opt/Domemaster3D/arnold/scenes/MtoA_LatLong_Sample_Project.zip `
+
+and copy it to your Maya projects folder here:
+
+`~/maya/projects/`
 
 ## Verify the Shader Loaded in Arnold ##
 
@@ -280,7 +319,7 @@ Run the "windows64_setup.bat" script using a new command prompt window to setup 
 `windows64_setup.bat`
 
 **Step 4.**
-Compile the source code using "windows64_compile.bat" bat script in the same command prompt window used step 3:
+Compile the source code using `windows64_compile.bat` bat script in the same command prompt window used step 3:
 `windows64_compile.bat`
 
 ### Mac OS X 64-bit ###
@@ -292,7 +331,7 @@ Install Xcode, Arnold, and MtoA.
 Open a new terminal window and cd into the source code folder.
 
 **Step 3.**
-Edit the Makefile.osx file and change the "MAYA_VERSION" variable to match your current Maya release, and update the "MTOA_API_VERSION" variable to match your current Arnold release number. You might want to edit the "macosx_version_min" option if you are compiling the shader exclusively for systems running Mac OS X Mavericks 10.9 or newer.
+Edit the Makefile.osx file and change the `MAYA_VERSION` variable to match your current Maya release, and update the `MTOA_API_VERSION` variable to match your current Arnold release number. You might want to edit the `macosx_version_min` option if you are compiling the shader exclusively for systems running Mac OS X Mavericks 10.9 or newer.
 
 **Step 4.**
 Use the Mac OS X makefile to compile a new DomemasterStereo.dylib shader:
@@ -313,7 +352,7 @@ Install G++, Arnold, and MtoA.
 Open a new terminal window and cd into the source code folder.
 
 **Step 3.**
-Edit the Makefile and change the "MAYA_VERSION" variable to match your current Maya release, and update the "MTOA_API_VERSION" variable to match your current Arnold release number.
+Edit the Makefile and change the `MAYA_VERSION` variable to match your current Maya release, and update the `MTOA_API_VERSION` variable to match your current Arnold release number.
 
 **Step 4.**
 Use the linux makefile to compile a new DomemasterStereo.so shader:
