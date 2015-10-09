@@ -58,7 +58,7 @@ or
 
 **Step 5.** Copy the Maya shelf file from the Domemaster3D MtoA "common\shelves" folder to your user account's Maya shelves folder.
 
-`C:\Users\<User Account>\Documents\maya\<Maya Version>\prefs\shelves`
+`C:\Users\<User Account>\Documents\maya\<Maya Version>\prefs\shelves\`
 
 **Step 6.**
 Edit your Windows Environment variables using the System Control Panel to include Arnold's env vars and path:  
@@ -116,7 +116,7 @@ If the modules folder doesn't exist in the destination folder path, then create 
 
 **Step 4.** Copy the Maya shelf file from the Domemaster3D mtoa "common/shelves" folder to your user account's Maya shelves folder.
 
-`/Users/<User Account>/Library/Preferences/Autodesk/maya/<Maya Version>/prefs/shelves`
+`/Users/<User Account>/Library/Preferences/Autodesk/maya/<Maya Version>/prefs/shelves/`
 
 **Step 5.** (Optional) Edit your `.bash_profile` to include Arnold's env vars and path:
 
