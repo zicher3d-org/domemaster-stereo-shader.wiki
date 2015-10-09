@@ -60,6 +60,8 @@ Note that only some of the viewing tools can handle EXR files natively but every
 
 ![Run the Script](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/maxwell-render-run-the-script.png)
 
+**Step 5.** If any of the specific viewer tools fail to launch when selected, you may have to check that the executable path variable "viewerPath" is correct for the specific version of the viewer tool that is installed on your hard drive.
+
 ## Extra Notes ##
 
 - Uncomment the media viewing tool you want to use in the `mediaViewerTool()` function by adding or removing the // comment symbols.
