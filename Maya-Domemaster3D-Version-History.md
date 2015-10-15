@@ -2,6 +2,16 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.9.1 - October 15, 2015 ##
+
+### Maya ###
+
+  Added the ability to use a `DOMEMASTER3D_MAYA_REALTIME_FOV` environment variable through your operating system, the Maya.env file, or a Maya module file to set the realtime OpenGL "persp" viewport focal length value for `domeAFL_FOV`, `domeAFL_FOV_Stereo`, `latlong_lens`, and `LatLong_Stereo` camera rigs.
+
+Typical values would be 4 (mm) for a wide angle 160 degree FOV in the OpenGL persp viewport, or 18 (mm) for a regular 90 degree view. In a Maya.env file you would change this environment variable by un-commenting/adding the line like this. (4 in this example means a 4mm lens in Maya):
+
+`DOMEMASTER3D_MAYA_REALTIME_FOV=4`
+
 ## Version 1.9 - September 23, 2015 ##
 
 ### Arnold ###
