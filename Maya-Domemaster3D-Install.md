@@ -89,21 +89,21 @@ As an example, here is the contents of the Domemaster3D Maya.env file that is in
     // ---------------------------------------------------------------------
     // Domemaster3D Custom Environment Vars Windows
     // for Maya 2016
-    // 2015-04-17
+    // 2015-10-15 06.09 pm
     // ---------------------------------------------------------------------
     DOMEMASTER3D_MAYA_TARGET=2016
-
-    //Domemaster3D Install directory
+    
+    // Domemaster3D Install directory
     DOMEMASTER3D_DIR=C:\Program Files\Domemaster3D
     //DOMEMASTER3D_DIR=%USERPROFILE%\Documents\Domemaster3D
 
-    //Domemaster3D Maya Supporting Files Path
+    // Domemaster3D Maya Supporting Files Path
     DOMEMASTER3D_MAYA_DIR=%DOMEMASTER3D_DIR%\maya
     DOMEMASTER3D_SOURCEIMAGES_DIR=%DOMEMASTER3D_DIR%\sourceimages
 
     MAYA_SHELF_PATH=%DOMEMASTER3D_MAYA_DIR%\%DOMEMASTER3D_MAYA_TARGET%\shelves
     MAYA_SCRIPT_PATH=%DOMEMASTER3D_MAYA_DIR%\common\scripts;%DOMEMASTER3D_MAYA_DIR%\%DOMEMASTER3D_MAYA_TARGET%\scripts
-    XBMLANGPATH =%DOMEMASTER3D_MAYA_DIR%\common\icons
+    XBMLANGPATH=%DOMEMASTER3D_MAYA_DIR%\common\icons
     MAYA_PRESET_PATH=%DOMEMASTER3D_MAYA_DIR%\common\presets
     PYTHONPATH=%MAYA_SCRIPT_PATH%
 
@@ -111,8 +111,10 @@ As an example, here is the contents of the Domemaster3D Maya.env file that is in
     MI_CUSTOM_SHADER_PATH=%DOMEMASTER3D_MAYA_DIR%\shaders\include
     MI_LIBRARY_PATH=%DOMEMASTER3D_MAYA_DIR%\shaders
 
-    // ---------------------------------------------------------------------
-    
+    // Override the default Domemaster3D realtime OpenGL viewport FOV value
+    // Note: 4 mm focal length = 160 degree FOV / 18 mm focal length = 90 degree FOV
+    //DOMEMASTER3D_MAYA_REALTIME_FOV=4
+
 If you accidentally delete the Maya.env file there is a backup copy stored in the Domemaster3D folder.
 
 On Windows the backup Maya.env files are located in:  
@@ -131,6 +133,14 @@ The backup Maya.env files are named:
 - Maya.env.win
 - Maya.env.osx
 - Maya.env.linux 
+
+## Customizing the Maya OpenGL Realtime Viewport FOV ##
+
+You can override the default 90 degree Maya viewport field of view setting by editing your Maya.env file and un-commenting the last `//DOMEMASTER3D_MAYA_REALTIME_FOV=4` command at the end of the file by removing the two // characters. 
+
+This `DOMEMASTER3D_MAYA_REALTIME_FOV` environment variable allows you to change the Domemaster3D cameras default focal length (in mm units) that is visible in the "persp" viewport window in Maya. This control only effects the realtime Maya viewport and is a separate setting from adjusting the FOV value in the lens shader itself that is used at render time.
+
+If you don't want to use a Maya.env file to set this option, you can also add that environment variable to the Maya module file, or to your operating systems environment variables.
 
 ## Moving the Installation Directory ##
 
