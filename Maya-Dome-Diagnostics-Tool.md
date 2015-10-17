@@ -118,6 +118,7 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 - Domemaster3D Environment Variables  
 	- `DOMEMASTER3D_MAYA_DIR`  
 	- `DOMEMASTER3D_MAYA_TARGET`  
+	- `DOMEMASTER3D_MAYA_REALTIME_FOV`  
 - OS Environment Variables  
 	- PATH
 	- TEMP
