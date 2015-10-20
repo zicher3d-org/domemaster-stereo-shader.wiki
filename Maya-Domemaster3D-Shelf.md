@@ -184,10 +184,8 @@ The **Version Info** tool shows the current version number for the Domemaster St
 
 The same tools that are in the Domemaster3D shelf are also accessible as menu items. To access the Domemaster3D Menu you need to be in the Rendering Menu Set.
 
-![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.8.3-menus-maya-2016.png)
+![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.9.1-menus.png)
 
 If you want to add the Domemaster3D menu items to your own custom shelves, it is possible to use the "Control + Shift + Menu Item Click" technique. The selected menu item will then appear in the current shelf tab and have the correct icon applied for the specific tool.
-
-Maya 2015 users will notice the Domemaster3D Menu has implemented the new `menuItem -dividerLabel` grouping system to categorize the menu items for clarity.
 
 Maya 2016 users will notice the new menu icons next to each menu item.
