@@ -11,6 +11,10 @@ You can download version 1.0.1 of the PanoView for Maxwell Render script here:
 
 [panoview-for-maxwell-render.zip](http://www.andrewhazelden.com/projects/domemaster3D/maxwell/panoview-for-maxwell-render.zip)
 
+## PanoView Demo Video ##
+
+You can view a [short demo video](https://www.youtube.com/watch?v=m83kwBiqqHY) of the PanoView script on Youtube.
+
 ## Known Issues ##
 
 Note that only some of the viewing tools can handle EXR files natively but every panoramic 360 degree viewer tool can show a PNG or JPEG image.
@@ -70,4 +74,3 @@ Note that only some of the viewing tools can handle EXR files natively but every
 - Quite a few of the viewing tools only support 8-bit per channel formats for panoramas like PNG or JPEG so you won't be able to display an .exr file unless you are using a program like RV that is up for the task.
 - This script can be launched with the `-postscript:[script path]` argument to run after a rendering finishes
 - You can optionally remove the MXI file after opening the image output in the panoramic media viewing tool using the line `removeMXIFile()`.
-- The script works only in Windows but can be easily ported to other systems by changing the executable path to a Linux or Mac executable file path for the viewing tool.
