@@ -33,7 +33,7 @@ The Domemaster3D v1.8 release for Windows has been compiled with Visual Studio 2
 [http://www.microsoft.com/en-us/download/details.aspx?id=30679](http://www.microsoft.com/en-us/download/details.aspx?id=30679)
 
 ## Mac OS X Compatibility ##
-The minimum Mac OS X version required to run the compiled versions of the Domemaster3D mental ray shaders is now Mac OS X 10.8 due to the version of Xcode used to compile the current .dylib library files. 
+The minimum Mac OS X version required to run the compiled versions of the Domemaster3D mental ray shaders is now Mac OS X 10.9 due to the version of Xcode used to compile the current .dylib library files. 
 
 If you need support for older versions of Mac OS X, you can [compile the shaders locally on a legacy Mac OS X system using the included Makefiles](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Shader-Compiling#compiling-a-mac-os-x-build) and the shaders will run on systems as old as Mac OS X 10.6.
 
@@ -43,10 +43,9 @@ The Domemaster3D installer software was created with the assistance of [Bitrock 
 
 ![Bitrock InstallBuilder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bitrock_installer.png)
 
+## Mac OS X 10.9, 10.10, and 10.11 Tip ##
 
-## Mac OS X 10.8, 10.9, and 10.10 Tip ##
-
-If you are running Mac OS X 10.8, 10.9, and 10.10 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run.
+If you are running Mac OS X 10.9, 10.10, or 10.11 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run.
 
 This will allow the unsigned Domemaster3D installer to create the `/Applications/Domemaster3D` resource folder.
 
