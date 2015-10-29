@@ -3,7 +3,7 @@
 # Table of Contents #
 
 -  [Maya Installation Instructions](#maya-installation-instructions)
-   *  [Mac OS X 10.8 and 10.9 Tip](#mac-os-x-108-and-109-tip)
+   *  [Mac OS X Tip](#mac-os-x-tip)
    *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Environment File](#maya-environment-file)
    *  [Moving the Installation Directory](#moving-the-installation-directory)
@@ -43,7 +43,7 @@ The Domemaster3D installer software was created with the assistance of [Bitrock 
 
 ![Bitrock InstallBuilder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bitrock_installer.png)
 
-## Mac OS X 10.9, 10.10, and 10.11 Tip ##
+## Mac OS X Tip ##
 
 If you are running Mac OS X 10.9, 10.10, or 10.11 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run.
 
