@@ -136,6 +136,8 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 - [Connecting multiple mental ray lens shaders in Maya](http://www.andrewhazelden.com/blog/2012/06/connecting-multiple-mental-ray-lens-shaders-in-maya/)
 - [Creating Mental Ray Screen-Space Image Overlays in Maya](http://www.andrewhazelden.com/blog/2012/12/creating-mental-ray-screen-space-image-overlays-in-maya/)
 - [How to Port an Arnold Lens Shader UI from Maya to Cinema4D](http://www.andrewhazelden.com/blog/2015/08/how-to-port-an-arnold-lens-shader-ui-from-maya-to-cinema4d/)
+- [Panoramic Tracking and Scene Integration ](http://www.andrewhazelden.com/blog/2015/10/panoramic-tracking-and-scene-integration/)
+- [Preparing Immersive Video for Youtube 360 and Facebook 360](http://www.andrewhazelden.com/blog/2015/10/preparing-immersive-video-for-youtube-360-and-facebook-360/)
 
 ### Toshiyuki Takahei - Orihalcon Technologies ###
 
