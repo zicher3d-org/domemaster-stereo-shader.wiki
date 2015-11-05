@@ -30,7 +30,7 @@ At this point, the DomemasterStereo shader will render a stereo fulldome image b
 
 **Step 3.** Open up the new Domemaster3D folder:
 
-`C:\Program Files\Domemaster3D\arnold\c4dtoa\`
+`C:\Program Files\Domemaster3D\arnold\c4dtoa\shaders\`
 
 Then copy the .dll and .mtd files from to the Domemaster3D C4DtoA **shaders** folder to the Arnold C4DtoA plugin's shaders directory:
 
@@ -47,7 +47,7 @@ Maya Shader Files:
 
 **Step 4.** Open up the Domemaster3D Resource folder :
 
-`C:\Program Files\Domemaster3D\arnold\c4dtoa\res`
+`C:\Program Files\Domemaster3D\arnold\c4dtoa\res\`
 
 Copy the Domemaster3D Cinema4D UI **res** resource files into the Arnold C4DtoA resource folder:
 
@@ -57,7 +57,7 @@ Copy the Domemaster3D Cinema4D UI **res** resource files into the Arnold C4DtoA 
 
 **Step 6.** The Domemaster3D for Cinema4D + C4DtoA example scene files are located at:
 
-`C:\Program Files\Domemaster3D\arnold\scenes\C4DtoA Sample Project`
+`C:\Program Files\Domemaster3D\arnold\scenes\C4DtoA Sample Project\`
 
 ### Mac OS X ###
 
@@ -82,7 +82,7 @@ Maya Shader Files:
 
 **Step 3.** Open up the Domemaster3D Resource folder :
 
-`/Application/Domemaster3D/arnold/c4dtoa/res`
+`/Application/Domemaster3D/arnold/c4dtoa/res/`
 
 Copy the Domemaster3D Cinema4D UI **res** resource files into the Arnold C4DtoA resource folder:
 
