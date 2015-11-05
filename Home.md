@@ -65,9 +65,10 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 
 ## Arnold Wiki Pages ##
 
--  [Arnold MtoA Domemaster3D Install](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Arnold-MtoA-Domemaster3D-Install)
--  [Arnold MtoA DomemasterStereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Arnold-MtoA-DomemasterStereo)
--  [Arnold MtoA LatLongStereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Arnold-MtoA-LatLongStereo)
+-  [Arnold C4DtoA (Cinema4D) Domemaster3D Install](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Arnold-C4DtoA-Domemaster3D-Install)
+-  [Arnold MtoA (Maya) Domemaster3D Install](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Arnold-MtoA-Domemaster3D-Install)
+-  [Arnold MtoA (Maya) DomemasterStereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Arnold-MtoA-DomemasterStereo)
+-  [Arnold MtoA (Maya) LatLongStereo](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Arnold-MtoA-LatLongStereo)
 
 ## Maxwell Wiki Pages ##
 
