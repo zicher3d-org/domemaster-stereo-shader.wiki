@@ -2,7 +2,7 @@
 
 ## Overview ##
 
-Domemaster3D is a set of fulldome stereo and latlong stereo production lens shaders for Maya/3DS Max/Softimage/Houdini/Cinema4D/Mental Ray/Vray/Arnold/Maxwell Render. 
+Domemaster3D is a set of fulldome stereo and latlong stereo production lens shaders for Maya/3DS Max/Softimage/Houdini (Arnold)/Cinema4D (Arnold)/Mental Ray/Vray/Arnold/Maxwell Render.
 
 This guide covers the Cinema4D + [Arnold C4DtoA plugin renderer](https://www.solidangle.com/arnold/arnold-for-cinema-4d/) version of the Domemaster Stereo Shaders.
 
