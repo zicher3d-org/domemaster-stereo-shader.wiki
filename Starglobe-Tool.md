@@ -3,6 +3,7 @@
 - [3DS Max Starglobe](#3ds-max-starglobe)
 - [Softimage Starglobe](#softimage-starglobe)
 - [Maya Starglobe](#maya-starglobe)
+  - [Maya 2016 Color Management](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Starglobe-Tool#starglobe--maya-2016-color-management)
 
 # Introduction #
 
