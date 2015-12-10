@@ -164,7 +164,7 @@ If you run the plgparams with the shader name listed you can see the individual 
 	  head_tilt_map: float = 0.5, Head Tilt map
 	  flip_x: bool = false, Flip X
 	  flip_y: bool = false, Flip Y
-    neck_offset: float = 0, Neck Offset
+	  neck_offset: float = 0, Neck Offset
 
 #### <a name="plgparamsexe-latlongstereo"></a>plgparams.exe LatLongStereo ####
 
@@ -179,8 +179,8 @@ If you run the plgparams with the shader name listed you can see the individual 
 	  head_tilt_map: float = 0.5, Head Tilt map
 	  flip_x: bool = false, Flip X
 	  flip_y: bool = false, Flip Y
-    neck_offset: float = 0, Neck Offset
-    zenith_fov: float = 0, Hemi-equirectangular
+	  neck_offset: float = 0, Neck Offset
+	  zenith_fov: float = 0, Hemi-equirectangular
 
     
 **Note:** If you receive the following error message it means you have tried to load a Vray 2.5 shader in Vray 3.0:  
