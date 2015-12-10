@@ -1,6 +1,7 @@
 # Table of Contents #
 
 - [3D Studio Max Installation Instructions](#3d-studio-max-installation-instructions)
+   *  [Visual Studio Redistributable Package](#visual-studio-redistributable-package)
 - [Using the Shaders in 3DS Max](#using-the-shaders-in-3ds-max)
 - [Domemaster Stereo Shader Controls](#domemaster-stereo-shader-controls)
 - [Manual Install for 3DS Max 2009 to 2015 x64](#manual-install-for-3ds-max-2009-to-2015-x64)
@@ -27,6 +28,10 @@ The folder is located at:
 A copy of the Domemaster3D mental ray shader lib & include files are stored in the following folder so you have the option to manually install them on 3DS Max based render nodes:  
 
 `C:\Program Files\Domemaster3D\max\shaders`
+
+## Visual Studio Redistributable Package##
+
+The Domemaster3D release for Windows has been compiled with Visual Studio 2012. If your system doesn't have the [Visual Studio 2012 (VC++ 11.0) x64 Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=30679) installed you can download it. If you have trouble loading the lens shader .dll files in 3DS Max this is usually the cause of the problem.
 
 ## Installer Software ##
 
