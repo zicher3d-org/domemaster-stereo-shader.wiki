@@ -136,7 +136,7 @@ The backup Maya.env files are named:
 - Maya.env.osx
 - Maya.env.linux 
 
-##  Maya Module Approach ## 
+##  Maya Module Approach ##
 
 If you don't want to use the "classical" Maya.env file approach to set up Domemaster3D in Maya, you can alternately choose to manually set up Domemaster3D using the new Maya Module approach to load the Domemaster3D lens shaders in Maya which has significant benefits on shared use computers and on render nodes.
 
