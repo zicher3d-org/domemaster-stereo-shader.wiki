@@ -6,6 +6,7 @@
    *  [Mac OS X Tip](#mac-os-x-tip)
    *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Environment File](#maya-environment-file)
+   *  [Maya Module Approach](maya-module-approach)
    *  [Customizing the Maya OpenGL Realtime Viewport FOV](#customizing-the-maya-opengl-realtime-viewport-fov
 )
    *  [Moving the Installation Directory](#moving-the-installation-directory)
@@ -134,6 +135,18 @@ The backup Maya.env files are named:
 - Maya.env.win
 - Maya.env.osx
 - Maya.env.linux 
+
+##  Maya Module Approach ## 
+
+If you don't want to use the "classical" Maya.env file approach to set up Domemaster3D in Maya, you can alternately choose to manually set up Domemaster3D using the new Maya Module approach to load the Domemaster3D lens shaders in Maya which has significant benefits on shared use computers and on render nodes.
+
+If you are using Maya 2013-2016 you have the option of using the Domemaster3D.mod Maya module file for setting up the Domemaster3D shader in Maya. This approach works well in multi-user environments like media labs.
+
+Copy the Domemaster3D.mod Maya module file from `C:\Program Files\Domemaster3D\maya\modules\Domemaster3D.mod` to your user account's Maya modules folder:
+
+`C:\Users\<Your User Account>\Documents\Maya\<Maya Version Number>\modules\`
+
+Note: If the modules folder doesn't exist yet, you should create it.
 
 ## Customizing the Maya OpenGL Realtime Viewport FOV ##
 
