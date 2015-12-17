@@ -6,7 +6,7 @@
    *  [Mac OS X Tip](#mac-os-x-tip)
    *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Environment File](#maya-environment-file)
-   *  [Maya Module Approach](maya-module-approach)
+   *  [Maya Module Approach](#maya-module-approach)
    *  [Customizing the Maya OpenGL Realtime Viewport FOV](#customizing-the-maya-opengl-realtime-viewport-fov
 )
    *  [Moving the Installation Directory](#moving-the-installation-directory)
