@@ -142,13 +142,13 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- `ENABLE_DEFAULT_VIEWPORT_CAMERA_SETS`  
 	- `SUBSTANCES_LOCATION`  
 	- `WINEDITOR`  
-	- `XPC_SERVICE_NAME
-	- Loaded Maya Plugins
-	- Image Formats 
+	- `XPC_SERVICE_NAME`  
+	- Loaded Maya Plugins  
+	- Image Formats  
 - Bifrost Environment Variables  
 	- `BIFROST_ECHO_GEOSHADER`  
-	- `BIFROST_ENABLE_GRAPH_EDITING` 
-        - `BIFROST_LOCATION`
+	- `BIFROST_ENABLE_GRAPH_EDITING`  
+	- `BIFROST_LOCATION`  
 - QT Support Environment Variables  
 	- `QT_MAC_NO_NATIVE_MENUBAR`
 	- `QT_HIGHDPI_AWARE`  
@@ -165,7 +165,7 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- `DOMEMASTER3D_MAYA_DIR`  
 	- `DOMEMASTER3D_MAYA_TARGET`  
 	- `DOMEMASTER3D_MAYA_REALTIME_FOV`  
-        - Dome Diagnostics Script Path
+	- Dome Diagnostics Script Path  
 - OS Environment Variables  
 	- PATH
 	- TEMP
