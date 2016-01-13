@@ -19,7 +19,7 @@ The DomeViewer tool creates an immersive fulldome image+movie viewer in Softimag
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/Fulldome_Image_Viewer_With_Grids.png)
 
-The Dome Viewer tool creates an immersive fulldome and panoramic image+movie viewer.
+The Dome Viewer tool creates an immersive fulldome and panoramic image/image sequence/movie viewer.
 
 The viewer supports all image and movie formats that can be opened using the Maya File Texture and Movie Nodes. You can display immersive images, image sequences, and movie files with accelerated RAM playback in the Maya viewport. Tilted fulldome theater screens can be simulated with the "Dome Tilt" attribute.
 
@@ -41,6 +41,7 @@ The following panoramic formats are supported:
 - Horizontal Strip Cube  
 - Mental Ray Horizontal Strip Cube1  
 - Quadsphere (Starglobe)  
+- Gear VR Mono Cube
 
 The dome viewer tool supports the following media formats:
 
@@ -108,6 +109,8 @@ The *Interactive Preview Cache* menu item enables RAM caching for the image sequ
 ## Extra Controls ##
 
 ![Extra Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/extra-controls.png)
+
+The *Connect Alpha Channel* checkbox allows you to load panoramic imagery in the viewport with the transparent information from the alpha channel passed through to the base surface material. The checkbox is disabled by default so you can easily view panoramic renderings that have been rendered with a transparent sky region by mental ray's physical sky and sun or Image Based lighting modes and still see the sky in the DomeViewer tool.
 
 If the 180 degree fulldome mode is enabled you have the option of using the *Bradbury Alignment Grid*. This high resolution grid pattern allows you to precisely work out the placement of fulldome imagery in a calibrated space.
 
