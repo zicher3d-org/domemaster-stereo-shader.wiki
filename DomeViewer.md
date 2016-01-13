@@ -60,7 +60,7 @@ The dome viewer tool supports the following media formats:
 
 This is a screenshot of the DomeViewer GUI. The window is dockable so you can have the window floating or stuck to the left or right side of your Maya user interface.
 
-![DomeViewer Window](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-v1.5.png)
+![DomeViewer Window](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-v1.9.png)
 
 ## Panorama Options ##
 
