@@ -137,7 +137,7 @@ This special screen space mapping is achieved in 3DS Max by opening up the bitma
 
 To get you started there is a collection of pre-made control texture maps for the Domemaster3D shaders in the following folder:  
 
-`C:\Program Files\Domemaster3D\sourceimages`
+`C:\Program Files\Domemaster3D\sourceimages\`
 
 You can also create your own control map images if you want to precisely control the stereoscopic effect across your scene and sculpt the stereo depth in your renderings.
 
