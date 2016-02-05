@@ -37,7 +37,7 @@
 
 ### 2016-01-01 ###
 
-#### Vray for 3DS Max ####
+**Vray for 3DS Max**
 
   Updated the Vray Domemaster Stereo and LatLong Stereo shaders.
   
