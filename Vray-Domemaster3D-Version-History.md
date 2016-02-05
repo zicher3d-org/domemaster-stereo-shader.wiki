@@ -35,6 +35,21 @@
 
 ## <a name="version-history"></a>Version History ##
 
+### 2016-01-01 ###
+
+#### Vray for 3DS Max ####
+
+  Updated the Vray Domemaster Stereo and LatLong Stereo shaders.
+  
+  Added a new automatic pole correction option for controlling the stereo effect that can be used in addition to the separation multiplier map. It uses a Start Angle and End Angle control to fade out the stereo.
+
+  Added a parallel camera option that skips the need to use the parallax distance control.
+
+  Improved Neck Offset for matching against live action rig camera nodal point offsets.
+
+  Added a Hemirect control that lets you lock the top frame edge at the zenith for a cropped FOV in a LatLong frame rendering. This lets you render a vertically cropped 360x90 FOV LatLong image for example and then be able to convert it into a fulldome frame later as the top boundary of the "hemirect" is the zenith pole area.
+
+
 ### 2015-08-10 ###
 
 - Added Vray 3.1 for Maya support.
