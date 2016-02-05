@@ -89,9 +89,9 @@ Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in
 
 Here are two screenshots showing the Vray for 3DS Max beta versions of the Domemaster3D lens shaders.
 
-![Vray for 3DS Max DomemasterStereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_domemaster_stereo.png)
+![Vray for 3DS Max DomemasterStereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_domemaster_stereo_v1.9.2.png)
 
-![Vray for 3DS Max LatLongStereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_latlong_stereo.png)
+![Vray for 3DS Max LatLongStereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_latlong_stereo_v1.9.2.png)
 
 There are two new controls added for the first time in the Vray for 3DS Max lens shaders: 
 
