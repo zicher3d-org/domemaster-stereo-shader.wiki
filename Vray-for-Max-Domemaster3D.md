@@ -4,9 +4,12 @@
 
 *    [Overview](#overview)
 *    [Known Issues](#known-issues)
+*    [Vray for 3DS Max Lens Shaders](#vray-for-3ds-max-lens-shaders)
+    *    [Domemaster Stereo Shader Controls](#domemaster-stereo)
+    *    [LatLong Stereo Shader Controls](#latlong-stereo)
+*    [Screen Space Texture Maps](#screen-space-textures)
 *    [Vray for 3DS Max Shader Installation](#vray-for-3ds-max-shader-installation)
 *    [Vray RT for 3DS Max Shader Installation](#vray-rt-for-3ds-max-shader-installation)
-*    [Vray for 3DS Max Lens Shaders](#vray-for-3ds-max-lens-shaders)
 
 ## <a name="overview"></a>Overview ##
 
@@ -18,9 +21,183 @@ This guide covers the Vray for 3DS Max version of the Domemaster3D Shaders.
 
 The current version of the Vray Domemaster3D shaders (as of 2016-02-05 ) is a development build.
 
+There is a new version of the Vray Domemaster3D shaders that has been compiled for Vray 3.X and it has an updated GUI with new controls like pole correction options and support for parallel stereo rendering.
+
+If you need access to the earlier version of the shaders builds for Vray 3.2 on 3DS Max 2015, Vray 3.0 on 3DS Max 2015 and 3DS Max 2014, and Vray 2.5 for 3DS Max 2015, and Vray 2.4 for 3DS Max 2013 you can find those shaders in the `C:\Program Files\Domemaster3D/vray/install/3dsmax/vray legacy builds\` folder.
+
 More work needs to be done to apply a black overlay to the circular outside area of the domemaster frame. Right now the DomemasterStereo shader will fill the outside circular area in the frame with a solid color based upon the current data at the 0/0/0 X/Y/Z ray angle. Also the shader doesn't apply a circular alpha channel overlay yet.
 
-The first working version of the 3DS Max source code has been added and there are development shader builds for Vray 3.2 on 3DS Max 2016, Vray 3.0 on 3DS Max 2015 and 3DS Max 2014, and Vray 2.5 for 3DS Max 2015, and Vray 2.4 for 3DS Max 2013.
+## <a name="vray-for-3ds-max-lens-shaders"></a>Vray for 3DS Max Lens Shaders ##
+
+### <a name="domemaster-stereo"></a>Domemaster Stereo Shader Controls ###
+
+This is a screenshot of the GUI in latest version of the Domemaster Stereo Shader for Vray:
+
+![Vray for 3DS Max DomemasterStereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_domemaster_stereo_v1.9.2.png)
+
+#### Camera Controls ####
+
+![Camera Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_domemaster_stereo_camera.png)
+
+**Type**: Select the stereo camera view to use for rendering. You can choose between the **Center**/**Left**/**Right** camera views in this options menu. The **Center** option skips 90% of the calculations and gives you a highly optimized standard LatLong image.
+
+**Field of View Angle**: Controls the field of view for the rendered angular fisheye image. A "Domemaster" formatted image has a 180 degree field of view, and a "light probe" style angular fisheye image has a 360 degree field of view.
+
+**Separation**: The initial separation of the left and right cameras.
+
+**Vertical Mode**: Enables the vertical dome mode which automatically adjusts the head turn setting and adds a turn compensation for the upper and lower part of the dome. It's a simplified and optimized version of the Dome Tilt Compensation with a 90 degree tilt angle, but with a different automatic handling of the top and bottom pinch correction. It is faster and easier to use.
+
+#### Separation/Turn/Tilt Controls ####
+
+![Separation/Turn/Tilt Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_domemaster_stereo_sep_turn_tilt_control_maps.png)
+
+**Poles Correction**: This checkbox allows you to enable an automatic zenith and nadir zone stereo falloff effect. This gives achieve another way to achieve the results you would typically need to use a separation map texture for.
+
+**Start Angle**: This defines the beginning point for the "zenith" pole stereo falloff effect.
+
+**End Angle**: This defines the beginning point for the "nadir" pole stereo falloff effect.
+
+When the Poles Correction checkbox is enabled the Start Angle and the End Angle controls allow you to specify the vertical FOV position where the stereo falloff starts to happen. The when the lens shader reaches the zenith and nadir zones the stereo effect is reduced to zero. You can combine the effects of the separation map and the pole correction options if you need more control over the stereo effects in the image.
+
+**Separation Multiplier**: A value between 0-1 that multiples the **Camera Separation**. This attribute is meant to be used with a grayscale texture mapped to the screen space. It's used to control the amount of 3D effect, and eliminate it where desired.
+
+**Turn Multiplier**: A value 0-1 that controls the amount of the head turn. This attribute is meant to be used with a grayscale texture mapped using the screen space. Typical use, keep the head straight while looking at the top of the dome.
+
+**Head Tilt**: A value 0-1 (with 0.5 being the "neutral" value) that tilts the cameras (or head) left/right. This attribute is meant to be used with a grayscale texture mapped using the screen space. 0 means 90 degrees to the left, 1 means 90 degrees to the right.
+
+Important: Maps used for the various multipliers and tilt settings will have to be custom made for the proper dome tilt.
+
+#### Parallax Controls ####
+
+![Parallax Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_parallax.png)
+
+**Parallel Cameras**: This checkbox allow you to choose if you want the lens shader to operate in a converged or parallel stereo rendering mode. When the Parallel Cameras checkbox is disabled you get the typical converged stereo output that was present in previous Domemaster3D releases.
+
+**Parallax Distance**: This is the zero parallax distance for the stereo rendering This is also known as the focus plane. This value is the distance at which the left and right camera's line of sight converges.
+
+#### Dome Controls ####
+
+![Dome Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_domemaster_stereo_dome_tilt.png)
+
+**Forward Tilt**: This control allows you to adjust the Dome forward tilt angle in degrees. This will keep the fulldome camera rig and the viewer's head vertical while the simulated dome is rotated forward. Note that this value is not used unless you enable **Dome Tilt Compensation** checkbox.
+
+**Dome Tilt Compensation**: This option will activate the Forward Tilt option that will shift all the lens shader calculations by the number of degrees specified in **Forward Tilt**.
+
+#### Neck Controls ####
+
+![Neck Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_neck_controls.png)
+
+**Forward Offset**: This control allows you to simulate the "neck offset" effect of a physical 360&deg; panoramic live action camera rig where the lens nodal points are shifted away from the camera origin. Make sure to keep the Forward Offset value lower than the nearest geometry in the scene or the forward offset will cause the camera to be pushed inside of it.
+
+**Force Horizontal**: This control allows you to change how the neck offset simulation is calculated and lock the neck offset to a flat plane.
+
+**Note**: The neck offset feature is primarily used with the LatLong Stereo lens shader. It is available in the Domemaster Stereo shader but the Forward Offset checkbox is unchecked by default.
+
+![Neck Offset](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/neck-offset.png)
+
+#### Image Controls ####
+
+![Image Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_image_controls.png)
+
+**Flip X**: Flips the rendered view horizontally.
+
+**Flip Y**: Flips the rendered view vertically.
+
+
+### <a name="latlong-stereo"></a>LatLong Stereo Shader Controls ###
+
+This is a screenshot of the GUI in latest version of the LatLong Stereo shader for Vray:
+
+![Vray for 3DS Max LatLong Stereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_latlong_stereo_v1.9.2.png)
+
+#### Camera Controls ####
+
+![Camera Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_latlong_stereo_camera.png)
+
+**Type**: Select the stereo camera view to use for rendering. You can choose between the **Center**/**Left**/**Right** camera views in this options menu. The **Center** option skips 90% of the calculations and gives you a highly optimized standard LatLong image.
+
+**Separation**: The initial separation of the left and right cameras.
+
+**Vertical Field of View**: Controls the vertical FOV angle (in degrees) of the rendered Latitude/Longitude image. The default value is 180&deg;.
+
+**Hemirect**: The Hemirect (hemi-equirectangular) checkbox lets you render a partial LatLong image where the top edge of the rendering starts aligned to the zenith pole region. This is useful if you want to render a cropped 360&deg; x 90&deg; LatLong image that could then be converted in a compositing package into a 180&deg; domemaster (angular fisheye) image with no unused/over-rendered areas in the source image.
+
+**Horizontal Field of View**: Controls the horizontal FOV angle (in degrees) of the rendered Latitude/Longitude image. The default value is 360&deg;.
+
+
+**Zenith Mode**: This attribute allows you to adjust the `LatLong Stereo` lens shader to work with either a horizontal orientation (Zenith Mode OFF), or an upwards / vertical orientation (Zenith Mode ON) that lines up with the upright view orientation of the `DomeAFL FOV` / `Domemaster Stereo Shader` shaders.
+
+#### Separation Controls ####
+
+![Separation Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_latlong_stereo_separation.png)
+
+**Poles Correction**: This checkbox allows you to enable an automatic zenith and nadir zone stereo falloff effect. This gives achieve another way to achieve the results you would typically need to use a separation map texture for.
+
+**Start Angle**: This defines the beginning point for the "zenith" pole stereo falloff effect.
+
+**End Angle**: This defines the beginning point for the "nadir" pole stereo falloff effect.
+
+When the Poles Correction checkbox is enabled the Start Angle and the End Angle controls allow you to specify the vertical FOV position where the stereo falloff starts to happen. The when the lens shader reaches the zenith and nadir zones the stereo effect is reduced to zero. You can combine the effects of the separation map and the pole correction options if you need more control over the stereo effects in the image.
+
+**Separation Multiplier**: A value between 0-1 that multiples the **Camera Separation**. This attribute is meant to be used with a grayscale texture mapped to the screen space. It's used to control the amount of 3D effect, and eliminate it where desired.
+
+#### Parallax Controls ####
+
+![Parallax Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_parallax.png)
+
+**Parallel Cameras**: This checkbox allow you to choose if you want the lens shader to operate in a converged or parallel stereo rendering mode. When the Parallel Cameras checkbox is disabled you get the typical converged stereo output that was present in previous Domemaster3D releases.
+
+**Parallax Distance**: This is the zero parallax distance for the stereo rendering This is also known as the focus plane. This value is the distance at which the left and right camera's line of sight converges.
+
+#### Neck Controls ####
+
+![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_neck_controls.png)
+
+**Forward Offset**: This control allows you to simulate the "neck offset" effect of a physical 360&deg; panoramic live action camera rig where the lens nodal points are shifted away from the camera origin. Make sure to keep the Forward Offset value lower than the nearest geometry in the scene or the forward offset will cause the camera to be pushed inside of it.
+
+**Force Horizontal**: This control allows you to change how the neck offset simulation is calculated and lock the neck offset to a flat plane.
+
+![Neck Offset](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/neck-offset.png)
+
+
+#### Image Controls ####
+
+![Image Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_image_controls.png)
+
+**Flip X**: Flips the rendered view horizontally.
+
+**Flip Y**: Flips the rendered view vertically.
+
+
+## <a name="screen-space-textures"></a>Screen Space Texture Maps ##
+
+You can control the stereoscopic effect seen in the LatLong Stereo and Domemaster Stereo shaders with the help of control texture maps. The `LatLong Stereo` shader's **Separation Multiplier**, and the `Domemaster Stereo Shader` shader's **Separation Multiplier**, **Turn Multiplier**, **Head Tilt** attributes support control texture mapping. The images have to be applied using screen space coordinates.
+
+This special screen space mapping is achieved in 3DS Max by opening up the bitmap texture's **Coordinates** section and enabling the **Environ** radio button. The mapping attribute is then set to **Screen**.
+
+![Mapping a texture Using Screen Space](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/bitmaps-in-screen-mapping.png)
+
+To get you started there is a collection of pre-made control texture maps for the Domemaster3D shaders in the following folder:  
+
+`C:\Program Files\Domemaster3D\sourceimages\`
+
+You can also create your own control map images if you want to precisely control the stereoscopic effect across your scene and sculpt the stereo depth in your renderings.
+
+Important: if you get jagged edges in your renderings where the maps have a gradient, make sure you have the proper map filtering or use 16-bit grayscale maps.
+
+### Domemaster Stereo Control Maps ###
+
+![Domemaster Stereo Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/domemaster-control-maps.png)
+
+`head_tilt_map.png`  
+`separation_map.png`  
+`turn_map.png`  
+
+### LatLong Stereo Control Maps ###
+
+![LatLong Stereo Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/latlong-control-maps.png)
+
+`latlong_separation_map.png`  
 
 ## <a name="vray-for-3ds-max-shader-installation"></a>Vray for 3DS Max Shader Installation ##
 
@@ -84,23 +261,3 @@ Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in
 `;C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin`
 
 Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
-
-## <a name="vray-for-3ds-max-lens-shaders"></a>Vray for 3DS Max Lens Shaders ##
-
-Here are two screenshots showing the Vray for 3DS Max beta versions of the Domemaster3D lens shaders.
-
-![Vray for 3DS Max DomemasterStereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_domemaster_stereo_v1.9.2.png)
-
-![Vray for 3DS Max LatLongStereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_latlong_stereo_v1.9.2.png)
-
-There are several new controls added for the first time in the Vray for 3DS Max lens shaders:
-
-- A Neck Offset allows you to simulate the effect of a physical 360&deg; panoramic camera rig where the lens nodal points are shifted away from the camera origin. You can use the Force Horizontal mode to control how the neck simulation is calculated.
-
-![Neck Offset](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/neck-offset.png)
-
-- The Hemirect (hemi-equirectangular) checkbox in the LatLong Stereo shader that lets you render a partial LatLong image where the top edge of the rendering starts aligned to the zenith pole region. This is useful if you want to render a cropped 360&deg; x 90&deg; LatLong image that could then be converted in post into a 180&deg; domemaster (angular fisheye) image with no unused/over-rendered areas in the source image.
-
-- The Poles Correction checkbox allows you to enable an automatic zenith and nadir zone stereo falloff effect. This gives achieve another way to achieve the results you would typically need to use a separation map texture for. When the Poles Correction checkbox is enabled the Start Angle and the End Angle controls allow you to set in the vertical FOV position where the stereo falloff happens. You can combine the effects of the separation map and the pole correction options if you need more control over the stereo effects in the image.
-
-- The Parallel Cameras checkbox allow you to choose if you want the lens shader to operate in a converged or parallel stereo rendering mode. When the Parallel Cameras checkbox is disabled you get the typical converged stereo output that was present in previous Domemaster3D releases.
