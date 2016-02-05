@@ -31,7 +31,7 @@ More work needs to be done to apply a black overlay to the circular outside area
 
 ### <a name="domemaster-stereo"></a>Domemaster Stereo Shader Controls ###
 
-This is a screenshot of the GUI in latest version of the Domemaster Stereo Shader for Vray:
+Here is a preview of the Domemaster Stereo shader's user interface:
 
 ![Vray for 3DS Max DomemasterStereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_domemaster_stereo_v1.9.2.png)
 
@@ -106,7 +106,7 @@ Important: Maps used for the various multipliers and tilt settings will have to 
 
 ### <a name="latlong-stereo"></a>LatLong Stereo Shader Controls ###
 
-This is a screenshot of the GUI in latest version of the LatLong Stereo shader for Vray:
+Here is a preview of the LatLong Stereo shader's user interface:
 
 ![Vray for 3DS Max LatLong Stereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_latlong_stereo_v1.9.2.png)
 
