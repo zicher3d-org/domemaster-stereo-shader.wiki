@@ -7,7 +7,6 @@
 *    [Vray for 3DS Max Lens Shaders](#vray-for-3ds-max-lens-shaders)
     *    [Domemaster Stereo Shader Controls](#domemaster-stereo)
     *    [LatLong Stereo Shader Controls](#latlong-stereo)
-*    [Screen Space Texture Maps](#screen-space-textures)
 *    [Vray for 3DS Max Shader Installation](#vray-for-3ds-max-shader-installation)
 *    [Vray RT for 3DS Max Shader Installation](#vray-rt-for-3ds-max-shader-installation)
 
@@ -59,9 +58,9 @@ Here is a preview of the Domemaster Stereo shader's user interface:
 
 When the Poles Correction checkbox is enabled the Start Angle and the End Angle controls allow you to specify the vertical FOV position where the stereo falloff starts to happen. The when the lens shader reaches the zenith and nadir zones the stereo effect is reduced to zero. You can combine the effects of the separation map and the pole correction options if you need more control over the stereo effects in the image.
 
-**Separation Multiplier**: A value between 0-1 that multiples the **Camera Separation**. This attribute is meant to be used with a grayscale texture mapped to the screen space. It's used to control the amount of 3D effect, and eliminate it where desired.
+**Separation Multiplier**: A value between 0-1 that multiples the **Camera Separation**. It's used to control the amount of 3D effect, and eliminate it where desired.
 
-**Turn Multiplier**: A value 0-1 that controls the amount of the head turn. This attribute is meant to be used with a grayscale texture mapped using the screen space. Typical use, keep the head straight while looking at the top of the dome.
+**Turn Multiplier**: A value 0-1 that controls the amount of the head turn. Typical use, keep the head straight while looking at the top of the dome.
 
 **Head Tilt**: A value 0-1 (with 0.5 being the "neutral" value) that tilts the cameras (or head) left/right. This attribute is meant to be used with a grayscale texture mapped using the screen space. 0 means 90 degrees to the left, 1 means 90 degrees to the right.
 
@@ -171,11 +170,7 @@ When the Poles Correction checkbox is enabled the Start Angle and the End Angle 
 
 ## <a name="screen-space-textures"></a>Screen Space Texture Maps ##
 
-You can control the stereoscopic effect seen in the LatLong Stereo and Domemaster Stereo shaders with the help of control texture maps. The `LatLong Stereo` shader's **Separation Multiplier**, and the `Domemaster Stereo Shader` shader's **Separation Multiplier**, **Turn Multiplier**, **Head Tilt** attributes support control texture mapping. The images have to be applied using screen space coordinates.
-
-This special screen space mapping is achieved in 3DS Max by opening up the bitmap texture's **Coordinates** section and enabling the **Environ** radio button. The mapping attribute is then set to **Screen**.
-
-![Mapping a texture Using Screen Space](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/bitmaps-in-screen-mapping.png)
+You can control the stereoscopic effect seen in the LatLong Stereo and Domemaster Stereo shaders with the help of control texture maps. The `LatLong Stereo` shader's **Separation Multiplier**, and the `Domemaster Stereo Shader` shader's **Separation Multiplier**, **Turn Multiplier**, **Head Tilt** attributes support control texture mapping. The images hare applied automaticlaly using screen space coordinates.
 
 To get you started there is a collection of pre-made control texture maps for the Domemaster3D shaders in the following folder:  
 
