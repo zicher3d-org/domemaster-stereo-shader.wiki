@@ -68,6 +68,8 @@ You can combine the effects of the separation map and the pole correction option
 
 **Head Tilt**: A value 0-1 (with 0.5 being the "neutral" value) that tilts the cameras (or head) left/right. This attribute is meant to be used with a grayscale texture mapped using the screen space. 0 means 90 degrees to the left, 1 means 90 degrees to the right.
 
+Note: The Head Tilt map is almost never used. All the other controls should generate images that are always pretty well aligned to the viewer eyes.
+
 Important: Maps used for the various multipliers and tilt settings will have to be custom made for the proper dome tilt.
 
 #### Parallax Controls ####
