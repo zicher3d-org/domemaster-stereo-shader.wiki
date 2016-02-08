@@ -2,6 +2,16 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 1.9.3 - February 2, 2016 ##
+
+### Maya ###
+
+  Updated the DomeViewer tool to add Ricoh Theta S support along with a set of Ricoh Theta S panoramic viewing meshes "ricoh_theta_s_mesh.obj", and "ricoh_theta_s_mesh.ma" to the Domemaster3D sourceimages folder
+
+  Updated the DomeViewer tool to add Facebook Cube Map 3x2 support along with a set of Facebook Cube Map 3x2 panoramic viewing meshes "facebookCube3x2_mesh.obj", and "facebookCube3x2_mesh.ma" to the Domemaster3D sourceimages folder
+
+  Updated the Dome Diagnostics tool to add support for the mental ray env variable "MAYA_MRFM_SHOW_CUSTOM_SHADERS" that will expose the custom mental ray shaders in Maya.
+
 ## Version 1.9.2 - January 1, 2016 ##
 
 ### Vray for 3DS Max ###
