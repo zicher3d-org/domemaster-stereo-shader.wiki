@@ -42,6 +42,8 @@ The following panoramic formats are supported:
 - Mental Ray Horizontal Strip Cube1  
 - Quadsphere (Starglobe)  
 - Gear VR Mono Cube
+- Ricoh Theta S
+- Facebook Cube Map 3x2
 
 The dome viewer tool supports the following media formats:
 
