@@ -2,7 +2,7 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
-## Version 1.9.3 - February 2, 2016 ##
+## Version 1.9.3 - February 8, 2016 ##
 
 ### Maya ###
 
