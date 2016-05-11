@@ -22,7 +22,7 @@ The current version of the Vray Domemaster3D shaders (as of 2016-02-05 ) is a de
 
 There is a new version of the Vray Domemaster3D shaders that has been compiled for Vray 3.X and it has an updated GUI with new controls like pole correction options and support for parallel stereo rendering.
 
-If you need access to the earlier version of the shaders builds for Vray 3.2 on 3DS Max 2015, Vray 3.0 on 3DS Max 2015 and 3DS Max 2014, and Vray 2.5 for 3DS Max 2015, and Vray 2.4 for 3DS Max 2013 you can find those shaders in the `C:\Program Files\Domemaster3D/vray/install/3dsmax/vray legacy builds\` folder.
+If you need access to the earlier version of the shaders builds for Vray 3.2 on 3DS Max 2015, Vray 3.0 on 3DS Max 2015 and 3DS Max 2014, and Vray 2.5 for 3DS Max 2015, and Vray 2.4 for 3DS Max 2013 you can find those shaders in the `C:\Program Files\Domemaster3D\vray\install\3dsmax\vray legacy builds\` folder.
 
 More work needs to be done to apply a black overlay to the circular outside area of the domemaster frame. Right now the DomemasterStereo shader will fill the outside circular area in the frame with a solid color based upon the current data at the 0/0/0 X/Y/Z ray angle. Also the shader doesn't apply a circular alpha channel overlay yet.
 
