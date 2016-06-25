@@ -69,37 +69,41 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- OpenGL version
 - Active Processes
 - Maya Details
-	- Maya Version + Platform
-	- Maya Install Location
-	- Maya UI Language Format
-	- Maya Locale (Codeset) Format
-	- `MAYA_LICENSE`
-	- `MAYA_LICENSE_METHOD`
-	- `MAYA_DISABLE_IDLE_LICENSE`
-	- `MAYA_ALT_EN`
+	- Maya Version + Platform  
+	- Maya Install Location  
+	- Maya UI Language Format  
+	- Maya Locale (Codeset) Format  
+	- Maya Build Version  
+	- `MAYA Network Connection Status`  
+	- `MAYA_LICENSE`  
+	- `MAYA_LICENSE_METHOD`  
+	- `MAYA_DISABLE_IDLE_LICENSE`  
+	- `MAYA_ALT_EN`  
 	- Rendering Software Available  
-	- Active Renderer
-	- Current Maya Scene
-	- Recent Scenes 
-	- Current Workspace
-	- Recent Workspaces
-	- Renderable Cameras
-	- Maya Home Folder Path
-	- Maya Render Log File Path
-	- `Maya.env` File Path
-	- `Maya.env` File Contents
-	- `MAYA_MODULE_PATH`
-	- `MAYA_SHELF_PATH`
-	- `MAYA_SCRIPT_PATH`
-	- `SHARED_MAYA_DIR`
-	- `PYTHONPATH`
-	- `MAYA_PRESET_PATH`
-	- `XBMLANGPATH`
-	- `MAYA_PLUG_IN_PATH` 
+	- Active Renderer  
+	- Current Maya Scene  
+	- Recent Scenes  
+	- Current Workspace  
+	- Recent Workspaces  
+	- Renderable Cameras  
+	- Maya Home Folder Path  
+	- Maya Render Log File Path  
+	- Maya Scripts Folder List  
+	- `Maya.env` File Path  
+	- `Maya.env` File Contents  
+	- `MAYA_MODULE_PATH`  
+	- `MAYA_SHELF_PATH`  
+	- `MAYA_SCRIPT_PATH`  
+	- `SHARED_MAYA_DIR`  
+	- `PYTHONPATH`  
+	- `MAYA_PRESET_PATH`  
+	- `XBMLANGPATH`  
+	- `MAYA_PLUG_IN_PATH`  
 	- `MAYA_QUICKTIME_ENCODING_GAMMA`  
+        - `MAYA_RUNNING_TESTS`  
 	- `MAYA_NO_CONSOLE_WINDOW`  
 	- `MAYA_DISABLE_IDLE_LICENSE`  
-	- `MAYA_ADSK_ASSET_LIBS`  
+        - `MAYA_ADSK_ASSET_LIBS`  
 	- `MAYA_BATCH_RENDERING_STOPS_ON_ERROR`  
 	- `MAYA_BG_DEPTH_IMAGE`  
 	- `MAYA_BIFROST_COMPOUNDS`  
@@ -113,6 +117,7 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- `MAYA_ENABLE_LEGACY_HYPERSHADE`  
 	- `MAYA_ENABLE_LEGACY_PARTICLES`  
 	- `MAYA_ENABLE_LEGACY_RIGID`  
+	- `MAYA_ENABLE_LEGACY_RENDER_LAYERS`  
 	- `MAYA_ENABLE_VP2_SHAPE_INSTANCING`  
 	- `MAYA_EXPOSE_FACADE_NODES`  
 	- `MAYA_FBX_PLUGIN_LOCATION`  
@@ -150,7 +155,7 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- `BIFROST_ENABLE_GRAPH_EDITING`  
 	- `BIFROST_LOCATION`  
 - QT Support Environment Variables  
-	- `QT_MAC_NO_NATIVE_MENUBAR`
+	- `QT_MAC_NO_NATIVE_MENUBAR`  
 	- `QT_HIGHDPI_AWARE`  
 	- `MAYA_ALIEN_WIDGETS`  
 - XGEN Environment Variables  
@@ -167,24 +172,25 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- `DOMEMASTER3D_MAYA_REALTIME_FOV`  
 	- Dome Diagnostics Script Path  
 - OS Environment Variables  
-	- PATH
-	- TEMP
+	- PATH  
+	- TEMP  
 	- USERPROFILE PATH  
 	- `LD_LIBRARY_PATH`  
 - Mental Ray Environment Variables  
-	- `MI_CUSTOM_SHADER_PATH`
-	- `MI_CUSTOM_SHADER_SUPPRESS`
-	- `MI_MAYA_SOCKETS`
-	- `MI_MAYA_BATCH_OPTIONS`
-	- `MI_LIBRARY_PATH`
-	- `MENTALRAY_LOCATION`
-	- `MENTALRAY_BIN_LOCATION`
-	- `MENTALRAY_SHADERS_LOCATION`
-	- `MENTALRAY_INCLUDE_LOCATION`
-	- `MAYA_EXR_LONGNAME`
+	- `MI_CUSTOM_SHADER_PATH`  
+	- `MI_CUSTOM_SHADER_SUPPRESS`  
+	- `MI_MAYA_SOCKETS`  
+	- `MI_MAYA_BATCH_OPTIONS`  
+	- `MI_LIBRARY_PATH`  
+	- `MENTALRAY_LOCATION`  
+	- `MENTALRAY_BIN_LOCATION`  
+	- `MENTALRAY_SHADERS_LOCATION`  
+	- `MENTALRAY_INCLUDE_LOCATION`  
+	- `MAYA_EXR_LONGNAME`  
+	- `MAYA_MRFM_SHOW_CUSTOM_SHADERS`  
 	- `MAYATOMR`  
 	- `IMF_PLUG_IN_PATH`  
-	- Mental Ray Include Directory Contents
+	- Mental Ray Include Directory Contents  
 	- Mental Ray Shader Directory Contents  
 - Arnold Environment Variables  
 	- `solidangle_LICENSE`  
@@ -200,53 +206,59 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
 	- `ARNOLD_LICENSE_ATTEMPT_DELAY`  
 	- `K_SEARCH_PATH`  
 - PlayblastVR Variables and OptionVars  
-	- `PlayblastVR Panorama Format`
-	- `Show Batch Sequence viewer`
-	- `PlayblastVR Module Path`
+	- `PlayblastVR Panorama Format`  
+	- `Show Batch Sequence viewer`  
+	- `PlayblastVR Module Path`  
 - Maxwell Environment Variables  
-	- `MAXWELL3_ROOT`
-	- `MAXWELL3_LICENSE_SERVER`
+	- `MAXWELL3_ROOT`  
+	- `MAXWELL3_LICENSE_SERVER`  
 	- `MAXWELL3_MATERIALS_DATABASE`  
 - Vray Environment Variables  
-	- `VRAY_PATH
-	- `VRAY_PLUGINS_x64`
-	- `VRAY_AUTH_CLIENT_FILE_PATH`
+	- `VRAY_PATH`  
+	- `VRAY_PLUGINS_x64`  
+	- `VRAY_AUTH_CLIENT_FILE_PATH`  
 	- `VRAY_FOR_MAYA_DRLISTS_PATH`  
 	- `VRAY_FOR_MAYA_DRPORT`  
 	- `VRAY_ADVANCED_UI` 
-	- `VRAY_FOR_MAYA2010_MAIN_x64`
-	- `VRAY_FOR_MAYA2010_PLUGINS_x64`
-	- `VRAY_TOOLS_MAYA2010_x64`
-	- `VRAY_FOR_MAYA2011_MAIN_x64`
-	- `VRAY_FOR_MAYA2011_PLUGINS_x64`
-	- `VRAY_TOOLS_MAYA2011_x64`
+	- `VRAY_FOR_MAYA2010_MAIN_x64`  
+	- `VRAY_FOR_MAYA2010_PLUGINS_x64`  
+	- `VRAY_TOOLS_MAYA2010_x64`  
+	- `VRAY_FOR_MAYA2011_MAIN_x64`  
+	- `VRAY_FOR_MAYA2011_PLUGINS_x64`  
+	- `VRAY_TOOLS_MAYA2011_x64`  
 	- `VRAY_FOR_MAYA2012_SKIP_NODE_CATEGORIZATION`  
- 	- `VRAY_FOR_MAYA2012_MAIN_x64`
-	- `VRAY_FOR_MAYA2012_PLUGINS_x64`
-	- `VRAY_TOOLS_MAYA2012_x64`
-	- `VRAY_FOR_MAYA2013_MAIN_x64`
-	- `VRAY_FOR_MAYA2013_PLUGINS_x64`
-	- `VRAY_TOOLS_MAYA2013_x64`
-	- `VRAY_FOR_MAYA2014_MAIN_x64`
-	- `VRAY_FOR_MAYA2014_PLUGINS_x64`
-	- `VRAY_TOOLS_MAYA2014_x64`
-	- `VRAY_FOR_MAYA2015_MAIN_x64`
-	- `VRAY_FOR_MAYA2015_PLUGINS_x64`
-	- `VRAY_TOOLS_MAYA2015_x64`
-	- `VRAY_FOR_MAYA2016_MAIN_x64`
-	- `VRAY_FOR_MAYA2016_PLUGINS_x64`
-	- `VRAY_TOOLS_MAYA2016_x64`
+ 	- `VRAY_FOR_MAYA2012_MAIN_x64`  
+	- `VRAY_FOR_MAYA2012_PLUGINS_x64`  
+	- `VRAY_TOOLS_MAYA2012_x64`  
+	- `VRAY_FOR_MAYA2013_MAIN_x64`  
+	- `VRAY_FOR_MAYA2013_PLUGINS_x64`  
+	- `VRAY_TOOLS_MAYA2013_x64`  
+	- `VRAY_FOR_MAYA2014_MAIN_x64`  
+	- `VRAY_FOR_MAYA2014_PLUGINS_x64`  
+	- `VRAY_FOR_MAYA2014_MAIN_PowerPC`  
+	- `VRAY_TOOLS_MAYA2014_x64`  
+	- `VRAY_FOR_MAYA2015_MAIN_x64`  
+	- `VRAY_FOR_MAYA2015_PLUGINS_x64`  
+	- `VRAY_TOOLS_MAYA2015_x64`  
+	- `VRAY_FOR_MAYA2016_MAIN_x64`  
+	- `VRAY_FOR_MAYA2016_PLUGINS_x64`  
+	- `VRAY_TOOLS_MAYA2016_x64`  
 	- `VRAY_OSL_PATH_MAYA2016_PowerPC`  
 	- `VRAY_OSL_PATH_MAYA2016_x64`  
+	- `VRAY_FOR_MAYA2016_5_MAIN_x64`  
+	- `VRAY_FOR_MAYA2016_5_PLUGINS_x64`  
+	- `VRAY_FOR_MAYA2016_5_MAIN_PowerPC`  
+	- `VRAY_FOR_MAYA2016_5_PLUGINS_PowerPC`  
+	- `VRAY_TOOLS_MAYA2016_5_x64`  
 - Fabric Engine Environment Variables  
-	- `FABRIC_CAPI_DIR`
-	- `FABRIC_DIR`
-	- `FABRIC_DOCUMENTATION_DIR`
-	- `FABRIC_EDK_DIR`
-	- `FABRIC_PYTHON_MODULE_DIR`
-	- `FABRIC_TOOLS_DIR`
-	- `FABRIC_EXTS_PATH`
-	- `FABRIC_SPLICE_UNGUARDED`
+	- `FABRIC_CAPI_DIR`  
+	- `FABRIC_DIR`  
+	- `FABRIC_DOCUMENTATION_DIR`  
+	- `FABRIC_EDK_DIR`  
+	- `FABRIC_PYTHON_MODULE_DIR`  
+	- `FABRIC_TOOLS_DIR`  
+	- `FABRIC_EXTS_PATH`  
+	- `FABRIC_SPLICE_UNGUARDED`  
 	- `FABRIC_CUDA_LOG` 
 - RLM License Manager Environment Variables  
 	- `HTTP_PROXY`  
