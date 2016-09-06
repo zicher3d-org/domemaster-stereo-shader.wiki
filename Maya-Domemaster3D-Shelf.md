@@ -119,6 +119,10 @@ The 2:1 aspect ratio resolution buttons are optimized for the `LatLong` and `Lat
 - The **4x2k** button sets the render resolution to 4096x2048 pixels.  
 - The **8x4k** button sets the render resolution to 8192x4096 pixels.  
 
+## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-open-project.png) Open Maya Project Folder Button ##
+
+The **PRO** button opens the current Maya project folder in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilus (Linux).
+
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-open-scenes.png) Open Scenes Folder Button ##
 
 The **SCN** button opens the `scenes` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilus (Linux).
