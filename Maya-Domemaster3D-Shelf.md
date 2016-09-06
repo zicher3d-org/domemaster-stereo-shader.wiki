@@ -9,7 +9,7 @@
 
 The Maya version of the Domemaster3D shader includes a custom shelf with 32 tools that help automate the fulldome and VR production process, and features a matching Domemaster3D Menu system.
 
-![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.8.3-shelf.png)
+![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v2.1-shelf.png)
 
 # Domemaster3D Shelf Tools #
 
@@ -188,8 +188,8 @@ The **Version Info** tool shows the current version number for the Domemaster St
 
 The same tools that are in the Domemaster3D shelf are also accessible as menu items. To access the Domemaster3D Menu you need to be in the Rendering Menu Set.
 
-![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v1.9.1-menus.png)
+![Domemaster3D Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v2.1-menus.png)
 
 If you want to add the Domemaster3D menu items to your own custom shelves, it is possible to use the "Control + Shift + Menu Item Click" technique. The selected menu item will then appear in the current shelf tab and have the correct icon applied for the specific tool.
 
-Maya 2016 users will notice the new menu icons next to each menu item.
+Maya 2016 and 2017 users will notice the new menu icons next to each menu item.
