@@ -2,6 +2,12 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 2.1.1 - September 11, 2016 ##
+
+### Arnold ###
+
+Updated the LatLong Stereo shader defaults for the camera orientation and enabled the Zenith Mode checkbox
+
 ## Version 2.1 - September 6, 2016 ##
 
 ### Maya ###
