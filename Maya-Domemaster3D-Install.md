@@ -3,6 +3,7 @@
 # Table of Contents #
 
 -  [Maya Installation Instructions](#maya-installation-instructions)
+   *  [Having Installation Problems?](#having-installation-problems)
    *  [Mac OS X Tip](#mac-os-x-tip)
    *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Environment File](#maya-environment-file)
@@ -29,6 +30,14 @@ The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader wit
 **Note:** You should quit Maya before you run the installer so the Domemaster3D shelf and mental ray shaders will be installed correctly.
 
 ![Domemaster3D Installer - Maya Options](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/domemaster-installer2.png)
+
+## Having Installation Problems? ##
+
+If you have run the Domemaster3D installer and don't see the Domemaster3D shaders, custom shelf, or the Domemaster3D menu in the rendering menu set, it is probably due to an skipped step in the installation process. 
+
+**You need to enable the installer checkboxes next to the specific Maya and 3DS Max versions you want to use with Domemaster3D.**
+
+![Important Installer Step](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d-installer-select-maya-versions.png)
 
 ## Windows VC++ Runtime Library ##
 
