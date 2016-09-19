@@ -33,7 +33,7 @@ The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader wit
 
 ## Having Installation Problems? ##
 
-If you have run the Domemaster3D installer and don't see the Domemaster3D shaders, custom shelf, or the Domemaster3D menu in the rendering menu set, it is probably due to an skipped step in the installation process. 
+If you have run the Domemaster3D installer and don't see the Domemaster3D shaders, custom shelf, or the Domemaster3D menu in the rendering menu set, it is probably due to a skipped step in the installation process. 
 
 **You need to enable the installer checkboxes next to the specific Maya and 3DS Max versions you want to use with Domemaster3D.**
 
