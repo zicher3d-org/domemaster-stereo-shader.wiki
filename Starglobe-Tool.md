@@ -9,7 +9,7 @@
 
 The starglobe feature makes it easy to create starry sky backgrounds. The starglobe uses a specially prepared spherical shape that uses a unique all polygon quads based geometry. This eliminates the issues caused by pinch points on a typical NURBS or polygon sphere.
 
-Included with the Domemaster3D version 2.x releases are .ma, .max, .fbx, and .obj meshes and a set of custom starglobe texture maps.
+Domemaster3D includes extra resources to help you get started with fulldome and 360VR production such as .ma, .max, .fbx, and .obj meshes and a set of custom starglobe texture maps.
 
 # 3DS Max Starglobe #
 
