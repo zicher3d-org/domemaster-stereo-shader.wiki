@@ -1,7 +1,3 @@
-# Fulldome Stereo Math #
-
-----------
-
 During the development stage of the DomemasterStereo / domeAFL_FOV_Stereo shader, several 3DS Max test scenes with expressions and scripts were used to simulate the camera separation and convergence controls.
 
 The original simulator files were posted and discussed on the Domemaster Stereo Shader NING group thread:
@@ -64,4 +60,3 @@ These scene files are strictly a simulator that can give you an idea of the ster
 Since the domeAFL_FOV_Stereo shader's initial development was done without access to a planetarium to review how the 3D effect would look like once projected on the dome, and there was no chance to do testing on any real planetarium, the simulator was created to allows an artist to predict the apparent position of any object in the dome space with specific rendering parameters.
 
 This simulator illustrates two things that can actually be used to our advantage to create manageable finite size worlds. First, the non-linear movement of the apparent object. And this can be used to establish areas closer to the camera that have enhanced depth effect. Second, the presence of a point where objects will appear at infinite. Knowing that point, we can have objects set at reasonable distances from the scene center that will appear to be part of the background.
-
