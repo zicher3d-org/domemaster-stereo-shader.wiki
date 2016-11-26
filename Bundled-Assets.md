@@ -202,15 +202,17 @@ These examples are available as Maya Visor presets which are accessible from the
 
 ----------
 
-The Maya Domemaster3D visor files are installed to:  
+**The Maya Domemaster3D visor files are installed to:** 
+
 `C:\Program Files\Domemaster3D\maya\common\presets\Domemaster3D\examples`
 
-The texture maps for the visor examples are stored in the sourceimages folder:  
+**The texture maps for the visor examples are stored in the sourceimages folder:** 
+
 `C:\Program Files\Domemaster3D\sourceimages\examples`
 
 ----------
 
-The standalone Maya .ma and .mb example scene files can be accessed by unzipping the following file:  
+**The standalone Maya .ma and .mb example scene files can be accessed by unzipping the following file:**  
 
 `C:\Program Files\Domemaster3D\docs\Maya_Examples\Maya_Visor_Projects.zip`
 
