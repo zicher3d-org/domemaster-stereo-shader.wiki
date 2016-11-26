@@ -1,13 +1,13 @@
 # Introduction 
-The DomeStereoCamera rig is used to create the left and right fulldome camera views for the `DomeAFL_FOV_Stereo` shader in Maya. It works by automatically assigning the mental ray lens shaders to the cameras, sets up the dome preview shape, and allows us to view a wide angle anaglyph preview of the scene in Maya's OpenGL hardware viewport.
+The DomeStereoCamera rig is used to create the left and right fulldome camera views for the "`DomeAFL_FOV_Stereo`" shader in Maya. It works by automatically assigning the mental ray lens shaders to the cameras, sets up the dome preview shape, and allows us to view a wide angle anaglyph preview of the scene in Maya's OpenGL hardware viewport.
 
 ![The Panels Stereo menu shows the active camera rigs](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domestereocamera-rig/panels-stereo-camera-list.png)
 
-If you look in the viewport's `Panels > Stereo` menu you will see the list of active stereo camera rigs available.
+If you look in the viewport's **Panels > Stereo** menu you will see the list of active stereo camera rigs available.
 
 # Exploring Camera Rigs in Maya
 
-The `DomeAFL_FOV_Stereo` node is designed to work with a custom stereo rig in Maya called the DomeStereoCamera. When Maya starts up, the userSetup.py script loads the custom stereo rig file into Maya. Let's explore Maya's **Custom Stereo Rig Editor** window so we can get an idea about what is going on in a stereo rig.
+The "`DomeAFL_FOV_Stereo`" node is designed to work with a custom stereo rig in Maya called the DomeStereoCamera. When Maya starts up, the "`userSetup.py`" script loads the custom stereo rig file into Maya. Let's explore Maya's **Custom Stereo Rig Editor** window so we can get an idea about what is going on in a stereo rig.
 
 Switch to the Rendering Menu set. Then open the `Stereo > Editors` menu and select the  `Custom Stereo Rig...` menu item.
 
@@ -48,13 +48,13 @@ If you are working with other (non fulldome) camera rigs in Maya, you can/should
 
 The DomeStereoCamera rig script is called "domeStereoRig.py" and it is located in the user account's Maya scripts folder:
 
-Windows Script Path:
+**Windows Script Path:**
 > `C:\Program Files\Domemaster3D\maya\common\scripts\domeStereoRig.py`
 
-Mac OS X Script Path:
+**macOS Script Path:**
 > `/Applications/Domemaster3D/maya/common/scripts/domeStereoRig.py`
 
-Linux Script Path:
+**Linux Script Path:**
 > `/opt/Domemaster3D/maya/common/scripts/domeStereoRig.py`
 
 # Stereo Camera Rig Development
@@ -65,7 +65,7 @@ The original file can be located at:
 
 > C:\Program Files\Autodesk\Maya2014\Python\Lib\site-packages\maya\app\stereo\stereoCameraDefaultRig.py
 
-The following python code is used in the default Domemaster3D userSetup.py script to locate the active stereo camera rigs when Maya starts up:
+The following python code is used in the default Domemaster3D "`userSetup.py`" script to locate the active stereo camera rigs when Maya starts up:
 
 
     #Find the name of the stereo camera rig
@@ -84,7 +84,7 @@ The following python code is used in the default Domemaster3D userSetup.py scrip
       return 0
 
 
-The following python code is used in the default Domemaster3D userSetup.py script to load the custom DomeStereoCamera rig into the Maya Stereo Rig Manager:
+The following python code is used in the default Domemaster3D "`userSetup.py`" script to load the custom DomeStereoCamera rig into the Maya Stereo Rig Manager:
 
     #Check if a DomeStereoCamera rig exists in the scene  
     def addNewDomeRig():
@@ -113,13 +113,16 @@ The following python code is used in the default Domemaster3D userSetup.py scrip
        #print ("The Domemaster3D stereo rig feature requires Maya 2011 and newer.")
     
 
-To use the above code snippet, we had to start by importing the script for our custom stereo rig so Maya knows the name of the callback items. Since the stereo rig script is called domeStereoRig.py we used the following python import function:  
+To use the above code snippet, we had to start by importing the script for our custom stereo rig so Maya knows the name of the callback items. Since the stereo rig script is called domeStereoRig.py we used the following python import function:
+
 `import domeStereoRig as domeStereoRig`
 
 The python code that sets up the Stereo Rig Manager's `Create Procedure` is on this line:  
+
 `cmds.stereoRigManager(cameraSetFunc=['DomeStereoCamera','domeStereoRig.attachToCameraSet'] )`
 
 And the `Camera Set Callback` value is set up using the code on this line:  
+
 `cmds.stereoRigManager(cameraSetFunc=['DomeStereoCamera','domeStereoRig.attachToCameraSet'] )`
 
 Since the userSetup.py script is running as a startup item the code was wrapped in an `cmds.evalDeferred()` function so it will be run after the Maya startup phase is complete, the `stereoCamera.mll` plugin has loaded, and Maya is running in "idle mode".
