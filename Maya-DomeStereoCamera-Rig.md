@@ -35,15 +35,15 @@ When a new fulldome stereo rig camera is added to the Maya scene, the function `
 
 If you switch to the Rendering menu set, you will notice there is a Domemaster3D menu. Let's take a look at the active stereo rigs and see which script is set to be the default camera rig.
 
-Open the **Domemaster3D > Dome Cameras > Choose a Default Stereo Rig**` menu.
+Open the **Domemaster3D > Dome Cameras > Choose a Default Stereo Rig** menu.
 
 ![Domemaster3D Stereo Camera Rig Selector](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domestereocamera-rig/domemaster-stereo-rig-selector.png)
 
 This view lists the active stereo rigs in Maya. A regular copy of Maya comes with a rig called "StereoCamera", and the Domemaster3D shader adds a rig called "DomeStereoCamera". 
 
-**If you want to use the "`DomeAFL_FOV_Stereo`" node you need have the item "DomeStereoCamera" enabled** in the "Choose a Default Stereo Rig" menu. 
+**Note:** If you want to use the "`DomeAFL_FOV_Stereo`" node you need have the item "DomeStereoCamera" enabled in the "Choose a Default Stereo Rig" menu. 
 
-If you are working with other (non fulldome) camera rigs in Maya, you can/should change the active rig in the "Choose a Default Stereo Rig" sub-menu to another rig like the "`StereoCamera`" rig. When you want to use the `DomeAFL_FOV_Stereo` node again, make sure to re-enable the "`DomeStereoCamera`" rig item in the Domemaster3D menu's "Choose a Default Stereo Rig" sub-menu.
+If you are working with other (non-fulldome) camera rigs in Maya, you can/should change the active rig in the "Choose a Default Stereo Rig" sub-menu to another rig like the "`StereoCamera`" rig. When you want to use the "`DomeAFL_FOV_Stereo`" node again, make sure to re-enable the "`DomeStereoCamera`" rig item in the Domemaster3D menu's "Choose a Default Stereo Rig" sub-menu.
 
 ## Where is the DomeStereoCamera Rig located? ##
 
