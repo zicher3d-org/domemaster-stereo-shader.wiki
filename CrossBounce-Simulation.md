@@ -41,14 +41,15 @@ Right now I need access to photos or panoramas of your fulldome theater environm
 
 Choosing "Yes" or "No" in the Fulldome IBL Creation dialog is fine if you are simply using the sample image. The "`fulldome_2K.jpg`" image is used as the starting source texture for the FulldomeIBL sim and it is also loaded for reference as a "kept image" in the Maya render view window.
 
-The default image shows a fulldome ocean at sunset and is stored in the Domemaster3D sourceimages folder:  
+The default image shows a fulldome ocean at sunset and is stored in the Domemaster3D sourceimages folder:
+
 `C:\Program Files\Domemaster3D\sourceimages\fulldome_2K.jpg`
 
 ![Sample Fulldome Frame](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/crossbounce-render-view.png)
 
 When the CrossBounce script finishes running, the newly created fulldome domeAFL_FOV camera is snapshoted automatically as the current render view camera. This means the first time you hit render in the render view window you will be looking through the correct camera.
 
-The Domemaster3D shader's FulldomeIBL tool is used by the CrossBounce script to set up the domemaster formatted image sequence loading attributes. A remapColor low dynamic range to high dynamic range image conversion preset is used to enhance the IBL based light simulation from the sample "8-bit per channel" fulldome_2K.jpg image. If you are using EXR footage you should adjust the remapColor settings to compensate for the real high dynamic range lighting data present in your source images.
+The Domemaster3D shader's FulldomeIBL tool is used by the CrossBounce script to set up the domemaster formatted image sequence loading attributes. A remapColor low dynamic range to high dynamic range image conversion preset is used to enhance the IBL based light simulation from the sample 8-bit per channel "`fulldome_2K.jpg`" image. If you are using EXR footage you should adjust the remapColor settings to compensate for the real high dynamic range lighting data present in your source images.
 
 **Step 5.** After you run the CrossBounce simulation shelf tool, you can link in your own still fulldome images, or image sequences by opening the Hypershade's **Textures Tab** and updating the texture map loaded by the mentalrayTexture node named `dome_map_mentalrayTexture1`.
 
@@ -104,7 +105,7 @@ If you want to adjust the default settings used in the CrossBounce simulation, y
 
 ### Maya Light Emission ###
 
-Maya has an improved light emission mode in the mentray ray IBL shape node. This system can sometimes create a cleaner and more accurate CrossBounce Simulation output than Final Gathering if there are small lights in the scene that provide a majority of the illumination.
+Maya has an improved light emission mode in the mental ray ray IBL shape node. This system can sometimes create a cleaner and more accurate CrossBounce Simulation output than Final Gathering if there are small lights in the scene that provide a majority of the illumination.
 
 ![Mental Ray Light Emission](http://www.andrewhazelden.com/projects/domemaster3D/wiki/crossbounce/mentalray-2015-light-emission.png)
 
