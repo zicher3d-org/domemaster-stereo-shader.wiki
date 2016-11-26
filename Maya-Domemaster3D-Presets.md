@@ -23,7 +23,7 @@ The Domemaster3D shader for Maya includes a collection of Attribute Editor prese
 
 **On Windows the Domemaster3D attrPresets folder is located at:**  
 
-    C:\Program Files\Domemaster3D\maya\common\presets\attrPresets
+	C:\Program Files\Domemaster3D\maya\common\presets\attrPresets
 
 **On macOS the Domemaster3D attrPresets folder is located at:**  
 
