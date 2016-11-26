@@ -10,7 +10,7 @@
 
 # Introduction #
 
-The **FulldomeIBL** tool creates a custom mentalrayTexture based shading network that lets you feed fulldome 180 degree images and image sequences into mentalray's IBL node angular texture input. The FulldomeIBL tool works with Maya 2015's newly improved "emit light" IBL lighting system. 
+The **FulldomeIBL** tool creates a custom mentalrayTexture based shading network that lets you feed fulldome 180 degree images and image sequences into mentalray's IBL node angular texture input. The FulldomeIBL tool works with Maya's improved "emit light" IBL lighting system. 
 
 # Using the FulldomeIBL Tool #
 
@@ -56,18 +56,17 @@ A 4K resolution version of [Aaron Bradbury's fulldome alignment pattern](http://
 
 The fulldomeAlignmentGrid_4k.png texture map is stored in the following Domemaster3D folder locations:
 
-Windows:   
+** Windows Image Location:**   
 
     C:\Program Files\Domemaster3D\sourceimages\fulldomeAlignmentGrid_4k.png
 
-Mac:  
+** macOS Image Location:**  
 
     /Applications/Domemaster3D/sourceimages/fulldomeAlignmentGrid_4k.png
 
-Linux:  
+** Linux Image Location:**    
 
     /opt/Domemaster3D/sourceimages/fulldomeAlignmentGrid_4k.png
-
 
 
 ## Applying FulldomeIBL Presets ##
