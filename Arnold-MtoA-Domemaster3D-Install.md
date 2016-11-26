@@ -1,6 +1,5 @@
 # Arnold Domemaster3D Guide #
 -------------------------
-2016-11-26
 
 ![Domemaster3D Shader Running on MtoA](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/mtoa_domemasterstereo.png)
 
@@ -14,14 +13,13 @@ This guide covers the Arnold version of the Domemaster Stereo Shader.
 
 ## Known Issues ##
 
-The current version of the Arnold Domemaster3D shaders (as of 2016-09-06) are a development build. At this point in time there is no easy way to create stereoscopic production centric screen space texture maps using Arnold's MtoA and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates.
+The current version of the Arnold Domemaster3D shaders are a development build. At this point in time there is no easy way to create stereoscopic production centric screen space texture maps using Arnold's MtoA, HtoA, C4DtoA, and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates.
 
 The LatLongStereo shader generally works fine. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute. 
 
 The LatLongStereo shader should be rendered with a 2:1 aspect ratio to avoid vertically over-rendering the scene's FOV angle.
 
 At this point, the DomemasterStereo shader will render a stereo fulldome image but you will notice something that looks like a small "swirly region" in the zenith part of the fulldome frame. This is due to a lack of a screen space turn map texture. 
-
 
 ## Shader Screenshots ##
 
@@ -30,16 +28,17 @@ Here are a few screenshots of the Maya Shelf tools and the Arnold based **Domema
 ### Maya Shelf ###
 ![Maya Shelf Icons](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/arnold-domemaster3d-shelf.png)
 
-
 ### DomemasterStereo Shader ###
+
 ![DomemasterStereo shader for Maya](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/domemasterstereo_attributes.png)
 
 ### DomemasterWxH Shader ###
+
 ![DomemasterWxH shader for Maya](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/domemasterwxh_attributes.png)
 
 ### LatLongStereo Shader ###
-![LatLongStereo shader for Maya](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/latlongstereo_attributes.png)
 
+![LatLongStereo shader for Maya](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/latlongstereo_attributes.png)
 
 ## Maya Shader Installation ##
 
@@ -71,15 +70,14 @@ or
 
 `C:\Users\<User Account>\Documents\maya\<Maya Version>\prefs\shelves\`
 
-**Step 6.**
-Edit your Windows Environment variables using the System Control Panel to include Arnold's env vars and path:  
+**Step 6.** Edit your Windows Environment variables using the System Control Panel to include Arnold's env vars and path:  
 
     PATH=C:\solidangle\mtoadeploy\2017\bin\
     ARNOLD_PLUGIN_PATH=C:\solidangle\mtoadeploy\2017\shaders;C:\Program Files\Domemaster3D\arnold\mtoa\shaders
     MAYA_RENDER_DESC_PATH=C:\solidangle\mtoadeploy\2017\
     solidangle_LICENSE=5053@<Write Your RLM Server Address Here>
 
-**Step 6.** (Optional) Expand the Domemaster3D Maya / MtoA examples project that is located here:
+**Step 7.** (Optional) Expand the Domemaster3D Maya / MtoA examples project that is located here:
 
 `C:\Program Files\Domemaster3D\arnold\scenes\MtoA_LatLong_Sample_Project.zip `
 
@@ -92,6 +90,7 @@ and copy it to your Maya projects folder here:
 **Step 1.** Download and install the file "Domemaster3D for Maya on macOS" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
 
 **Step 2.** Open up the new Domemaster3D folder:
+
 `/Applications/Domemaster3D/arnold/mtoa/modules`
 
 Copy the Maya module file "ArnoldDomemaster3D.mod" from the Domemaster3D mtoa "common/modules" folder to:
@@ -144,11 +143,11 @@ Copy the Maya module file "ArnoldDomemaster3D.mod" from the Domemaster3D "module
 
 If the modules folder doesn't exist in the destination folder path, then create the modules directory too.
 
-**Step 4.** Copy the Maya shelf file from the Domemaster3D MtoA "common\shelves" folder to your user account's Maya shelves folder.
+**Step 3.** Copy the Maya shelf file from the Domemaster3D MtoA "common\shelves" folder to your user account's Maya shelves folder.
 
 `~/maya/<Maya Version>/prefs/shelves/`
 
-**Step 6.** Edit your .bash_profile to include Arnold's env vars and path:
+**Step 4.** Edit your .bash_profile to include Arnold's env vars and path:
 
     # Arnold Settings
     export PATH="$PATH:/opt/solidangle/mtoa/2017/bin/"
@@ -156,7 +155,7 @@ If the modules folder doesn't exist in the destination folder path, then create 
     export MAYA_RENDER_DESC_PATH="/opt/solidangle/mtoa/2017/"
     export solidangle_LICENSE="5053@<Write Your RLM Server Address Here>"
 
-**Step 7.** (Optional) Expand the Domemaster3D Maya / MtoA examples project that is located here:
+**Step 5.** (Optional) Expand the Domemaster3D Maya / MtoA examples project that is located here:
 
 `/opt/Domemaster3D/arnold/scenes/MtoA_LatLong_Sample_Project.zip `
 
@@ -290,107 +289,97 @@ you can check if the shader is installed and define a custom library search path
 
 ### Windows 64-bit ###
 
-**Step 1.**
-Install Visual Studio, Arnold, and MtoA. The current script has the paths for command line compiling with Visual Studio 2012 (11.0)
+**Step 1.** Install Visual Studio, Arnold, and MtoA. The current script has the paths for command line compiling with Visual Studio 2012 (11.0)
 
-**Step 2.**
-Open a new command prompt and cd into the source code folder.
+**Step 2.** Open a new command prompt and cd into the source code folder.
 
-**Step 3.**
-Run the "windows64_setup.bat" script using a new command prompt window to setup the compiling environment variables:
+**Step 3.** Run the "windows64_setup.bat" script using a new command prompt window to setup the compiling environment variables:
+
 `windows64_setup.bat`
 
-**Step 4.**
-Compile the source code using `windows64_compile.bat` bat script in the same command prompt window used step 3:
+**Step 4.** Compile the source code using `windows64_compile.bat` bat script in the same command prompt window used step 3:
+
 `windows64_compile.bat`
 
 ### macOS 64-bit ###
 
-**Step 1.**
-Install Xcode, Arnold, and MtoA.
+**Step 1.** Install Xcode, Arnold, and MtoA.
 
-**Step 2.**
-Open a new terminal window and cd into the source code folder.
+**Step 2.** Open a new terminal window and cd into the source code folder.
 
-**Step 3.**
-Edit the Makefile.osx file and change the `MAYA_VERSION` variable to match your current Maya release, and update the `MTOA_API_VERSION` variable to match your current Arnold release number. You might want to edit the `macosx_version_min` option if you are compiling the shader exclusively for systems running Mac OS X Mavericks 10.9 or newer.
+**Step 3.** Edit the Makefile.osx file and change the `MAYA_VERSION` variable to match your current Maya release, and update the `MTOA_API_VERSION` variable to match your current Arnold release number. You might want to edit the `macosx_version_min` option if you are compiling the shader exclusively for systems running Mac OS X Mavericks 10.9 or newer.
 
-**Step 4.**
-Use the macOS X makefile to compile a new DomemasterStereo.dylib shader:
+**Step 4.** Use the macOS X makefile to compile a new DomemasterStereo.dylib shader:
 `make -f Makefile.osx`
 
-**Step 5.**
-You can check your compiled dylib architecture with the following command:
+**Step 5.** You can check your compiled dylib architecture with the following command:
 
     bash-3.2# lipo -info DomemasterStereo.dylib 
     Non-fat file: DomemasterStereo.dylib is architecture: x86_64
 
 ### Linux 64-bit ###
 
-**Step 1.** 
-Install G++, Arnold, and MtoA.
+**Step 1.** Install G++, Arnold, and MtoA.
 
-**Step 2.**
-Open a new terminal window and cd into the source code folder.
+**Step 2.** Open a new terminal window and cd into the source code folder.
 
-**Step 3.**
-Edit the Makefile and change the `MAYA_VERSION` variable to match your current Maya release, and update the `MTOA_API_VERSION` variable to match your current Arnold release number.
+**Step 3.** Edit the Makefile and change the `MAYA_VERSION` variable to match your current Maya release, and update the `MTOA_API_VERSION` variable to match your current Arnold release number.
 
-**Step 4.**
-Use the linux makefile to compile a new DomemasterStereo.so shader:
+**Step 4.** Use the linux makefile to compile a new DomemasterStereo.so shader:
+
 `make -f Makefile`
 
 ## Credits ##
 
-- Roberto Ziche created the original `domeAFL_FOV_Stereo` shader for 3DS Max.
+- Roberto Ziche created the original "`domeAFL_FOV_Stereo`" shader for 3DS Max.
 - Luis Silva created the initial Arnold lens shader port for Softimage.
-- Andrew Hazelden is doing the ongoing port of the `DomemasterStereo` and `LatLongStereo` lens shader for Arnold on Maya/Softimage/Houdini.
-- Daniel Ott created the original 2D `domeAFL_FOV`, and `domeAFL_WxH` lens shaders for mental ray.
+- Andrew Hazelden is doing the ongoing port of the "`DomemasterStereo`" and "`LatLongStereo`" lens shader for Arnold on Maya/Softimage/Houdini.
+- Daniel Ott created the original 2D "`domeAFL_FOV`", and "`domeAFL_WxH`" lens shaders for mental ray.
 
 ## Version History ##
 
 ### Version 2.1 - 2016-09-06 ###
 
-Improved the Domemaster3D/Arnold for Maya integration. Updated the "ArnoldDomemaster3D.mod" Maya module file, updated the shelf tool items, and added a new "Arnold Domemaster3D" menu in the Maya rendering menu set.
+- Improved the Domemaster3D/Arnold for Maya integration. Updated the "ArnoldDomemaster3D.mod" Maya module file, updated the shelf tool items, and added a new "Arnold Domemaster3D" menu in the Maya rendering menu set.
 
 ### Version 1.7 - 2015-05-07 ###
 
-Updated the Maya shelf tools to add a new Automagic LatLong Stereo option
+- Updated the Maya shelf tools to add a new Automagic LatLong Stereo option
 
-Updated the python script that creates the Arnold LatLongStereo and DomeStereo cameras. The stereo rig manager defaultRig value is now switched automatically when a LatLongStereo or DomeStereo camera is created. This fixes an alignment issue that happened when the wrong stereo camera defaultRig was active when creating a new camera in Arnold.
+- Updated the python script that creates the Arnold LatLongStereo and DomeStereo cameras. The stereo rig manager defaultRig value is now switched automatically when a LatLongStereo or DomeStereo camera is created. This fixes an alignment issue that happened when the wrong stereo camera defaultRig was active when creating a new camera in Arnold.
 
-Updated the dome grid shape to use a full sphere as the default FOV value for the wireframe mesh geometry. This improves the rendering experience when a latlong shader is used.
+- Updated the dome grid shape to use a full sphere as the default FOV value for the wireframe mesh geometry. This improves the rendering experience when a latlong shader is used.
 
 ### Version 1.6.2 - 2015-04-08 ###
 
-Added the initial Cinema4D C4DtoA "res" support files for the lens shaders.
+- Added the initial Cinema4D C4DtoA "res" support files for the lens shaders.
 
 ### Version 1.6.1 - 2015-02-23 ###
 
-Updated the Windows builds to use Visual Studio 2013 for the Arnold .dll shader compiles.
+- Updated the Windows builds to use Visual Studio 2013 for the Arnold .dll shader compiles.
 
-Tweaked the LatLongStereo FOV code to improve the vertical FOV rendering issue. 
+- Tweaked the LatLongStereo FOV code to improve the vertical FOV rendering issue. 
 
-**Note:** The LatLongStereo shader currently expects a 2:1 aspect ratio render resolution for the output. The code to compensate for a non 2:1 rendered aspect ratio hasn't been finished yet so you will experience over-rendering of the vertical FOV if you render to an image with a 1:1 aspect ratio.
+- **Note:** The LatLongStereo shader currently expects a 2:1 aspect ratio render resolution for the output. The code to compensate for a non 2:1 rendered aspect ratio hasn't been finished yet so you will experience over-rendering of the vertical FOV if you render to an image with a 1:1 aspect ratio.
 
 ### Version 0.3 - 2015-01-31 ###
 
-Updated the Maya userSetup.py script to avoid a condition where the code was run twice at startup.
+- Updated the Maya "`userSetup.py`" script to avoid a condition where the code was run twice at startup.
 
-Updated the metadata files to include the "is_perspective" attribute to fix the Arnold error message "node "%s" is not a perspective camera, cannot use view-dependent subdivision". This change was done in reference to the Arnold Ticket #1646: [https://trac.solidangle.com/mtoa/ticket/1646#comment:9](https://trac.solidangle.com/mtoa/ticket/1646#comment:9)
+- Updated the metadata files to include the "is_perspective" attribute to fix the Arnold error message "node "%s" is not a perspective camera, cannot use view-dependent subdivision". This change was done in reference to the Arnold Ticket #1646: [https://trac.solidangle.com/mtoa/ticket/1646#comment:9](https://trac.solidangle.com/mtoa/ticket/1646#comment:9)
 
 ### Version 0.2 - 2014-12-20 ###
 
-Updated the minimum `Zero Parallax Sphere` and  `Zero Parallax Distance` values in the DomemasterStereo and LatLongStereo shaders to 0.001 to support smaller camera scales.
+- Updated the minimum "`Zero Parallax Sphere`", and  "`Zero Parallax Distance`" values in the DomemasterStereo and LatLongStereo shaders to 0.001 to support smaller camera scales.
 
 ### Version 0.1 - 2014-11-01 ###
 
-Initial Arnold support for Maya/Softimage/Houdini.
+- Initial Arnold support for Maya/Softimage/Houdini.
 
-Created `DomemasterStereo.mtd`, `DomemasterWxH`, and `LatLongStereo.mtd` documents for Maya and Houdini users.
+- Created "`DomemasterStereo.mtd`", "`DomemasterWxH.mtd`", and "`LatLongStereo.mtd`" documents for Maya and Houdini users.
 
-Created Maya stereo rig scripts for the LatLongStereo and DomemasterStereo lens shaders.
+- Created Maya stereo rig scripts for the LatLongStereo and DomemasterStereo lens shaders.
 
-Changed the attribute names to match the Domemaster Stereo Shader / Arnold conventions:
+- Changed the attribute names to match the Domemaster Stereo Shader / Arnold conventions:
 
-`Dome_Radius` is now named `zero_parallax_sphere`, and `dome_tilt` is now `forward_tilt` based upon the fulldome NING discussion.
+-  The "`Dome_Radius`" control is now named "`zero_parallax_sphere`", and "`dome_tilt`" is now "`forward_tilt`" based upon the fulldome NING discussion.
