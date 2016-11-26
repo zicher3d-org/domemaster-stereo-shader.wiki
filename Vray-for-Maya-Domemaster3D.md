@@ -10,7 +10,7 @@
     +    [Removing a Lens Shader](#removing-a-lens-shader)
 *    [Maya Shader Installation](#maya-shader-installation)
     +    [Windows 64-bit](#windows-64-bit)
-    +    [macOS 64-bit](#macOS-64-bit)
+    +    [macOS 64-bit](#macos-64-bit)
     +    [Linux 64-bit](#linux-64-bit)
 *    [Compiling Instructions](#compiling-instructions)
     +    [Windows 64-bit](#windows-64-bit-compile)
@@ -43,17 +43,17 @@ There is now a custom VrayDomemaster3D shelf that makes it easier to use the Dom
 
 You can add a custom Vray lens shader to a Maya camera using the **VRay Extra Attributes** feature. 
 
-To turn a normal camera into a DomemasterStereo or LatLongStereo formatted camera, select the camera's shape node in the Attribute Editor window. Open the `Attributes > VRay` menu, and select either the `DomemasterStereo camera` or `LatLongStereo camera` items. 
+To turn a normal camera into a DomemasterStereo or LatLongStereo formatted camera, select the camera's shape node in the Attribute Editor window. Open the **Attributes > VRay** menu, and select either the "`DomemasterStereo camera`" or "`LatLongStereo camera`" items. 
 
-At this point you can turn ON the lens shader by scrolling down to the bottom of the Attribute Editor window and expanding the `Extra VRay Attributes` section. Then enable the appropriate `Treat as a Vray DomemasterStereo` or `Treat as a Vray LatLongStereo Cam` checkbox.
+At this point you can turn ON the lens shader by scrolling down to the bottom of the Attribute Editor window and expanding the "`Extra VRay Attributes`" section. Then enable the appropriate "`Treat as a Vray DomemasterStereo`" or "`Treat as a Vray LatLongStereo Cam`" checkbox.
 
 ### VRay Post Translate Python Script ###
 
-When the `DomemasterStereo` or `LatLongStereo` Vray Extra Attribute section is enabled with the checkbox a new Vray Render Settings **Mel/Python Callbacks** `Post Translate Python Script` entry is added automatically that allows the `DomemasterStereo` and `LatLongStereo` lens shaders to work in the Maya Render View and the Vray Frame Buffer window.
+When the "`DomemasterStereo`" or "`LatLongStereo`" Vray Extra Attribute section is enabled with the checkbox a new Vray Render Settings **Mel/Python Callbacks** `Post Translate Python Script` entry is added automatically that allows the "`DomemasterStereo`" and "`LatLongStereo`" lens shaders to work in the Maya Render View and the Vray Frame Buffer window.
 
 ![Post Translate Python Script](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/post-translate-python-script.png)
 
-The `Post Translate Python Script` field is set to use the following python code:
+The "`Post Translate Python Script`" field is set to use the following python code:
 
     import domeVrayRender
     reload(domeVrayRender)
@@ -67,10 +67,9 @@ The `Post Translate Python Script` field is set to use the following python code
 
 ![VRay LatLongStereo Camera](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_LatLongStereoCamera.png)
 
-
 ### <a name="removing-a-lens-shader"></a>Removing a Lens Shader ###
 
-You can remove a vray lens shader from a Maya camera by opening the `Attributes > VRay` menu and unchecking the specific lens shader. This will remove the lens shader's attributes that are listed in the `Extra VRay Attributes` section.
+You can remove a vray lens shader from a Maya camera by opening the **Attributes > VRay** menu and unchecking the specific lens shader. This will remove the lens shader's attributes that are listed in the `Extra VRay Attributes` section.
 
 ![Adding Extra Attributes](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray-extra-attributes.png)
 
@@ -104,30 +103,24 @@ Vray Script Files:
     attributeGroups.txt
     vrayAEFunctions.mel
     domeVrayRender.py
-    
 
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-**Step 3.**
-Copy the icon files to your user account's Maya icon folder:
+**Step 4.** Copy the icon files to your user account's Maya icon folder:
 
 `C:\Users\<User Account>\Documents\maya\<Version>\prefs\icons`
 
-**Step 4.**
-Copy the Maya script files to your user account's Maya scripts folder, or a shared Maya scripts folder:
+**Step 5.** Copy the Maya script files to your user account's Maya scripts folder, or a shared Maya scripts folder:
 
 `C:\Users\<User Account>\Documents\maya\<Version>\scripts`
 
-**Step 5.**
-Copy the Maya shelf files to your user account's Maya shelf folder:
+**Step 6.** Copy the Maya shelf files to your user account's Maya shelf folder:
 
 `C:\Users\<User Account>\Documents\maya\<Version>\prefs\shelves`
 
-
 ### <a name="macOS-64-bit"></a>macOS 64-bit ###
 
-**Step 1.**
-Copy the .so files to the vray-plugins directory:  
+**Step 1.** Copy the .so files to the vray-plugins directory:  
 
 `/Applications/Autodesk/maya<Version>/vray/vrayplugins`
 
@@ -136,8 +129,7 @@ Vray Plugin Files:
     vray_DomemasterStereo.so
     vray_LatLongStereo.so
 
-**Step 2.**
-Copy the Vray script files to the Vray scripts folder:  
+**Step 2.** Copy the Vray script files to the Vray scripts folder:  
 
 `/Applications/Autodesk/maya<Version>/vray/scripts`
 
@@ -148,31 +140,24 @@ Vray Script Files:
     attributeGroups.txt
     vrayAEFunctions.mel
     domeVrayRender.py
-    
 
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-**Step 3.**
-Copy the icon files to your user account's Maya icon folder:
+**Step 3.** Copy the icon files to your user account's Maya icon folder:
 
 `~/Library/Preferences/Autodesk/maya/<Version>/prefs/icons`
 
-**Step 4.**
-Copy the Maya script files to your user account's Maya scripts folder, or a shared Maya scripts folder:
+**Step 4.** Copy the Maya script files to your user account's Maya scripts folder, or a shared Maya scripts folder:
 
 `~/Library/Preferences/Autodesk/maya/<Version>/scripts`
 
-**Step 5.**
-Copy the Maya shelf files to your user account's Maya shelf folder:
+**Step 5.** Copy the Maya shelf files to your user account's Maya shelf folder:
 
 `~/Library/Preferences/Autodesk/maya/<Version>/prefs/shelves`
 
-
-
 ### <a name="linux-64-bit"></a>Linux 64-bit ###
 
-**Step 1.**
-Copy the .so files to the vray-plugins directory:  
+**Step 1.** Copy the .so files to the vray-plugins directory:  
 
 `/usr/Autodesk/Maya<Version>/vray/vrayplugins/`
 
@@ -181,8 +166,7 @@ Vray Plugin Files:
     vray_DomemasterStereo.so
     vray_LatLongStereo.so
 
-**Step 2.**
-Copy the Vray script files to the Vray scripts folder:  
+**Step 2.** Copy the Vray script files to the Vray scripts folder:  
 
 `/usr/Autodesk/Maya<Version>/vray/scripts`
 
@@ -196,18 +180,15 @@ Vray Script Files:
     
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-**Step 3.**
-Copy the icon files to your user account's Maya icon folder:
+**Step 3.** Copy the icon files to your user account's Maya icon folder:
 
 `~/maya/<Version>/prefs/icons`
 
-**Step 4.**
-Copy the Maya script files to your user account's Maya scripts folder, or a shared Maya scripts folder:
+**Step 4.** Copy the Maya script files to your user account's Maya scripts folder, or a shared Maya scripts folder:
 
 `~/maya/<Version>/scripts`
 
-**Step 5.**
-Copy the Maya shelf files to your user account's Maya shelf folder:
+**Step 5.** Copy the Maya shelf files to your user account's Maya shelf folder:
 
 `~/maya/<Version>/prefs/shelves`
 
@@ -228,33 +209,26 @@ Copy the Maya shelf files to your user account's Maya shelf folder:
 `vray_DomemasterStereo.vcxproj`  
 `vray_LatLongStereo.vcxproj`  
 
-
 If you are running an older version of Visual Studio you can use the legacy Microsoft Developer Studio project file:  
 
 `vray_DomemasterStereo.dsp`  
 `vray_LatLongStereo.dsp`  
 
+### <a name="macOS-64-bit-compile"></a>macOS 64-bit Compile ###
 
-### <a name="macOS-64-bit-compile"></a>macOS X 64-bit Compile ###
+The first version of Vray for macOS support has been added to the lens shaders. macOS 10.9 Mavericks or 10.10 Yosemite is required to use the lens shaders.
 
-The first version of Vray for Mac OS X support has been added to the lens shaders. Mac OS X 10.9 Mavericks or 10.10 Yosemite is required to use the lens shaders.
+**Step 1.** Install Xcode.
 
-**Step 1.**
-Install Xcode.
+**Step 2.** Open a new terminal window and cd into the source code folder.
 
-**Step 2.**
-Open a new terminal window and cd into the source code folder.
+**Step 3.** Copy the Vray SDK Lib and Include files into the matching folders located next to the source code files.
 
-**Step 3.**
-Copy the Vray SDK Lib and Include files into the matching folders located next to the source code files.
-
-**Step 4.**
-Use the Mac OS X makefile to compile a new `vray_DomemasterStereo.so` and `vray_LatLongStereo.so` shader:  
+**Step 4.** Use the macOS makefile to compile a new `vray_DomemasterStereo.so` and `vray_LatLongStereo.so` shader:  
 
 `make -f MakefileMavericks.osx`
 
-**Step 5.**
-You can check your compiled .so architecture with the following commands:
+**Step 5.** You can check your compiled .so architecture with the following commands:
 
 You can check your compiled .so architecture with the following commands:
 
@@ -264,19 +238,14 @@ You can check your compiled .so architecture with the following commands:
 	otool -L libvray_DomemasterStereo.so  
 	lipo -info libvray_DomemasterStereo.so 
 
-
 ### <a name="linux-64-bit-compile"></a>Linux 64-bit Compile ###
 
-**Step 1.**
-Install GCC.
+**Step 1.** Install GCC.
 
-**Step 2.**
-Open a new terminal window and cd into the source code folder.
+**Step 2.** Open a new terminal window and cd into the source code folder.
 
-**Step 3.**
-Copy the Vray SDK Lib and Include files into the matching folders located next to the source code files.
+**Step 3.** Copy the Vray SDK Lib and Include files into the matching folders located next to the source code files.
 
-**Step 4.**
-Use the Linux makefile to compile a new `vray_DomemasterStereo.so` and `vray_LatLongStereo.so` shader:  
+**Step 4.** Use the Linux makefile to compile a new `vray_DomemasterStereo.so` and `vray_LatLongStereo.so` shader:  
 
 `make -f Makefile`
