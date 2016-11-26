@@ -1,6 +1,6 @@
 The Dome Viewer tool creates an immersive fulldome and panoramic image + movie viewer.
 
-# Table of Contents  #
+## Table of Contents  ##
 - [DomeViewer for Softimage Introduction](#domeviewer-for-softimage-introduction)
 - [DomeViewer for Maya Introduction](#domeviewer-for-maya-introduction)
   * [Dome Viewer User Interface](#dome-viewer-user-interface)
@@ -9,13 +9,13 @@ The Dome Viewer tool creates an immersive fulldome and panoramic image + movie v
 - [Dome Viewer Example Video](#dome-viewer-example-video)
 - [Special Thanks](#special-thanks)
 
-# DomeViewer for Softimage Introduction #
+## DomeViewer for Softimage Introduction ##
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer_xsi.png)
 
 The DomeViewer tool creates an immersive fulldome image+movie viewer in Softimage. You can use the "Clips" property editor window to change the media file displayed on the fulldome viewer mesh. The DomeViewer toolbar button makes it easy to explore high resolution domemaster angular fisheye formatted still images, and video files.
 
-# DomeViewer for Maya Introduction #
+## DomeViewer for Maya Introduction ##
 
 ![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/Fulldome_Image_Viewer_With_Grids.png)
 
@@ -61,13 +61,13 @@ The dome viewer tool supports the following media formats:
 - qt available on Mac OS X  
 - avi available on Windows  
 
-# Dome Viewer User Interface #
+## Dome Viewer User Interface ##
 
 This is a screenshot of the DomeViewer GUI. The window is dockable so you can have the window floating or stuck to the left or right side of your Maya user interface.
 
 ![DomeViewer Window](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-v1.9.png)
 
-## Panorama Options ##
+### Panorama Options ###
 
 ![Panorama Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/panorama-options.png)
 
@@ -75,7 +75,7 @@ The **Panorama Format** options menu allows you to choose the type of panoramic 
 
 A small thumbnail image is used to show what a sample image looks like in each panoramic format type.
 
-## Media Loading Options ##
+### Media Loading Options ###
 
 ![Media Loading](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/media-loading-options.png)
 
@@ -87,7 +87,7 @@ If you want to display a high resolution animation in the Dome Viewer it is reco
 
 The folder icon next to the **Image Name** field allows you to select media from your hard drive.
 
-## Viewer Options ##
+### Viewer Options ###
 
 ![Viewer Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/viewer-options.png)
 
@@ -99,7 +99,7 @@ The **Field of View** control adjusts the panoramic camera's field of view in de
 
 The **Color Tint** swatch allows you to apply a subtle color correction / color gain to the panoramic image. This can be used to add warmth to a sunrise scene or adjust for a color cast in the image. You can adjust the Image Exposure and Color Tint settings later by opening the Outliner, selecting the domeViewer item, and then changing the settings in the Attribute Editor's Extra Attributes section.
 
-## Time Controls ##
+### Time Controls ###
 
 ![Time Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/enhanced-time-controls.png)
 
@@ -111,7 +111,7 @@ The **Start Frame** and **End Frame** allow you to choose what part of the anima
 
 The **Interactive Preview Cache** menu item enables RAM caching for the image sequence/movie. Once the sequence has loaded and played through the active start to end frame range the RAM caching will dramatically accelerate the playback speed.
 
-## Extra Controls ##
+### Extra Controls ###
 
 ![Extra Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/extra-controls.png)
 
@@ -127,7 +127,7 @@ The **Show Focal Length in HUD** checkbox will turn on the current focal length 
 
 The **Flip the Panoramic Image** checkbox will mirror the panoramic image so you are viewing the texture map as if it was an environmental reflection map. This effect is done by scaling the domeViewer shape `(scaleX * -1)`.
 
-## Buttons ##
+### Buttons ###
 
 ![Buttons](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/buttons.png)
 
@@ -137,7 +137,7 @@ The **Create Viewer** button adds an immersive viewer to the scene.
 
 The **Load Image in Render View** button loads the current image that is listed in the **Image Name** text field in the Render View window. The image is auto-sized to fit the Render View window size. You can view the image at the native resolution by pressing the 1:1 button in the Render View toolbar.
 
-## View Navigation Controls ##
+### View Navigation Controls ###
 
 ![Viewer Nav Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/view-controls.png)
 
@@ -147,7 +147,7 @@ The **Roll** command makes it easy to simulate an "over the shoulder" style head
 
 The **Zoom** control allows you to simulate different focal lengths when using the dome viewer. This control modifies the active camera shape node's focal length setting.
 
-# Editing the Extra Attributes #
+## Editing the Extra Attributes ##
 
 You can change the Dome Viewer's display mode, Exposure, Color Tint, and Transparency settings after creation using the Attribute Editor window. 
 
@@ -161,13 +161,13 @@ The **Double Sided Shading** controls allow you to apply backface culling to the
 
 ![Culling Enabled](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-backface-culling.png)
 
-# Dome Viewer Example Video #
+## Dome Viewer Example Video ##
 
 This is video clip that shows a preview of the Dome Viewer features.
 
 [http://www.youtube.com/watch?v=hfIIDKswLm4&hd=1](http://www.youtube.com/watch?v=hfIIDKswLm4&hd=1)
 
-# Special Thanks #
+## Special Thanks ##
 
 I would like to thank Aaron Bradbury for the fulldome alignment grid:
 [http://www.luniere.com/2013/03/07/hi-res-fulldome-alignment-grid/](http://www.luniere.com/2013/03/07/hi-res-fulldome-alignment-grid/)
