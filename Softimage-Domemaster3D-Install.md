@@ -1,10 +1,10 @@
-# Domemaster3D for Softimage #
+## Domemaster3D for Softimage ##
 
 ![Using Domemaster3D](http://www.andrewhazelden.com/projects/domemaster3D/softimage/Using-the-domemaster3D-lens-shader.png)
 
 The domemaster3D lens shader works with the mental ray renderer in Softimage.
 
-## Introduction ##
+### Introduction ###
 
 The Domemaster3D Stereo Lens Shader is a custom mental ray shader that creates a stereoscopic 3D fisheye image. The lens shader provides advanced controls to optimize the viewing experience for stereoscopic dome renderings. 
 
@@ -18,9 +18,9 @@ This shader is based upon Roberto Ziche's `DomeAFL_FOV_Stereo` lens shader for 3
 
 This is the user interface for the Domemaster3d lens shader. The `DomeAFL_FOV_Stereo` node allows you to render stereoscopic images for use in fulldome productions.
 
-## Domemaster3D for Softimage Release History ##
+### Domemaster3D for Softimage Release History ###
 
-### Version 1.6 - October, 2014 ###
+#### Version 1.6 - October, 2014 ####
 
 - Added a "`LatLong_Stereo`" rendering shader for creating spherical formatted stereoscopic output. 
 
@@ -32,39 +32,39 @@ This is the user interface for the Domemaster3d lens shader. The `DomeAFL_FOV_St
 
 - Updated the "`domeAFL_FOV_Stereo`" camera rig and SPDL files
 
-### Version 1.4 Beta 4 - March 23, 2014 ###
+#### Version 1.4 Beta 4 - March 23, 2014 ####
 
 - Updated the Starglobe script to add realtime openGL and rendertime polygon subdivision smoothing on the "starry sky" quadsphere mesh.
 
 - Added a DomeViewer toolbar button that creates a fulldome media viewer in Softimage. You can use the tool to review domemaster angular fisheye images, or video files.  
 
-### Version 1.4 Beta 3 - March 4, 2014 ###
+#### Version 1.4 Beta 3 - March 4, 2014 ####
 
 - Updated the toolbar scripts to stop Softimage from opening the floating property windows when the python button scripts are launched. This significantly reduces the floating window clutter.
 
-### Version 1.4 Beta 2 - March 3, 2014 ###
+#### Version 1.4 Beta 2 - March 3, 2014 ####
 
 - Improved the toolbar with a revised stereo camera rig, and improved starglobe tool, added a reference grid, an automagic fulldome tool, and new resolution presets. 
 
-- Fixed an outstanding issue with the `domeAFL_FOV` spdl file so the 2D lens shader works correctly.
+- Fixed an outstanding issue with the "`domeAFL_FOV`" spdl file so the 2D lens shader works correctly.
 
-### Version 1.4 Beta 1 - February 24, 2014 ###
+#### Version 1.4 Beta 1 - February 24, 2014 ####
 
 - Ported the Domemaster3D shelf from Maya to Softimage, added a Softimage version of the Starglobe tool.
 
-### Version 1.1 - January 23, 2014 ###
+#### Version 1.1 - January 23, 2014 ####
 
 - The domeAFL library has been recompiled to match the shader binary in the Maya and 3DS Max release and the latlong_lens shader has been added to the addon.
 
-### Version 1.0 - June 15, 2012 ###
+#### Version 1.0 - June 15, 2012 ####
 
 - This is the beta version of the Domemaster3D Lens Shader for Softimage. It has been tested with Softimage 2013 64-bit on Windows 7.
 
-## User Generated Movies ##
+### User Generated Movies ###
 
 Here are a few interesting projects created by artists using the Domemaster3D shader.
 
-### XETROV short film by Max Crow ###
+#### XETROV short film by Max Crow ####
 
 Xterov was created using the `DomeAFL_FOV` shader with Softimage XSI and ICE.
 
@@ -72,8 +72,9 @@ Xterov was created using the `DomeAFL_FOV` shader with Softimage XSI and ICE.
 
 [http://vimeo.com/51792909](http://vimeo.com/51792909)
 
-## Installation Instructions ##
-### Softimage on Windows ###
+### Installation Instructions ###
+
+#### Softimage on Windows ####
 
 Open Softimage.
 
@@ -91,7 +92,7 @@ In the file dialogue select the file **domemaster3D.xsiaddon**. This is the add-
 
 The files that are contained in the **domemaster3D.xsiaddon** package will be listed in the Install Add-On window. Click the **Install** button to load the Domemaster3D files. 
 
-By default the files will be copied into the folder:
+**By default the files will be copied into the folder:**
 
 `C:\Users\Autodesk\Softimage_2013\Addons\domemaster3D`
 
@@ -114,9 +115,9 @@ You should now have the following new lens shaders:
 
 The Render Tree preset manager lists the available lens shaders.
 
-## How to add a Lens Shader in Softimage ##
+### How to add a Lens Shader in Softimage ###
 
-### Select Your Camera ###
+#### Select Your Camera ####
 
 Open the explorer window to view all of the cameras in the current scene. The hotkey is **Ctrl-8**.
 
@@ -124,7 +125,7 @@ Next, select a camera in the explorer window.
 
 Press **Alt-Enter** to open the Scene_Root:Camera:Camera editor window
 
-### Choose Your Lens Shader ###
+#### Choose Your Lens Shader ####
 
 In the Camera Editor window click on the "Lens Shaders" tab. This view lists lens shaders currently applied to your camera.
 
@@ -140,8 +141,7 @@ Pick one of the lens shaders from the pop-up menu such as "`domeAFL_FOV_Stereo`"
 
 Choose a lens shader from the pop-up menu.
 
-
-## LatLong Stereo Shader Controls ##
+### LatLong Stereo Shader Controls ###
 
 The Domemaster3D v1.6 release has added a new `LatLong_Stereo` node that makes it easy to render spherical stereoscopic images. 
 
@@ -167,7 +167,7 @@ You can access the controls by expanding the `LatLongStereoCamera_Root` object i
 
 **Zenith Mode**: This attribute allows you to adjust the `LatLong Stereo` lens shader to work with either a horizontal orientation (Zenith Mode Off), or an upwards / vertical orientation (Zenith Mode ON) that lines up with the upright view orientation of the DomeAFL_FOV / Domemaster Stereo shaders.
 
-## Domemaster3D Lens Shader Controls ##
+### Domemaster3D Lens Shader Controls ###
 
 ![A screenshot of the Domemaster3D Softimage GUI](http://www.andrewhazelden.com/projects/domemaster3D/wiki/softimage/domemaster3d_controls.png)
 
@@ -197,7 +197,7 @@ Maps used for the various multipliers and tilt settings will have to be custom m
 
 **Vertical Mode**: Enables the vertical dome mode which automatically adjusts the head turn setting and adds a turn compensation for the upper and lower part of the dome. It's a simplified and optimized version of the Dome Tilt Compensation with a 90 degree tilt angle, but with a different automatic handling of the top and bottom pinch correction. It is faster and easier to use.
 
-## Node connections ##
+### Node connections ###
 
 ![Render Tree](http://www.andrewhazelden.com/projects/domemaster3D/softimage/Render-Tree-view.png)
 
@@ -217,9 +217,8 @@ Set the "`mib_texture_vector`" selspace value to 4 to map the texture to screen 
     mib_texture_filter_lookup.out -> Color_to_Scalar.input -> rob_lookup_background.tex
     
     rob_lookup_background.out -> Camera Lens Shader.item
-    
 
-## How to make the custom map connections ##
+### How to make the custom map connections ###
 
 Start by placing your texture maps for controlling the camera separation and turn maps in the "Pictures" folder for your current Softimage project.
 
@@ -227,13 +226,13 @@ Select your current camera and open the Render tree. The hotkey is **Shift-7**.
 
 In the Render Tree toolbar click the update icon (circular arrows) to load the current nodes in the Render Tree view. Display the preset manager view.
 
-###  Connect the Domemaster 3D Shader ###
+####  Connect the Domemaster 3D Shader ####
 
 Scroll down in the Render tree sidebar to the SPDL Shaders -> lens section. Add a `domeAFL_FOV_stereo` shader to the work area.
 
 Connect "`domeAFL_FOV_Stereo.out`" to the Camera Lens Shaders.item
 
-### Let's create the supporting nodes for the custom separation map ###
+#### Let's create the supporting nodes for the custom separation map ####
 
 The "`rob_lookup_background`" shader lets you preview your camera coordinate space Separation and Head Turn Map textures before you map them to the domemaster shader `DomeAFL_FOV_Stereo` node.
 
@@ -269,7 +268,7 @@ To see the results of the "`rob_lookup_background`" shader you need to click the
 
 This is what the "`rob_lookup_background`" shader looks like with a separation map applied.
 
-### Example Domemaster3D Softimage Scenes ###
+#### Example Domemaster3D Softimage Scenes ####
 
 ![Sample Project Files](http://www.andrewhazelden.com/projects/domemaster3D/softimage/sample-project-files.png)
 
@@ -286,7 +285,7 @@ The Domemaster3D Softimage add-on comes with a few examples.
 - `latlong_project_softimage_2014sp1.zip`
   - `latlong_scene_2014SP1.scn`
 
-### Creating a Stereo Camera Rig ###
+#### Creating a Stereo Camera Rig ####
 
 ![Create a new stereo camera](http://www.andrewhazelden.com/projects/domemaster3D/softimage/create-a-new-stereo-camera.png)
 
@@ -328,7 +327,7 @@ These are the settings I used for the **center camera** in the stereo rig.
 
 You can render a "center" camera view by setting the "`DomeAFL_FOV_Stereo`" node to "Center" for the lens shader connected to the StereoCamera view.
 
-### Rendering the Passes ###
+#### Rendering the Passes ####
 
 You can render the Center, Left and Right camera passes at the same time by using the Render Manager.
 
