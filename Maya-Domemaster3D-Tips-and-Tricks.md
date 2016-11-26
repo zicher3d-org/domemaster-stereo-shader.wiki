@@ -12,7 +12,7 @@
 
 When you set up a new Maya project you need to add either a [Fulldome](Maya-DomeAFL_FOV_Stereo) or [LatLong](Maya-LatLong_Stereo) camera to the scene using one of the Domemaster3D Shelf tools. The shelf tools will automatically link in a set of screen space stereo control texture maps to the lens shaders that allow you to sculpt the stereo depth settings. The control texture maps are stored in the Domemaster3D shader's sourceimage folder by default:
 
-After you install the Domemaster3D shader for Maya you will find the default images in the `C:\Program Files\Domemaster3D\sourceimages folder` on Windows, or the `/Applications/Domemaster3D/sourceimages` folder on Mac OS X, or the `/opt/Domemaster3D/sourceimages` folder on Linux.
+After you install the Domemaster3D shader for Maya you will find the default images in the `C:\Program Files\Domemaster3D\sourceimages folder` on Windows, or the `/Applications/Domemaster3D/sourceimages` folder on macOS, or the `/opt/Domemaster3D/sourceimages` folder on Linux.
 
 If you used the Domemaster3D shelf tools to add either a fulldome stereo or LatLong stereo camera rig you will also notice a set of entries in the Pre Render MEL and Post-Render MEL section in the Render Settings window. These settings are used to prepare the stereo camera rig for rendering and the attributes are explained in more detail on the [Fulldome](Maya-DomeAFL_FOV_Stereo#pre-and-post-render-mel-scripts) or [LatLong](Maya-LatLong_Stereo#pre-and-post-render-mel-scripts) shader's wiki pages in the section titled `Pre and Post Render MEL Scripts`.
 
@@ -102,7 +102,7 @@ If the default textures are missing when you open a scene you will get a mental 
     // Error: (mental ray) : {TEXS}/sourceimages/separation_map.png: registry entry {TEXS} not found // 
 
 
-To fix the error you need to make sure the Domemaster3D textures are in the `C:\Program Files\Domemaster3D\sourceimages` folder on Windows or the `/Applications/Domemaster3D/sourceimages` folder on Mac OS X. It is possible to copy the default textures into your current project's sourceimages directory and tell Maya to refresh your scene. 
+To fix the error you need to make sure the Domemaster3D textures are in the `C:\Program Files\Domemaster3D\sourceimages` folder on Windows or the `/Applications/Domemaster3D/sourceimages` folder on macOS. It is possible to copy the default textures into your current project's sourceimages directory and tell Maya to refresh your scene. 
 
 If you get a missing texture error you can refresh your active scene either:
 
