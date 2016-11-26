@@ -1,6 +1,6 @@
 The Dome Viewer tool creates an immersive fulldome and panoramic image + movie viewer.
 
-## Table of Contents  ##
+## Table of Contents ##
 - [DomeViewer for Softimage Introduction](#domeviewer-for-softimage-introduction)
 - [DomeViewer for Maya Introduction](#domeviewer-for-maya-introduction)
   * [Dome Viewer User Interface](#dome-viewer-user-interface)
