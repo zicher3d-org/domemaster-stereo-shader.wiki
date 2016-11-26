@@ -81,7 +81,7 @@ A small thumbnail image is used to show what a sample image looks like in each p
 
 The **Media Type** options menu allows you to choose the type of imagery you want to load in the viewer. You can choose between Still Image, Image Sequence, and Movie File.
 
-When you set the **Media Type** to the Movie File setting a *movie* node is added to the Dome Viewer shading network. On Windows the movie playback node supports AVI files. On Mac OS X the movie playback node supports Quicktime .mov and .qt files.
+When you set the **Media Type** to the Movie File setting a **movie** node is added to the Dome Viewer shading network. On Windows the movie playback node supports AVI files. On Mac OS X the movie playback node supports Quicktime .mov and .qt files.
 
 If you want to display a high resolution animation in the Dome Viewer it is recommended to use the image sequence option over the movie file.
 
@@ -117,7 +117,7 @@ The **Interactive Preview Cache** menu item enables RAM caching for the image se
 
 The **Connect Alpha Channel** checkbox allows you to load panoramic imagery in the viewport with the transparent information from the alpha channel passed through to the base surface material. The checkbox is disabled by default so you can easily view panoramic renderings that have been rendered with a transparent sky region by mental ray's physical sky and sun or Image Based lighting modes and still see the sky in the DomeViewer tool.
 
-If the 180 degree fulldome mode is enabled you have the option of using the *Bradbury Alignment Grid*. This high resolution grid pattern allows you to precisely work out the placement of fulldome imagery in a calibrated space.
+If the 180 degree fulldome mode is enabled you have the option of using the **Bradbury Alignment Grid**. This high resolution grid pattern allows you to precisely work out the placement of fulldome imagery in a calibrated space.
 
 You can control the visibility and transparency of the Bradbury alignment grid by selecting the domeViewerGrid object's transform node in the outliner and editing the values in the Attribute Editor's Extra Attributes section.
 
@@ -125,13 +125,15 @@ The **Link Panorama to Camera** checkbox is useful if you are trying to navigate
 
 The **Show Focal Length in HUD** checkbox will turn on the current focal length HUD (Heads Up Display) message in the viewport. This is handy if you are trying to dynamically adjust the zoom level in the viewport using the **Zoom** view navigation control or the panoramic camera shape's focal length attribute.
 
-The **Flip the Panoramic Image** checkbox will mirror the panoramic image so you are viewing the texture map as if it was an environmental reflection map. This effect is done by scaling the domeViewer shape (scaleX * -1).
+The **Flip the Panoramic Image** checkbox will mirror the panoramic image so you are viewing the texture map as if it was an environmental reflection map. This effect is done by scaling the domeViewer shape `(scaleX * -1)`.
 
 ## Buttons ##
 
 ![Buttons](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/buttons.png)
 
-The **Create Viewer** button adds an immersive viewer to the scene. *Note:* It is important to save your current scene before running this command as Maya won't ask you to save any unsaved changes before loading the DomeViewer.
+The **Create Viewer** button adds an immersive viewer to the scene.
+
+**Note:** It is important to save your current scene before running this command as Maya won't ask you to save any unsaved changes before loading the DomeViewer.
 
 The **Load Image in Render View** button loads the current image that is listed in the **Image Name** text field in the Render View window. The image is auto-sized to fit the Render View window size. You can view the image at the native resolution by pressing the 1:1 button in the Render View toolbar.
 
