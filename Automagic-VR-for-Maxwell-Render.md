@@ -1,10 +1,11 @@
 ## Overview ##
 
-The `automagicLatLongStereo.py` script is used to quickly prepare your Maxwell Studio mxs scenes for rendering immersive 360&deg; LatLong Stereo VR content.
+The "`automagicLatLongStereo.py`" script is used to quickly prepare your Maxwell Studio mxs scenes for rendering immersive 360&deg; LatLong Stereo VR content.
 
 ![Script Screenshot](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/automagic_screenshot.png)
 
 ## Download the Script ##
+
 You can download version 0.3 of the Automagic VR for Maxwell Render script here:
 
 [automagic_vr_for_maxwell_studio.zip](http://www.andrewhazelden.com/projects/domemaster3D/maxwell/automagic_vr_for_maxwell_studio.zip)
@@ -33,14 +34,13 @@ or
 
 ## How do I use the script? ##
 
-Step 1.
-Edit your Maxwell MXS scene file so there is only one camera. Set the focus distance on the camera to target the exact location in the scene that you want to use as the stereo camera rig's zero parallax distance (which is the convergence point for the left and right eyes). Then add the LatLong Stereo lens shader to the camera. 
+**Step 1.** Edit your Maxwell MXS scene file so there is only one camera. Set the focus distance on the camera to target the exact location in the scene that you want to use as the stereo camera rig's zero parallax distance (which is the convergence point for the left and right eyes). Then add the LatLong Stereo lens shader to the camera. 
 
 ![Maxwell Studio](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/mxs_in_maxwell_studio.png)
 
-Step 2. Launch PyMaxwell and open up the "`automagicLatLongStereo.py`" python script.
+**Step 2.** Launch PyMaxwell and open up the "`automagicLatLongStereo.py`" python script.
 
-Step 3. Customize the settings in the script.
+**Step 3.** Customize the settings in the script.
 
 ![Edit the Script](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/pymaxwell_script_editing.png)
 
@@ -59,7 +59,6 @@ If you wanted to render the left and right views automatically you would set the
     rightView = 1
     centerView = 0
 
-
 If you wanted to render just the center camera view automatically you would set the code to:
 
     # Camera Views to Render
@@ -69,8 +68,7 @@ If you wanted to render just the center camera view automatically you would set 
     rightView = 0
     centerView = 1
 
-
-Step 4. Select the **Script > Run** menu item in PyMaxwell.
+**Step 4.** Select the **Script > Run** menu item in PyMaxwell.
 
 ![Run the Script](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/pymaxwell_run_script.png)
 
