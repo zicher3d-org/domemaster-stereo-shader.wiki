@@ -1,40 +1,40 @@
-# Introduction #
+## Introduction ##
 
 The Dome Diagnostics tool provides a markdown formatted report log that analyses your current Maya session information using a MEL script. It is a powerful tool that can help troubleshoot configuration issues with hardware, networking, mapped network drives, environment variables, Maya scene files, Maya plugins, and 3rd party renderers.
 
 ![Diagnostics Log in Stackedit](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-stackedit.png)
 
 
-# Launching the Diagnostics Tool #
+## Launching the Diagnostics Tool ##
 
 After you run the Dome Diagnostics tool a log is saved to your desktop. If you have notepad++ installed on your system, the log file will be opened in a new notepad++ window.
 
 
-## Domemaster3D Shelf Item ##
+### Domemaster3D Shelf Item ###
 
 The Dome Diagnostics tool can be launched from the Domemaster3D shelf by clicking on the `Diag` shelf icon.
 
-![Dome Diag Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-shelf-item.png) 
+![Dome Diag Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-shelf-item.png)
 
-## Domemaster3D Menu Item ##
+### Domemaster3D Menu Item ###
 
 If you switch to the Rendering menu set, you can open the Domemaster3D menu and select the `Create Diagnostics Report` menu item.
 
 ![Diagnostics Menu Item](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-menu-item.png)
 
-## Launching domeDiagnostics.mel in MayaBatch ##
+### Launching domeDiagnostics.mel in MayaBatch ###
 
 ![Maya Batch Windows Command Prompt](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/maya-batch-command-prompt-windows.png)
 
-It is possible to launch the diagnostics tool from the command line using the terminal / command prompt window. This can be handy if you are using SSH or screen sharing to investigate render node issues. 
+It is possible to launch the diagnostics tool from the command line using the terminal / command prompt window. This can be handy if you are using SSH or screen sharing to investigate render node issues.
 
-### Windows Diagnostics ###
+#### Windows Diagnostics ####
 
 Here is an example using Maya Batch with the domeDiagnostics() MEL function on Windows:
 
     mayabatch -script "C:\Program Files\Domemaster3D\maya\common\scripts\domeDiagnostics.mel" -command "domeDiagnostics();"
 
-### Mac Diagnostics ###
+#### Mac Diagnostics ####
 
 Here is an example using Maya Batch with the domeDiagnostics() MEL function on Mac OS X. The Mac example assumes you are using the Autodesk Maya provided terminal file "Maya Terminal.term", or you have added the mayabatch program folder to your system path variable using your ~/.bash_profile document.
 
@@ -47,7 +47,7 @@ Here is an example using Maya Batch with the domeDiagnostics() MEL function on L
     mayabatch -script "/opt/Domemaster3D/maya/common/scripts/domeDiagnostics.mel" -command "domeDiagnostics();"
 
 
-# Diagnostics Report #
+## Diagnostics Report ##
 
 The DomeDiagnostics function creates a dynamically generated report using Maya and MEL scripting with the following Maya specific outputs:
 
@@ -221,7 +221,7 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
   - `VRAY_AUTH_CLIENT_FILE_PATH`  
   - `VRAY_FOR_MAYA_DRLISTS_PATH`  
   - `VRAY_FOR_MAYA_DRPORT`  
-  - `VRAY_ADVANCED_UI` 
+  - `VRAY_ADVANCED_UI`
   - `VRAY_FOR_MAYA2010_MAIN_x64`  
   - `VRAY_FOR_MAYA2010_PLUGINS_x64`  
   - `VRAY_TOOLS_MAYA2010_x64`  
@@ -261,7 +261,7 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
   - `FABRIC_TOOLS_DIR`  
   - `FABRIC_EXTS_PATH`  
   - `FABRIC_SPLICE_UNGUARDED`  
-  - `FABRIC_CUDA_LOG` 
+  - `FABRIC_CUDA_LOG`
 - RLM License Manager Environment Variables  
   - `HTTP_PROXY`  
   - `RLM_COMM_TIMEOUT`  
@@ -278,7 +278,7 @@ The DomeDiagnostics function creates a dynamically generated report using Maya a
   - `RLM_ROAM`  
   - `RLMSTAT`  
 
-# Viewing the Markdown Formatted Log #
+## Viewing the Markdown Formatted Log ##
 
 The diagnostics report is saved automatically to the system's desktop folder with the following naming convention:  
 `Domemaster3D_Report_<Computer Name>_<User Account Name>.md`  
@@ -286,14 +286,13 @@ The diagnostics report is saved automatically to the system's desktop folder wit
 Using the above naming template, running the analysis report on a computer with the name "HP" and a user account of "hazelden" will create a diagnostics file named:  
 `Domemaster3D_Report_HP_hazelden.md`  
 
-The diagnostics output is formatted in plain text format using the "markdown" syntax and can be opened in [Markdown Pad](http://www.markdownpad.com/) / [StackEdit](https://stackedit.io/) /  [Notepad++](http://www.notepad-plus-plus.org/) / [TextWrangler](http://www.barebones.com/products/textwrangler/)  / [BBedit](http://www.barebones.com/products/bbedit/) or any other plain text editor. My personal favorite "visual" markdown document editors are **StackEdit** and **Markdown Pad** and they both are available as free to use programs.
+The diagnostics output is formatted in plain text format using the "markdown" syntax and can be opened in [Markdown Pad](http://www.markdownpad.com/) / [StackEdit](https://stackedit.io/) /  [Notepad++](http://www.notepad-plus-plus.org/) / [TextWrangler](http://www.barebones.com/products/textwrangler/)  / [BBedit](http://www.barebones.com/products/bbedit/) / [Atom](http://atom.io) or any other plain text editor. My personal favorite "visual" markdown document editors are **Markdown Pad**, and **Atom** and they both are available as free to use programs.
 
-## StackEdit ##
+### StackEdit ###
 ![Diagnostics Log in Stackedit](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-stackedit.png)
 
-## Markdown Pad ##
+### Markdown Pad ###
 ![Diagnostics Log in Markdown Pad](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-markdown-pad.png)
 
-## Notepad++ ##
+### Notepad++ ###
 ![Diagnostics Log in Notepad++](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-notepad++.png)
-
