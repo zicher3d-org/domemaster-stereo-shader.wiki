@@ -1,11 +1,6 @@
-# Arnold Domemaster3D Guide #
--------------------------
-
 ![Domemaster3D Shader Running on MtoA](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/mtoa_domemasterstereo.png)
 
 ## Overview ##
-
-The Domemaster Stereo Shader is a set of fulldome stereo and latlong stereo production lens shaders for 3DS Max, Maya, Softimage, Houdini, Maxwell Studio, Mental Ray Standalone, and Arnold Standalone. The lens shaders are available for Mental Ray and Arnold, and comes integrated in Maxwell Render version 3.2+.
 
 This guide covers the Arnold version of the Domemaster Stereo Shader.
 
@@ -180,7 +175,6 @@ You can list all of the active Arnold Shader nodes using:
 
 `/opt/solidangle/mtoa/<Version>/bin/kick -nodes t`
 
-
 ### DomemasterStereo Node Parameters ###
 
 If you run Arnold's Kick utility with the info flag you can see the DomemasterStereo shader's node parameters:
@@ -278,7 +272,6 @@ you can check if the shader is installed and define a custom library search path
 `kick -l /opt/solidangle/mtoa/<Version>/shaders/DomemasterWxH.so -info DomemasterWxH`
 
 `kick -l /opt/solidangle/mtoa/<Version>/shaders/LatLongStereo.so -info LatLongStereo`
-
 
 ## Rendering the Example Scene ##
 
