@@ -1,4 +1,4 @@
-# Table of Contents#
+## Table of Contents ##
 - [Introduction](#introduction)
 - [Image Sequence Attributes](#image-sequence-attributes)
 - [How the Texture Animation Works](#how-the-texture-animation-works)
@@ -8,7 +8,7 @@
    - [Smedge Render Farm Software](#smedge-render-farm-software)
    - [Other Render Farm Tools](#other-render-farm-tools)
 
-# Introduction #
+## Introduction ##
 
 The new Domemaster3D for Maya Image Sequence add-on makes it possible to create animated file textures using a mental ray native shading network with a mentalrayTexture node and a custom expression. 
 
@@ -22,7 +22,7 @@ The mentalrayTexture based image sequence feature is available in four of the Do
 - ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-hemirect-ibl.png) **HemirectIBL Button**  
 
 
-## Image Sequence Attributes ##
+### Image Sequence Attributes ###
 
 Tips: As you configure and set up a new image sequences texture you can check the image name output by the expression by nudging the timeline frame control forwards and then backwards by a frame and the mentalrayTexture node will update the final "Image Name" field contents with the refreshed "sequence name" formatted settings.
 
@@ -30,7 +30,7 @@ To disable the image sequence mode you can set the Frame Animation Ext attribute
 
 Let's review each of the available Extra Attribute controls:
 
-### File Name Prefix ###
+#### File Name Prefix ####
 
 ![File Name Prefix Control](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-file-name-prefix.png)
 
@@ -47,7 +47,7 @@ If the image sequence was named `texture.00001.exr` and it was in the sourceimag
   > The **Frame Padding** attribute would be set to "`5`". This would enable 5 digit zero padding so the numbered frame sequence would always be 5 digits long.
   > The **Frame Offset** would be set to "`0`".  
 
-### Image Format ###
+#### Image Format ####
 
 ![Image Format Control](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-image-format.png)
 
@@ -66,9 +66,8 @@ Supported options are:
 - OpenEXR (exr)  
 - Softimage (pic)  
 - Portable Pixmap (ppm)  
- 
 
-### Frame Animation Ext ###
+#### Frame Animation Ext ####
 
 ![Frame Animation Ext Control](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-frame-animation-ext.png)
 
@@ -85,7 +84,7 @@ The available options are:
 - name_#.ext  
 - Native Image Name (Passthrough)  
 
-### Frame Padding ###
+#### Frame Padding ####
 
 ![Frame Padding Control](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-frame-padding.png)
 
@@ -97,9 +96,8 @@ The most command **Frame Padding** settings are:
   > 0 (Frame Padding Disabled)  
   > 4 (A Short Animation Clip)  
   > 5 (A Longer Sequence)  
- 
 
-### Frame Offset ###
+#### Frame Offset ####
 
 ![Frame Offset Control](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-frame-offset.png)
 
@@ -115,13 +113,13 @@ For example, if the timeline playhead control was on frame 50, and there was a *
 
   > Image Sequence Frame Number (15) = Current Frame (50) + Frame Offset (-35)
 
-### Sequence Naming Examples ###
+#### Sequence Naming Examples ####
 
 I've created a list of image name examples to help reduce the confusion of using the mentalrayTexture image sequence tool. Hopefully it will make it easier for users to figure out how to break down a new image sequence file name.
 
 As always, to test a batch of image sequence `Extra Attribute` settings, you can get the expression to update by nudging the timeline frame control forwards then backwards by a frame and the final "Image Name" field contents will update based upon the current settings.
 
-#### name (Single Frame) ####
+##### name (Single Frame) #####
 
 If you select the "name (Single Frame)" option the only attribute used is the raw value that is in the `File Name Prefix` field. 
 
@@ -137,7 +135,7 @@ If the file texture was named `texture.exr` and it was in the sourceimages folde
 
 ![name (Single Frame)](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-name-single-frame.png)
 
-#### name.ext (Single Frame) ####
+##### name.ext (Single Frame) #####
 
 If you select the "name.ext (Single Frame)" option, the only attributes used are the current settings for the `File Name Prefix` and the `Image Format` ".ext" setting. No texture animation is possible with this setting.
 
@@ -151,7 +149,7 @@ If the file texture was named `texture.exr` and it was in the sourceimages folde
 
 ![name.ext (Single Frame](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-name-ext-single-frame.png)
 
-#### name.#.ext ####
+##### name.#.ext #####
 
 The "name.#.ext" option enables all of the Extra Attribute settings. Animated image sequences are supported.
 
@@ -166,7 +164,7 @@ If the image sequence was named `texture.00001.exr` and it was in the sourceimag
 
 ![name.#.ext](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-name-num-ext.png)
 
-#### name.ext.# ####
+##### name.ext.# #####
 
 The "name.ext.#" option enables all of the Extra Attribute settings. Animated image sequences are supported.
 
@@ -181,7 +179,7 @@ If the image sequence was named `texture.exr.00001` and it was in the sourceimag
 
 ![name.ext.#](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-name-ext-num.png)
 
-#### name.# ####
+##### name.# #####
 
 If you select the "name.#" option, most of the Extra Attribute setting are active. Animated image sequences are supported. 
 
@@ -198,7 +196,7 @@ If the image sequence was named `texture.00001` and it was in the sourceimages f
 
 ![name.#](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-name-num.png)
 
-#### name# ####
+##### name# #####
 
 If you select the "name#" option, most of the Extra Attribute setting are active and animated image sequences are supported. 
 
@@ -215,7 +213,7 @@ If the image sequence was named `texture00001` and it was in the sourceimages fo
 
 ![name#](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-name-no-separator-num-ext.png)
 
-#### name_#.ext ####
+##### name_#.ext #####
 
 The "name_#.ext" option enables all of the Extra Attribute settings. Animated image sequences are supported. 
 
@@ -232,7 +230,7 @@ If the image sequence was named `texture_00001.exr` and it was in the sourceimag
 
 ![name_#.ext](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-name-underscore-num-ext.png)
 
-#### Native Image Name (Passthrough) ####
+##### Native Image Name (Passthrough) #####
 
 If you select the "Native Image Name (Passthrough)" option, no extra attribute settings are used and the native mentalrayTexture node's Image Name field is used. No texture animation is possible with this setting.
 
@@ -245,7 +243,7 @@ If the image was named `texture.exr` and it was in the sourceimages folder, the 
 ![name_#.ext](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/image-sequence-native-image-passthrough.png)
 
 
-# How the Texture Animation Works #
+## How the Texture Animation Works ##
 
 The process starts with the shelf tool's python script creating a mentalrayTexture based mental ray native shading network. 
 
@@ -274,13 +272,13 @@ A custom note is also added to the node that mentions the need for your render f
 The custom image sequence controls may seem a bit strange at first but they will become invaluable if you want to be able to render animated textures without the headaches caused by the [mental ray lens shader induced "blurry grey line streak" artifact](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials). 
 
 
-# Render Farm Software Setup #
+## Render Farm Software Setup ##
  
 Since the mentalrayTexture based image sequence add-on needs to run the expression on each frame of your animation, you need to set up a custom setting in your render farm software. This will tell Maya that the mental ray render needs to be broken into individual frame sized jobs as it is sent across to the render farm nodes.
 
 When the rendering process is started by the each render node the image name field contents will be regenerated for animated texture maps and a fresh image for each frame of the image sequence will be loaded.
 
-If you have an issue with the animated frames loading during rendering you should check the mayaRenderLog.txt file for the image loading line near the top of the jobs output.
+If you have an issue with the animated frames loading during rendering you should check the "`mayaRenderLog.txt`" file for the image loading line near the top of the jobs output.
 
 Here is an example line from one of my mentalrayTexture based image sequence renders where the texture filename "MOS_dome_video.00435.jpg" shows frame 435 is active:
 
@@ -291,7 +289,7 @@ Here is an example line from one of my mentalrayTexture based image sequence ren
 > JOB  0.4     14 MB progr:     3.9%    rendered on hp.4  
 
 
-## Mental Ray Standalone Rendering #
+## Mental Ray Standalone Rendering ##
 
 If you are rendering a Domemaster scene with the mentalrayTexture image sequence add-on using Mental Ray Standalone, you should export your scene from Maya with the "Output file per frame" checkbox enabled in the "Export All" window.
 
@@ -299,7 +297,7 @@ If you are rendering a Domemaster scene with the mentalrayTexture image sequence
 
 A good starting point for the mental ray output per frame export options would be a Frame extension setting of "name.#.ext", and a frame padding value of "5".
 
-# RenderPal Render Farm Software #
+## RenderPal Render Farm Software ##
 
 Let's explore how to use a Domemaster3D for Maya Image Sequence texture with the [RenderPal](http://www.renderpal.com/) Rendering software.
 
@@ -307,7 +305,7 @@ In the [RenderPal render farm software](http://www.renderpal.com/) you can speci
 
 ![RenderPal Render Farm Software](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/renderpal-frame-list.png)
 
-## Render Pal Submitter for Maya ##
+### Render Pal Submitter for Maya ###
 
 To adjust the frame distribution mode when launching a new RenderPal Render in Maya you would use the following process:
 
@@ -329,11 +327,11 @@ Then a few lines beneath the line  `info: Mayabase version ...` you will see an 
 
 ![RenderPal Submitter](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/renderpal-output-logs.png)
 
-# Smedge Render Farm Software #
+## Smedge Render Farm Software ##
 
 Let's explore how to use a Domemaster3D for Maya Image Sequence texture with the [Smedge](http://uberware.net/) Rendering tool.
 
-## Adding a New Job in the Smedge GUI ##
+### Adding a New Job in the Smedge GUI ###
 
 In the [Smedge render farm software](http://uberware.net/) you need to open the New Job window. 
 
@@ -343,7 +341,7 @@ Scroll down in the **Type Specific Parameters** section and change the **Packet 
 
 ![Smedge Render Farm Software](http://andrewhazelden.com/projects/domemaster3D/wiki/image-sequence/smedge-packet-size.png)
 
-## Submitting a Render from Inside Maya ##
+### Submitting a Render from Inside Maya ###
 
 To adjust the Packet Size when launching a new Smedge Render in Maya you would use the following process:
 
@@ -357,7 +355,7 @@ In the **Smedge Render** submission window set the **Packet Size** to "1" and th
 
 This will submit the rendering job to Smedge and cause the rendering task to be broken into single frame bundles that are distributed to each of the render nodes. Each time a new frame is rendered on a node, the image sequence expression is updated and the correct frame is loaded for the animated mentalrayTexture.
 
-# Other Render Farm Tools#
+## Other Render Farm Tools ##
 
 In other render farm programs you would similarity set each rendering job task to be 1 frame in size. This causes the mental ray render to be broken into individual frame sized jobs across the render farm nodes.
 
