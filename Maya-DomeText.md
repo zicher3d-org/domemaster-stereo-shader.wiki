@@ -353,7 +353,9 @@ The DomeText tool will scan the default font folders on your computer to locate 
 
 **On macOS the DomeText tool looks for fonts in the following folders:**
 
-`~/Library/Fonts/`, `/Library/Fonts/`, and `/System/Library/Fonts/`
+`/Library/Fonts/`  
+`/System/Library/Fonts/`  
+`~/Library/Fonts/`  
 
 **On Linux the DomeText tool looks for fonts in the following folder:**
 
