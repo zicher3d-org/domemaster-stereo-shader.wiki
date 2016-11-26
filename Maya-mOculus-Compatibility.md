@@ -51,7 +51,7 @@ The **Start mOculus** button is typically used to open a new Oculus Rift Viewpor
 
 If you don't switch the default stereo camera rig to use the **StereoCamera** before running the mOculus tool, you will see an error message like this appear in the Script Editor window:
 
-![mOculus Startup Error](http://www.andrewhazelden.com/projects/domemaster3D/wiki/moculus/4-moculus-error.png)
+![mOculus Startup Error](http://www.andrewhazelden.com/projects/domemaster3D/wiki/moculus/5-moculus-error.png)
 
     # Error: setAttr: The attribute 'DomeStereoCameraHCenterCamShape.zeroParallax' is locked or connected and cannot be modified.
     # Traceback (most recent call last):
