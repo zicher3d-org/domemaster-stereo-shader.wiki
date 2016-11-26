@@ -1,8 +1,6 @@
 ## Overview ##
 
-This is the Domemaster3D wiki section for the Maxwell Studio 3.2 integrated version of the Fisheye Stereo shader. This section is a work in progress topic that will be expanded over time.
-
-## Known Issues ##
+This is the Domemaster3D wiki section for the Maxwell Studio 3.2 integrated version of the Fisheye Stereo shader.
 
 ## Fisheye Stereo Shader Controls ##
 
