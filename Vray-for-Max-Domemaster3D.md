@@ -1,5 +1,3 @@
-# Vray for Max Domemaster3D #
-
 ## Table of Contents ##
 
 *    [Overview](#overview)
@@ -11,8 +9,6 @@
 *    [Vray RT for 3DS Max Shader Installation](#vray-rt-for-3ds-max-shader-installation)
 
 ## <a name="overview"></a>Overview ##
-
-The Domemaster Stereo Shader is a set of fulldome stereo and latlong stereo production lens shaders for 3DS Max, Maya, Softimage, Houdini, Maxwell Studio, Mental Ray Standalone, Vray Standalone, and Arnold Standalone. The lens shaders are available for Mental Ray, Vray, and Arnold, and comes integrated in Maxwell Render version 3.2+.
 
 This guide covers the Vray for 3DS Max version of the Domemaster3D Shaders.
 
@@ -68,9 +64,9 @@ You can combine the effects of the separation map and the pole correction option
 
 **Head Tilt**: A value 0-1 (with 0.5 being the "neutral" value) that tilts the cameras (or head) left/right. This attribute is meant to be used with a grayscale texture mapped using the screen space. 0 means 90 degrees to the left, 1 means 90 degrees to the right.
 
-Note: The Head Tilt map is almost never used. All the other controls should generate images that are always pretty well aligned to the viewer eyes.
+**Note:** The Head Tilt map is almost never used. All the other controls should generate images that are always pretty well aligned to the viewer eyes.
 
-Important: Maps used for the various multipliers and tilt settings will have to be custom made for the proper dome tilt.
+**Important:** Maps used for the various multipliers and tilt settings will have to be custom made for the proper dome tilt.
 
 #### Parallax Controls ####
 
@@ -108,7 +104,6 @@ This value is ignored when Parallel Cameras is enabled.
 **Flip X**: Flips the rendered view horizontally.
 
 **Flip Y**: Flips the rendered view vertically.
-
 
 ### <a name="latlong-stereo"></a>LatLong Stereo Shader Controls ###
 
@@ -159,7 +154,7 @@ This value is ignored when Parallel Cameras is enabled.
 
 #### Neck Controls ####
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_neck_controls.png)
+![Neck Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_max_neck_controls.png)
 
 **Forward Offset**: This control allows you to simulate the "neck offset" effect of a physical 360&deg; panoramic live action camera rig where the lens nodal points are shifted away from the camera origin. Make sure to keep the Forward Offset value lower than the nearest geometry in the scene or the forward offset will cause the camera to be pushed inside of it.
 
@@ -175,7 +170,6 @@ This value is ignored when Parallel Cameras is enabled.
 **Flip X**: Flips the rendered view horizontally.
 
 **Flip Y**: Flips the rendered view vertically.
-
 
 ## <a name="screen-space-textures"></a>Screen Space Texture Maps ##
 
@@ -233,9 +227,7 @@ Vray Plugin Files:
     vraylatlongstereo2013.dlo
     vraydomemasterstereo2013.dlo
 
-
-**Step 3.**
-If you get an "Error Loading Plugin-DLL" error message in 3DS Max when when you try and load the shader it means you haven't installed the Microsoft Visual Studio 2013 x64 Redistributable library that was mentioned as a required stage in **Step 1**. Now is a good time to go back to step 1 and actually install the library file!
+**Step 3.** If you get an "Error Loading Plugin-DLL" error message in 3DS Max when when you try and load the shader it means you haven't installed the Microsoft Visual Studio 2013 x64 Redistributable library that was mentioned as a required stage in **Step 1**. Now is a good time to go back to step 1 and actually install the library file!
 
 ![Visual Studio 2013 Library Missing Error](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray-max-no-vs2013-libs.png)
 
@@ -249,7 +241,7 @@ If you get an "Error Loading Plugin-DLL" error message in 3DS Max when when you 
 
 `C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin\plugins`
 
-Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the <Max Version> if you are using 3DS Max 2015.
+Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2017 for the <Max Version> if you are using 3DS Max 2017.
 
 Vray Plugin Files:
 
@@ -260,10 +252,10 @@ Vray Plugin Files:
 
 `C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin\plugins`
 
-Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
+Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2017 for the `<Max Version>` if you are using 3DS Max 2017.
 
 **Step 4.** Edit the Windows ENV Path and add the VRay RT `Bin` folder to the list.
 
 `;C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin`
 
-Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2015 for the `<Max Version>` if you are using 3DS Max 2015.
+Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2017 for the `<Max Version>` if you are using 3DS Max 2017.
