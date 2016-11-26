@@ -1,4 +1,4 @@
-# Table of Contents #
+## Table of Contents ##
 
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
@@ -19,7 +19,7 @@
 - [Changing the Nucleus Particle Size](#changing-the-nucleus-particle-size)
     * [Let's Add a Particle Creation Expression](#lets-add-a-particle-creation-expression)
 
-# Introduction #
+## Introduction ##
 
 ![Galaxy Creator Screenshot](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/Domemaster3D-1.4-Beta8-galaxy.png)
 
@@ -29,18 +29,17 @@ The **Galaxy Creator** tool is an add-on for the Domemaster3D Toolset that creat
 
 The Galaxy Creator tool can be used to create animations of evolving or colliding galaxies that can be played back in the Maya timeline or rendered using Mental Ray or the Maya Software Renderer.
 
-# Getting Started #
+## Getting Started ##
 
 The Galaxy Creator tool launched by clicking on the yellow spiral galaxy shaped icon in the Domemaster3D shelf.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/galaxy_creator_domemaster3D-1.4b8.png)
+![Galaxy Creator Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/galaxy_creator_domemaster3D-1.4b8.png)
 
-
-# Galaxy Creator Controls #
+## Galaxy Creator Controls ##
 
 The **Copy Particle Settings From** options menu lets you reload the settings used to create previous Galaxy Creator particle in your scene. This menu is populated using the node data that is stored in the particleShape node's Extra Attributes Section.
 
-## Galaxy Type ##
+### Galaxy Type ###
 
 **Galaxy Type** allows you to switch from a spiral galaxy to an elliptical galaxy with either radial or transverse orbits.
 
@@ -58,9 +57,9 @@ An XYZ value that defines the rotation of the galaxy.
 An XYZ value that defines the initial velocity speed for each axis. A value of {0,20,0} would cause the galaxy to move upwards on the Y axis.
 
 **Simulation Speed**
-This is a multiplier that can accelerate the speed of the galaxy simulation playback rate. This is achieved by changing the magnitude of the netwon field's strength. 
+This is a multiplier that can accelerate the speed of the galaxy simulation playback rate. This is achieved by changing the magnitude of the Newton field's strength. 
 
-## Spiral Galaxy Options ##
+### Spiral Galaxy Options ###
 
 **Galaxy Orientation** (integer value from 0-2)
 
@@ -81,12 +80,11 @@ This is the total number of spiral branches that come out from the center of the
 **Galaxy Turns** (float value)
 This is the number of spiral turns that each arm of the galaxy makes starting at the center of the galaxy and ending at the outer edge of the galaxy.
 
-## Elliptical Galaxy Options ##
+### Elliptical Galaxy Options ###
 
 The **Orbit Type** radio button allow you to choose between **Radial** and **Transverse** orbital motion.
 
-
-## Galaxy Color Shading ##
+### Galaxy Color Shading ###
 
 **Particle Type** (Options menu)
 This control lets you switch the rendering style of the galaxy particles to either Cloud, MultiPoint, or MultiStreak.
@@ -95,7 +93,7 @@ The **Nucleus Color** swatch defines the look of the center of the galaxy.
 
 The **Galaxy Color** swatch defines the look of the outer galaxy particles.
 
-## Cloud Shading Options ##
+### Cloud Shading Options ###
 
 The **Nucleus Particle Radius** sets the size of the central core of the galaxy. Increasing this value will create a large glowing central region.
 
@@ -105,7 +103,7 @@ The **Galaxy Particle Radius** sets the size of the particles used to create the
 
 The **Galaxy Glow Intensity**  control will adjust the strength of the glow used on the galaxy's spiral arms. The glow is rendered using Maya's shader glow node.
 
-## MultiPoint Shading Options ##
+### MultiPoint Shading Options ###
 
 The **Galaxy Transparency** color picker controls the transparency of the stars in the galaxy's spiral arms. Generally, the particle transparency should be increased if you are increasing the density of the particles in the sim.
 
@@ -115,8 +113,7 @@ The **Galaxy Multi Radius** control adjusts the spacing of the extra "Multi Coun
 
 The **Galaxy Point Size** slider will adjust the size of the MultiPoint particles used to render the galaxy's spiral arms.
 
-## MultiStreak Shading Options ##
-
+### MultiStreak Shading Options ###
 
 The **Galaxy Transparency** color picker controls the transparency of the stars in the galaxy's spiral arms. Generally, the particle transparency should be increased if you are increasing the density of the particles in the sim.
 
@@ -130,7 +127,7 @@ The **Galaxy Streak Tail Fade** slider will adjust the feathering out of the Mul
 
 The **Galaxy Streak Tail Size** control will adjust the length of the MultiStreak lines used to render the galaxy's spiral arms.
 
-## Extra Controls ##
+### Extra Controls ###
 
 The **Add a galaxy material to the particles** checkbox sets the particle to use a cloud particle display mode and adds a nucleus surface material and a galaxy surface material to the scene. If the checkbox is disabled the particles will be left as simple point based particles. This will skip the process of adding the custom surface materials.
 
@@ -142,7 +139,7 @@ The **Skip Nucleus Particle Creation** checkbox will skip the creation of a nucl
 
 The **Extend PlayBack Range** to X frames control is used to adjust the playback range for the Maya scene.
 
-## Buttons ##
+### Buttons ###
 
 The **Create Galaxy** button will make a new galaxy using the current settings.
 
@@ -150,13 +147,13 @@ The **Open the Hardware Render Buffer Window** button will load the hardware ren
 
 **Tip:** You can use the standard Maya pan/dolly/zoom view navigation controls in the Hardware Render Buffer window.
 
-# Galaxy Animation #
+## Galaxy Animation ##
 
 This is a simulation of three colorful galaxies colliding.
 
 http://www.youtube.com/watch?v=b8zg2NReHbo
 
-# Galaxy Creation Tips #
+## Galaxy Creation Tips ##
 
 You can run the Galaxy Creator script multiple times and mix-and-match the different galaxy elements in your scene.
 
@@ -176,25 +173,25 @@ I used the radiusPP particle expression described below to soften the edge (shri
 
 If you want to be able to rewind/play your scene in the Maya timebar you can use the "particle disk caching" option found under the "Solvers" menu in the in the Dynamics menu set.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/colored_galaxy_particles.jpg)
+![Colored Particles](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/colored_galaxy_particles.jpg)
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/b.maya_triple_galaxy_rendered.png)
+![Triple Galaxies](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/b.maya_triple_galaxy_rendered.png)
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/c.colored_galaxy_particles_2.jpg)
+![Colored Galaxy Particles](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/c.colored_galaxy_particles_2.jpg)
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/d.maya_triple_galaxy_merged.png)
+![Triple Galaxy Merged](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/d.maya_triple_galaxy_merged.png)
 
-## Galaxy Shading ##
+### Galaxy Shading ###
 
 The galaxy shader uses a combined shading group with a particleCloud and surfaceShader to represent the galaxy particle colors. 
 
 The surfaceShader is used for the real-time viewport shading and the particleCloud is used for shading the cloud effect in the render view.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/galaxy_creator_in_maya_2010.png)
+![Galaxy Creator in Maya](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/galaxy_creator_in_maya_2010.png)
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/simple_galaxy.jpg)
+![Simple Galaxy](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/simple_galaxy.jpg)
 
-# Using Expressions to Fade the Galaxy Edge Particles #
+## Using Expressions to Fade the Galaxy Edge Particles ##
 
 If you want more control over a particle based galaxy in Maya, a radiusPP particle expression can  adjust the particle fade off between the center and edges of the galaxy shape. RadiusPP stands for Radius Per Particle.
 
@@ -206,15 +203,15 @@ In the "Add Attribute" window click on the **Particle** tab and select **RadiusP
 
 If the new attribute was added correctly, a RadiusPP entry should be listed in the Per Particle (Array) attribute section. If RadiusPP doesn't show up, try selecting and then deselecting the particle shape in the Viewport to force Maya to redraw the Attribute Editor window.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/a.dual_spiral_galaxies.jpg)
+![Dual Spiral Galaxies](http://www.andrewhazelden.com/projects/domemaster3D/wiki/galaxy_creator/a.dual_spiral_galaxies.jpg)
 
-# Changing the Nucleus Particle Size #
+## Changing the Nucleus Particle Size ##
 
 After a new particle is created in Maya it's size is defined in the particle shape node. Each particle stores it's radius in a per particle setting known as a radiusPP attribute. This means you need to use a custom expression to change the radius of the particles.
 
 Let's change the size of the nucleus particle.
 
-Select the nucleusParticle in the outliner and open the attribute editor you can change it's size. 
+Select the nucleusParticle in the Outliner and open the attribute editor you can change it's size. 
 
 Scroll down to the "Per Particle (Array) Attributes" section.
 
@@ -234,7 +231,7 @@ To change the nucleus size to "1", click the edit button in the Expression Edito
 
 Click the "Edit" button to save the changes.
 
-## Let's Add a Particle Creation Expression ##
+### Let's Add a Particle Creation Expression ###
 
 Particle creation expressions are helpful because they allow you to define a custom setting for each of the particles in a particleShape node before a simulation is run.
 
@@ -242,34 +239,34 @@ Right click on the field to the right of the **RadiusPP** attribute and select "
 
 In the Expression Editor paste in the following RadiusPP expression:
 
-    //Galaxy Edge Fade Effect
-    //Uses the radiusPP Control
+    // Galaxy Edge Fade Effect
+    // Uses the radiusPP Control
     
-    //Size of the Galaxy
+    // Size of the Galaxy
     float $galaxyRadius = 23.0;
     
-    //Size of the cloud particle
+    // Size of the cloud particle
     float $galaxyParticleRadius = 0.6;
     
-    //Thicken Galaxy Center Ratio (Range 0.1-0.75)
+    // Thicken Galaxy Center Ratio (Range 0.1-0.75)
     float $galaxyParticleRatio = 0.2;
     
     
-    //Calculate the particle's distance from the galaxy origin
+    // Calculate the particle's distance from the galaxy origin
     vector $pos = galaxyParticleShape.position;
     vector $galaxyOrigin = <<0,0,0>>;
     vector $dist = <<($galaxyOrigin.x-$pos.x), ($galaxyOrigin.y-$pos.y), ($galaxyOrigin.z-$pos.z)>>;
     float $magDist = mag($dist);
     
-    //Calculate the final particle size
+    // Calculate the final particle size
     float $galaxyPercent = 1-($magDist / $galaxyRadius);
     float $galaxyBaseParticle = ($galaxyParticleRadius*$galaxyParticleRatio);
     float $galaxyParticleSize = ($galaxyParticleRadius*$galaxyPercent);
     
-    //Set the per particle size
+    // Set the per particle size
     galaxyParticleShape.radiusPP = $galaxyParticleSize + $galaxyBaseParticle;
     
-    //End
+    // End
 
 The value `$galaxyRadius` lets you manually enter the size of the galaxy.
 
@@ -277,7 +274,7 @@ The `$galaxyOrigin` attribute lets you enter an offset for the X,Y,Z position of
 
 By changing the `$galaxyParticleRadius` value you can control the overall side of the cloud particles.
 
-The `$galaxyParticleRatio` value controls how thick the center of the particle shape is compared to the edges. A value between 0.1-0.75 is usually appropriate.
+The `$galaxyParticleRatio` value controls how thick the center of the particle shape is compared to the edges. A value between 0.1 - 0.75 is usually appropriate.
 
 In order to use the particle creation expression you need to change the text "galaxyParticleShape" near the top and bottom of the script by entering the name of your current particle object. 
 
