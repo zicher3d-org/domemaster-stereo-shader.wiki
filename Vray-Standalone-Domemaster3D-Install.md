@@ -22,8 +22,6 @@
 
 ## <a name="overview"></a>Overview ##
 
-The Domemaster Stereo Shader is a set of fulldome stereo and latlong stereo production lens shaders for 3DS Max, Maya, Softimage, Houdini, Maxwell Studio, Mental Ray Standalone, Vray Standalone, and Arnold Standalone. The lens shaders are available for Mental Ray, Vray, and Arnold, and comes integrated in Maxwell Render version 3.1+.
-
 This guide covers the Vray Standalone version of the Domemaster3D Shaders.
 
 ## <a name="known-issues"></a>Known Issues ##
@@ -62,7 +60,7 @@ You can upgrade a regular Vray camera (in this case named RenderCamShape) to a D
 	  neck_offset=0.0;
 	}
 
-Note: camera=0 means center view, camera=1 is left view, and camera=2 is right view.
+**Note:** camera=0 means center view, camera=1 is left view, and camera=2 is right view.
 
 You can test this code out using the included vray example scene "vray 2 DomemasterStereo.vrscene". To render the sample scene launch vray standalone from the command prompt with:
      
@@ -86,7 +84,7 @@ You can upgrade a regular Vray camera (in this case named RenderCamShape) to a L
 	  zenith_fov=0;
 	}
 
-Note: camera=0 means center view, camera=1 is left view, and camera=2 is right view.
+**Note:** camera=0 means center view, camera=1 is left view, and camera=2 is right view.
 
 You can test this code out using the included vray example scene "vray 2 LatLongStereo.vrscene". To render the sample scene launch vray standalone from the command prompt with:
       
@@ -115,7 +113,6 @@ For Vray Standalone 2.5 the standard `VRAY_PLUGINS_x64` setting would be:
 
 `VRAY_PLUGINS_x64`  
 `C:\Program Files\Chaos Group\V-Ray\Standalone for x64\bin\x64\vc101\plugins`
-
 
 ## <a name="verify-the-shader-is-loaded-in-vray"></a>Verify the Shader is Loaded in Vray ##
 
@@ -203,7 +200,6 @@ If you run the plgparams with the shader name listed you can see the individual 
 `./plgparams.bin DomemasterStereo`  
 `./plgparams.bin LatLongStereo`  
 
-
 ## <a name="rendering-the-example-scenes"></a>Rendering the Example Scenes ##
 
 If you navigate to the Domemaster3D vray scenes folder you can try rendering the sample vray standalone vrscene files.
@@ -218,4 +214,3 @@ If you navigate to the Domemaster3D vray scenes folder you can try rendering the
     vray.exe -sceneFile="DomemasterStereo_Boxworld_center.vrscene"  
     vray.exe -sceneFile="DomemasterStereo_Boxworld_left.vrscene"  
     vray.exe -sceneFile="DomemasterStereo_Boxworld_right.vrscene"  
-
