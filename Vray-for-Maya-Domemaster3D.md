@@ -10,11 +10,11 @@
     +    [Removing a Lens Shader](#removing-a-lens-shader)
 *    [Maya Shader Installation](#maya-shader-installation)
     +    [Windows 64-bit](#windows-64-bit)
-    +    [Mac OS 64-bit](#mac-64-bit)
+    +    [macOS 64-bit](#macOS-64-bit)
     +    [Linux 64-bit](#linux-64-bit)
 *    [Compiling Instructions](#compiling-instructions)
     +    [Windows 64-bit](#windows-64-bit-compile)
-    +    [Mac OS 64-bit](#mac-os-64-bit-compile)
+    +    [macOS 64-bit](#macOS-64-bit-compile)
     +    [Linux 64-bit](#linux-64-bit-compile)
 
 ## <a name="overview"></a>Overview ##
@@ -25,7 +25,7 @@ This guide covers the Vray for Maya version of the Domemaster3D Shaders.
 
 ## <a name="known-issues"></a>Known Issues ##
 
-The current version of the Vray Domemaster3D shaders (as of 2015-08-10) is a development build.
+The current version of the Vray Domemaster3D shaders for Maya is a development build.
 
 More work needs to be done to apply a black overlay to the circular outside area of the domemaster frame. Right now the DomemasterStereo shader will fill the outside circular area in the frame with a solid color based upon the current data at the 0/0/0 X/Y/Z ray angle. Also the shader doesn't apply a circular alpha channel overlay yet.
 
@@ -124,7 +124,7 @@ Copy the Maya shelf files to your user account's Maya shelf folder:
 `C:\Users\<User Account>\Documents\maya\<Version>\prefs\shelves`
 
 
-### <a name="mac-64-bit"></a>Mac 64-bit ###
+### <a name="macOS-64-bit"></a>macOS 64-bit ###
 
 **Step 1.**
 Copy the .so files to the vray-plugins directory:  
@@ -235,7 +235,7 @@ If you are running an older version of Visual Studio you can use the legacy Micr
 `vray_LatLongStereo.dsp`  
 
 
-### <a name="mac-os-64-bit-compile"></a>Mac OS X 64-bit Compile ###
+### <a name="macOS-64-bit-compile"></a>macOS X 64-bit Compile ###
 
 The first version of Vray for Mac OS X support has been added to the lens shaders. Mac OS X 10.9 Mavericks or 10.10 Yosemite is required to use the lens shaders.
 
