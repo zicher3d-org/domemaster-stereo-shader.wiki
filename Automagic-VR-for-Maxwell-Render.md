@@ -13,11 +13,11 @@ You can download version 0.3 of the Automagic VR for Maxwell Render script here:
 
 Copy the "stereo" folder to your Maxwell 3.2 scripts directory:
 
-**Windows**
+**Windows Scripts Folder:**
 
 `C:/Program Files/Next Limit/Maxwell 3/scripts/`
 
-**Linux**
+**Linux Scripts Folder:**
 
 `/opt/maxwell-3.2/scripts/`
 
@@ -25,12 +25,11 @@ or
 
 `~/maxwell-3.2/scripts/`
 
-**Mac**
+**macOS Scripts Folder:**
 
 `/Applications/Maxwell 3/scripts/`
 
 ![Install the Script](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/maxwell3_scripts_folder.png)
-
 
 ## How do I use the script? ##
 
@@ -39,8 +38,7 @@ Edit your Maxwell MXS scene file so there is only one camera. Set the focus dist
 
 ![Maxwell Studio](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/mxs_in_maxwell_studio.png)
 
-Step 2.
-Launch PyMaxwell and open up the `automagicLatLongStereo.py` python script.
+Step 2. Launch PyMaxwell and open up the "`automagicLatLongStereo.py`" python script.
 
 Step 3. Customize the settings in the script.
 
@@ -72,7 +70,7 @@ If you wanted to render just the center camera view automatically you would set 
     centerView = 1
 
 
-Step 4. Select the Script > Run menu item in PyMaxwell.
+Step 4. Select the **Script > Run** menu item in PyMaxwell.
 
 ![Run the Script](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/pymaxwell_run_script.png)
 
@@ -82,8 +80,8 @@ If the mxs file is located then the scene will be opened in Maxwell and the came
 
 The camera's target / focus distance value will be used as the parallax distance for the LatLong Stereo lens shader and a suitable camera separation value is calculated based upon the current "stereoDepthStrength" value that is specified in the main function at the bottom of this script.
 
-Then the lens shader's camera view is adjusted so a set of center, left and right camera view based scene files are generated with the names `<scene>_C.mxs`, `<scene>_L.mxs` and `<scene>.R.mxs`. These new files are saved to the same folder as the original mxs scene file.
+Then the lens shader's camera view is adjusted so a set of center, left and right camera view based scene files are generated with the names "`<scene>_C.mxs`", "`<scene>_L.mxs",` and "`<scene>.R.mxs`". These new files are saved to the same folder as the original mxs scene file.
 
-Then the LatLong Stereo camera views that are enabled for rendering with either the "leftView = 1" and "rightView = 1", or "centerView = 1" options will be rendered in Maxwell Render.
+Then the LatLong Stereo camera views that are enabled for rendering with either the "`leftView = 1`" and "`rightView = 1`", or "`centerView = 1`" options will be rendered in Maxwell Render.
 
 ![Console Output](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/pymaxwell_automagic_console_output.png)
