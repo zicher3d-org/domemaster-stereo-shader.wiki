@@ -338,7 +338,7 @@ The center camera is set to be rendered in the "`Default_Pass`" in the render ma
 
 ![Left Render Pass](http://www.andrewhazelden.com/projects/domemaster3D/softimage/left-render-pass.png)
 
-In the Render Manager I created another render pass called "`Left_Pass`". I set the Pass Camera to `StereoCamera_Left`.
+In the Render Manager I created another render pass called "`Left_Pass`". I set the Pass Camera to "`StereoCamera_Left`".
 
 With the three passes created we can now render all the camera views at the same time.
 
