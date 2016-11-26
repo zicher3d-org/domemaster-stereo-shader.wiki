@@ -18,7 +18,7 @@ This guide covers the Vray for 3DS Max version of the Domemaster3D Shaders.
 
 ## <a name="known-issues"></a>Known Issues ##
 
-The current version of the Vray Domemaster3D shaders (as of 2016-02-05 ) is a development build.
+The port of the Vray Domemaster3D shaders for 3DS Max is now complete.
 
 There is a new version of the Vray Domemaster3D shaders that has been compiled for Vray 3.X and it has an updated GUI with new controls like pole correction options and support for parallel stereo rendering.
 
