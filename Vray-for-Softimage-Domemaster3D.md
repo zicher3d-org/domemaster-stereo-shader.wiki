@@ -5,8 +5,6 @@
 
 ## <a name="overview"></a>Overview ##
 
-The Domemaster Stereo Shader is a set of fulldome stereo and latlong stereo production lens shaders for 3DS Max, Maya, Softimage, Houdini, Maxwell Studio, Mental Ray Standalone, Vray Standalone, and Arnold Standalone. The lens shaders are available for Mental Ray, Vray, and Arnold, and comes integrated in Maxwell Render version 3.1+.
-
 This guide covers the Vray for Softimage version of the Domemaster3D Shaders.
 
 ## <a name="known-issues"></a>Known Issues ##
