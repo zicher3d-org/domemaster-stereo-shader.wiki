@@ -4,7 +4,7 @@
 
 -  [Maya Installation Instructions](#maya-installation-instructions)
    *  [Having Installation Problems?](#having-installation-problems)
-   *  [Mac OS X Tip](#mac-os-x-tip)
+   *  [macOS Tip](#mac-os-x-tip)
    *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Environment File](#maya-environment-file)
    *  [Maya Module Approach](#maya-module-approach)
@@ -13,7 +13,7 @@
    *  [Moving the Installation Directory](#moving-the-installation-directory)
    *  [Render Farm Note](#render-farm-note)
    *  [Manual Install for Maya 2010 to 2016 on Linux](#manual-install-for-maya-2010-to-2016-on-linux)
-   *  [Manual Install for Maya 2011 to 2016 x64 on Mac OS X](#manual-install-for-maya-2011-to-2016-x64-on-mac-os-x)
+   *  [Manual Install for Maya 2011 to 2016 x64 on macOS](#manual-install-for-maya-2011-to-2016-x64-on-mac-os-x)
    *  [Manual Install for Maya 2010 to 2016 x64 on Windows](#manual-install-for-maya-2010-to-2016-x64-on-windows)
    *  [Manual Install for Mental Ray Standalone and Maya Satellite](#manual-install-for-mental-ray-standalone-and-maya-satellite)
 
@@ -25,7 +25,7 @@
 
 ![Domemaster3D Installer](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/domemaster-installer1.png)
 
-The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with Maya 2010-2016 on Windows and Maya 2011-2016 on Mac OS X. The installer allows you to choose which versions of Maya you want to use with the fulldome rendering shader.
+The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with Maya 2010-2016 on Windows and Maya 2011-2016 on macOS. The installer allows you to choose which versions of Maya you want to use with the fulldome rendering shader.
 
 **Note:** You should quit Maya before you run the installer so the Domemaster3D shelf and mental ray shaders will be installed correctly.
 
@@ -44,10 +44,10 @@ If you have run the Domemaster3D installer and don't see the Domemaster3D shader
 The Domemaster3D release for Windows has been compiled with Visual Studio 2012. If your system doesn't have the Visual Studio 2012 (VC++ 11.0) x64 Redistributable Package installed you can download it here:
 [http://www.microsoft.com/en-us/download/details.aspx?id=30679](http://www.microsoft.com/en-us/download/details.aspx?id=30679)
 
-## Mac OS X Compatibility ##
-The minimum Mac OS X version required to run the compiled versions of the Domemaster3D mental ray shaders is now Mac OS X 10.9 due to the version of Xcode used to compile the current .dylib library files. 
+## macOS Compatibility ##
+The minimum macOS version required to run the compiled versions of the Domemaster3D mental ray shaders is now macOS 10.9 due to the version of Xcode used to compile the current .dylib library files. 
 
-If you need support for older versions of Mac OS X, you can [compile the shaders locally on a legacy Mac OS X system using the included Makefiles](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Shader-Compiling#compiling-a-mac-os-x-build) and the shaders will run on systems as old as Mac OS X 10.6.
+If you need support for older versions of macOS, you can [compile the shaders locally on a legacy macOS system using the included Makefiles](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Shader-Compiling#compiling-a-mac-os-x-build) and the shaders will run on systems as old as macOS 10.6.
 
 ## Installer Software ##
 
@@ -55,13 +55,13 @@ The Domemaster3D installer software was created with the assistance of [Bitrock 
 
 ![Bitrock InstallBuilder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bitrock_installer.png)
 
-## Mac OS X Tip ##
+## macOS Tip ##
 
-If you are running Mac OS X 10.9, 10.10, or 10.11 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run.
+If you are running macOS 10.9, 10.10, 10.11, or 10.12 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run.
 
 This will allow the unsigned Domemaster3D installer to create the `/Applications/Domemaster3D` resource folder.
 
-![Mac System Preferences](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/disable_gatekeeper_on_mac_os_x.png)
+![macOS System Preferences](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/disable_gatekeeper_on_mac_os_x.png)
 
 ## Domemaster3D Folder ##
 
@@ -70,7 +70,7 @@ The Domemaster3D installer creates a new folder on your hard drive to hold the D
 On Windows the Domemaster3D folder is located in:  
 `C:\Program Files\Domemaster3D`
 
-On Mac OS X the Domemaster3D folder is located in:  
+On macOS the Domemaster3D folder is located in:  
 `/Applications/Domemaster3D`
 
 On Linux the Domemaster3D folder is located in:  
@@ -87,7 +87,7 @@ The Domemaster3D for Maya installer also places a **Maya.env** file in your user
 On Windows the Maya.env file is located in:  
 `C:\Users\<User Account>\Documents\maya\<Maya Version Number>\Maya.env`
 
-On Mac OS X the Maya.Env file is located in:  
+On macOS the Maya.Env file is located in:  
 `~/Library/Preferences/Autodesk/maya/<Maya Version Number>/Maya.env`
 
 On Linux the Maya.Env file is located in:  
@@ -131,7 +131,7 @@ If you accidentally delete the Maya.env file there is a backup copy stored in th
 On Windows the backup Maya.env files are located in:  
 `C:\Program Files\Domemaster3D\maya\<Maya Version Number>\`
 
-On Mac OS X the backup Maya.env files are located in:  
+On macOS the backup Maya.env files are located in:  
 `/Applications/Domemaster3D/<Maya Version Number>/`
 
 On Linux the backup Maya.env files are located in:  
@@ -227,7 +227,7 @@ The Domemaster3D shader v1.5 was compiled using CentOS Linux 6.4.
 If there are any issues with running the shader, the developer can be reached at: 
 andrew@andrewhazelden.com
 
-##  Manual Install for Maya 2011 to 2016 x64 on Mac OS X ##
+##  Manual Install for Maya 2011 to 2016 x64 on macOS ##
 
 **Step 1.** Extract the ZIP file and copy the included "Domemaster3D" folder to:  
 `/Applications/Domemaster3D/`
@@ -247,21 +247,25 @@ for your platform, rename it to "Maya.env", and copy it to your user
 account's "Maya version-x64" folder:  
 `~/Library/Preferences/Autodesk/maya/<Maya Version Number>/Maya.env`
 
-**Step 3.** If you are running Mac OS X 10.8, 10.9, and 10.10 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run. This will allow Maya to run the unsigned Domemaster3D shader.
+**Step 3.** If you are running macOS 10.8, 10.9, 10.10, 10.11, or 10.12 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run. This will allow Maya to run the unsigned Domemaster3D shader.
 
-**Step 4.** (Optional) If you are interested in using the DomeText tool or the Dome Histogram tool on Mac OS X, the ImageMagick library has to be installed separately. This only has to be done on the artist's workstation system and is not required on render farm systems.
+**Step 4.** (Optional) If you are interested in using the DomeText tool or the Dome Histogram tool on macOS, the ImageMagick library has to be installed separately. This only has to be done on the artist's workstation system and is not required on render farm systems.
 
-The Cactus Lab website has an Imagemagick for Mac OS X build that works with Mac OS X 10.5 to 10.10. You want the first download item `ImageMagick 6.9.1-0 for Mac OS X 10.5 – 10.10` listed on the Cactus Lab webpage:
+The Cactus Lab website has an Imagemagick for macOS build that works with Mac OS X 10.5 to 10.12. You want the first download item `ImageMagick 6.9.1-0 for macOS 10.5 – 10.10` listed on the Cactus Lab webpage:
 
 [http://cactuslab.com/imagemagick/](http://cactuslab.com/imagemagick/)
 
-The Imagemagick Project also hosts a Mac OS X Yosemite build version of the library:
+The Imagemagick Project also hosts a macOS build version of the library:
  
 [http://www.imagemagick.org/script/binary-releases.php#macosx](http://www.imagemagick.org/script/binary-releases.php#macosx)
 
-For the technically inclined Mac user you can install ImageMagick using Xcode and the Mac Ports tool ( https://www.macports.org/ ) with the terminal command:  
+For the technically inclined macOS user you can install ImageMagick using Xcode and the [Mac Ports tool](https://www.macports.org/) with the terminal command:  
+
     sudo ports install ImageMagick
 
+You can also install ImageMagick using [homebrew](http://brew.sh):
+
+    brew install ImageMagick
 
 ##  Manual Install for Maya 2010 to 2016 x64 on Windows ##
 
@@ -304,7 +308,7 @@ Linux Install Path:
 Windows Install Path:  
 `C:\Program Files\Domemaster3D\`
 
-Mac OS X Install Path:  
+macOS Install Path:  
 `/Applications/Domemaster3D/`
 
 
@@ -318,7 +322,7 @@ Linux include Path:
 Windows include Path:  
 `C:\Program Files\Domemaster3D\mr-standalone\include\`
 
-Mac OS X include Path:  
+macOS include Path:  
 `/Applications/Domemaster3D/mr-standalone/include/`
 
 Copy the include files to your mrsat or ray directories:
@@ -326,8 +330,12 @@ Copy the include files to your mrsat or ray directories:
 Windows Mental Ray Satellite include Install Path:  
 `C:\Program Files\Autodesk\mrsat<version number>-maya<version number>\include\`
 
-Mac OS X Mental Ray Satellite include Install Path:  
+macOS Mental Ray Satellite include Install Path:  
 `/Applications/Autodesk/mrsat<version number>-maya<version number>/include/`
+
+or
+
+`/Applications/NVIDIA Corporation/mentalray-3.14-standalone-for-Maya-2017/shaders/include/`
 
 Linux Mental Ray Satellite include Install Path:  
 `/usr/autodesk/mentalraysat<version number>/include/`
@@ -346,7 +354,7 @@ Linux Shader Lib Path:
 Windows Shader Lib Path:  
 `C:\Program Files\Domemaster3D\mr-standalone\windows-x64\`
 
-Mac OS X Shader Lib Path:  
+macOS Shader Lib Path:  
 `/Applications/Domemaster3D/mr-standalone/mac-x64/`
 
 Copy the library files to your mrsat or ray directories:
@@ -354,8 +362,12 @@ Copy the library files to your mrsat or ray directories:
 Windows Mental Ray Satellite Lib Install Path:  
 `C:\Program Files\Autodesk\mrsat<version number>-maya<version number>\lib\`
 
-Mac OS X Mental Ray Satellite Lib Install Path:  
+macOS Mental Ray Satellite Lib Install Path:  
 `/Applications/Autodesk/mrsat<version number>-maya<version number>/lib/`
+
+or
+
+`/Applications/NVIDIA Corporation/mentalray-3.14-standalone-for-Maya-2017/shaders/`
 
 Linux Mental Ray Satellite Lib Install Path:  
 `/usr/autodesk/mentalraysat<version number>-x64/lib/`
@@ -383,7 +395,7 @@ You can uninstall all of the components in the Domemaster3D shader using the uni
 On Windows the Domemaster3D uninstaller is located at:  
 `C:\Program Files\Domemaster3D\uninstall.exe`
 
-On Mac OS X the Domemaster3D uninstaller is located at:  
+macOS the Domemaster3D uninstaller is located at:  
 `/Applications/Domemaster3D/uninstall.app`
 
 If you have run the installer multiple times you may notice a few rollback files left in the Domemaster3D folder after the uninstallation is complete. At this point you can can delete the rollback folders and the Domemaster3D folder without any issues.
