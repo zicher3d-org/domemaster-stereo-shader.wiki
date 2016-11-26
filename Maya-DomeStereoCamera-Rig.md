@@ -125,7 +125,7 @@ And the `Camera Set Callback` value is set up using the code on this line:
 
 `cmds.stereoRigManager(cameraSetFunc=['DomeStereoCamera','domeStereoRig.attachToCameraSet'] )`
 
-Since the userSetup.py script is running as a startup item the code was wrapped in an `cmds.evalDeferred()` function so it will be run after the Maya startup phase is complete, the `stereoCamera.mll` plugin has loaded, and Maya is running in "idle mode".
+Since the "`userSetup.py`" script is running as a startup item the code was wrapped in an `cmds.evalDeferred()` function so it will be run after the Maya startup phase is complete, the `stereoCamera.mll` plugin has loaded, and Maya is running in "idle mode".
 
 To set our rig named DomeStereoCamera as the default stereo camera rig we use the following code:  
 `cmds.stereoRigManager(defaultRig='DomeStereoCamera')`
