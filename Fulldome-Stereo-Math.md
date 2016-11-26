@@ -2,9 +2,6 @@
 
 ----------
 
-
-2015-03-22 11.30 pm
-
 During the development stage of the DomemasterStereo / domeAFL_FOV_Stereo shader, several 3DS Max test scenes with expressions and scripts were used to simulate the camera separation and convergence controls.
 
 The original simulator files were posted and discussed on the Domemaster Stereo Shader NING group thread:
