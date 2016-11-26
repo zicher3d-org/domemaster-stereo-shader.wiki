@@ -9,13 +9,13 @@
 
 The starglobe feature makes it easy to create starry sky backgrounds. The starglobe uses a specially prepared spherical shape that uses a unique all polygon quads based geometry. This eliminates the issues caused by pinch points on a typical NURBS or polygon sphere.
 
-Included with the Domemaster3D version 1.5 release are .ma, .max, .fbx, and .obj meshes and a set of custom starglobe texture maps.
+Included with the Domemaster3D version 2.x releases are .ma, .max, .fbx, and .obj meshes and a set of custom starglobe texture maps.
 
 # 3DS Max Starglobe #
 
 ![3DS Max Starglobe](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/3ds_max_starglobe.png)
 
-The Starglobe has been completely redone for 3DS max in the Domemaster3D 1.4 Beta 9 release. There is a `starglobe_mesh_2K.max` and `starglobe_mesh_8K.max`  version of the starglobe that can be found in the folder: `C:\Program Files\Domemaster3D\sourceimages`
+The Starglobe has been completely redone for 3DS max. There is a "`starglobe_mesh_2K.max`" and "`starglobe_mesh_8K.max`" version of the starglobe that can be found in the folder: `C:\Program Files\Domemaster3D\sourceimages`
 
 This updated model fixes the self-illuminating texture issue that was present in previous 3DS Max releases. I would like to extend a special thanks to Roberto Ziche for looking into the issue and providing a solution.
 
@@ -50,9 +50,9 @@ The new starglobe tool is based upon Jason Fletcher's starglobe texture map that
 ## Models ##
 The starglobe models are stored in the `C:\Program Files\Domemaster3D\sourceimages` folder on Windows.
 
-The model `starglobe.obj` is an all quads based polygon sphere with a custom UV layout that is optimized to avoid texture pinching at the poles.
+The model "`starglobe.obj`" is an all quads based polygon sphere with a custom UV layout that is optimized to avoid texture pinching at the poles.
 
-The model `starglobe_mesh.ma` has the same geometry as the starglobe.obj model but is stored in a Maya ascii file.
+The model "`starglobe_mesh.ma`" has the same geometry as the "`starglobe.obj`" model but is stored in a Maya ASCII file.
 
 ![quadsphere mesh](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/quadsphere-geometry.png)
 
@@ -60,29 +60,29 @@ The model `starglobe_mesh.ma` has the same geometry as the starglobe.obj model b
 
 The starglobe textures are stored in the `C:\Program Files\Domemaster3D\sourceimages` folder on Windows.
 
-The texture map named `starglobe_quadsphere_2k.jpg` is a 2048x2048 resolution starglobe image in the custom quadsphere UV layout.
+The texture map named "`starglobe_quadsphere_2k.jpg`" is a 2048x2048 resolution starglobe image in the custom quadsphere UV layout.
 
-The texture map named `starglobe_quadsphere_8k.jpg` is a 8192x8192 resolution starglobe image in the custom quadsphere UV layout.
+The texture map named "`starglobe_quadsphere_8k.jpg`" is a 8192x8192 resolution starglobe image in the custom quadsphere UV layout.
 
-The texure map named `starglobe_equirect_8k.jpg` is a 8192x4096 resolution starglobe image in the latitude/longitude equirectangular format.
+The texure map named "`starglobe_equirect_8k.jpg`" is a 8192x4096 resolution starglobe image in the latitude/longitude equirectangular format.
 
 # Starglobe Texture Mapping #
 
-The Maya Starglobe Shelf tool uses a novel approach to texture mapping where an incandescent Lambert material is used in the realtime viewports and a mental ray native `mia_material_x_passes` shading network is used at render time.
+The Maya Starglobe Shelf tool uses a novel approach to texture mapping where an incandescent Lambert material is used in the realtime viewports and a mental ray native "`mia_material_x_passes`" shading network is used at render time.
 
 ![Complete starglobe shading network](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/Domemaster3D-Maya-Starglobe.png)
 
-The benefit of this approach is the 2048x2048 texture map is linked to the realtime version of the Lambert shader and at 8192x8192 texture map is used at render time with the mental ray shader. The mental ray shading nodes have the additional feature of avoiding the common "blurry-line" artifact.
+The benefit of this approach is the 2048x2048 texture map is linked to the realtime version of the Lambert shader and at 8192x8192 texture map is used at render time with the mental ray shader. The mental ray shading nodes have the additional feature of avoiding the common "blurry-line" artifact that existed when using older copies of mental ray prior to mental ray 3.14.
 
 ## Light Linking ##
 
-In order to avoid lighting issues on the starglobe mesh a custom light linking mode was used in the `mia_material_x_passes` shader. This should remove the need to manually stop the starglobe from interacting with the lights in your Maya scene.
+In order to avoid lighting issues on the starglobe mesh a custom light linking mode was used in the "`mia_material_x_passes`" shader. This should remove the need to manually stop the starglobe from interacting with the lights in your Maya scene.
 
 ![light linking in mental ray](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/mia_material_x_passes_light_linking.png)
 
 ## Starglobe Brightness Controls ##
 
-The Domemaster3D v1.5 release adds another component to the starglobe shading network: a remapColor node that can be used to adjust the exposure of the render time starglobe texture map.
+The Domemaster3D v1.5 has another component in the starglobe shading network: a remapColor node that can be used to adjust the exposure of the render time starglobe texture map.
 
 ![starglobe shading network](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya-starglobe-shading-network.png)  
 
@@ -94,13 +94,13 @@ To adjust the overall night sky image exposure, select the starglobe_remapColor 
 
 ## Starglobe + Maya 2016 Color Management ##
 
-If you are rendering to PNG output in Maya 2016 with Mental Ray you have to adjust the color management settings in the Maya Render Settings window to avoid visible color shifts in your renderings.
+If you are rendering to PNG output in Maya 2016+ with Mental Ray you have to adjust the color management settings in the Maya Render Settings window to avoid visible color shifts in your renderings.
 
 To render a PNG 8-bit per channel output in Maya 2016 you need to do the following steps:
 
 1. Start by opening the Render Settings window and switch to the common tab.
 
-2. Expand the Color Management section and enable the **Apply Output Transform** to Render checkbox. Then set the **Output Transform** options menu to `RAW`.
+2. Expand the Color Management section and enable the **Apply Output Transform** to Render checkbox. Then set the **Output Transform** options menu to "`RAW`".
 
   ![Output Transform](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya2016-output-transform-raw.png)
 
@@ -108,12 +108,12 @@ To render a PNG 8-bit per channel output in Maya 2016 you need to do the followi
 
   Switch to the **Scene** tab in the Render Settings window and then expand the **Canvas** section, and then expand the **Primary Framebuffer** section too.
 
-  Set the **Data Type** option to `RGBA (Byte) 4x8 Bit`.
+  Set the **Data Type** option to "`RGBA (Byte) 4x8 Bit`".
 
   ![Framebuffer Settings](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya2016-framebuffer-data-type.png)
 
-4. If you want the real-time viewport windows in Maya to show the textures and materials with the same 8-bit per channel "PNG friendly" color management settings used in step 3 with mental ray, we need to set the viewport to use the `RAW` setting as well.
+4. If you want the real-time viewport windows in Maya to show the textures and materials with the same 8-bit per channel "PNG friendly" color management settings used in step 3 with mental ray, we need to set the viewport to use the "`RAW`" setting as well.
 
-  In the viewport window toolbar in maya 2016 there is a color manegement options menu. Select the `RAW` setting and the textures will look the same as they will appear when rendered in mental ray.
+  In the viewport window toolbar in maya 2016 there is a color management options menu. Select the `RAW` setting and the textures will look the same as they will appear when rendered in mental ray.
 
   ![RAW Viewport Color Management](http://www.andrewhazelden.com/projects/domemaster3D/wiki/starglobe/maya2016-viewport-color-settings.png)
