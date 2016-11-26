@@ -4,21 +4,19 @@ The Dome Diagnostics tool provides a markdown formatted report log that analyses
 
 ![Diagnostics Log in Stackedit](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-stackedit.png)
 
-
 ## Launching the Diagnostics Tool ##
 
 After you run the Dome Diagnostics tool a log is saved to your desktop. If you have notepad++ installed on your system, the log file will be opened in a new notepad++ window.
 
-
 ### Domemaster3D Shelf Item ###
 
-The Dome Diagnostics tool can be launched from the Domemaster3D shelf by clicking on the `Diag` shelf icon.
+The Dome Diagnostics tool can be launched from the Domemaster3D shelf by clicking on the "`Diag`" shelf icon.
 
 ![Dome Diag Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-shelf-item.png)
 
 ### Domemaster3D Menu Item ###
 
-If you switch to the Rendering menu set, you can open the Domemaster3D menu and select the `Create Diagnostics Report` menu item.
+If you switch to the Rendering menu set, you can open the Domemaster3D menu and select the "`Create Diagnostics Report`" menu item.
 
 ![Diagnostics Menu Item](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-menu-item.png)
 
@@ -45,7 +43,6 @@ Here is an example using Maya Batch with the domeDiagnostics() MEL function on M
 Here is an example using Maya Batch with the domeDiagnostics() MEL function on Linux. For the example it is expected that the mayabatch program folder is in your system path variable.
 
     mayabatch -script "/opt/Domemaster3D/maya/common/scripts/domeDiagnostics.mel" -command "domeDiagnostics();"
-
 
 ## Diagnostics Report ##
 
@@ -289,10 +286,13 @@ Using the above naming template, running the analysis report on a computer with 
 The diagnostics output is formatted in plain text format using the "markdown" syntax and can be opened in [Markdown Pad](http://www.markdownpad.com/) / [StackEdit](https://stackedit.io/) /  [Notepad++](http://www.notepad-plus-plus.org/) / [TextWrangler](http://www.barebones.com/products/textwrangler/)  / [BBedit](http://www.barebones.com/products/bbedit/) / [Atom](http://atom.io) or any other plain text editor. My personal favorite "visual" markdown document editors are **Markdown Pad**, and **Atom** and they both are available as free to use programs.
 
 ### StackEdit ###
+
 ![Diagnostics Log in Stackedit](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-stackedit.png)
 
 ### Markdown Pad ###
+
 ![Diagnostics Log in Markdown Pad](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-markdown-pad.png)
 
 ### Notepad++ ###
+
 ![Diagnostics Log in Notepad++](http://www.andrewhazelden.com/projects/domemaster3D/wiki/diagnostics/diagnostics-notepad++.png)
