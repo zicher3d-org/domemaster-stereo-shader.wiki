@@ -2,8 +2,6 @@
 
 ## Overview ##
 
-Domemaster3D is a set of fulldome stereo and latlong stereo production lens shaders for Maya/3DS Max/Softimage/Houdini (Arnold)/Cinema4D (Arnold)/Mental Ray/Vray/Arnold/Maxwell Render.
-
 This guide covers the Cinema4D + [Arnold C4DtoA plugin renderer](https://www.solidangle.com/arnold/arnold-for-cinema-4d/) version of the Domemaster Stereo Shaders.
 
 ## Known Issues ##
@@ -110,7 +108,7 @@ To enable the custom lens shaders, select the camera tab in Arnold Tag window an
 
 When the Domemaster3D shaders are installed you will have the entries DomemasterStereo, DomemasterWxH, and LatLongStereo added to this list.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/c4dtoa_arnold_parameters.png)
+![C4DtoA Parameters](http://www.andrewhazelden.com/projects/domemaster3D/wiki/arnold/c4dtoa_arnold_parameters.png)
 
 The Main tab in the Arnold Tag attributes section gives you access to all of the lens shaders custom attributes. 
 
