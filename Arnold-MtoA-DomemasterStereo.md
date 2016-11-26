@@ -33,6 +33,7 @@ At this point, the DomemasterStereo shader will render a stereo fulldome image b
 **Vertical Mode**: Enables the vertical dome mode which automatically adjusts the head turn setting and adds a turn compensation for the upper and lower part of the dome. It's a simplified and optimized version of the Dome Tilt Compensation with a 90 degree tilt angle, but with a different automatic handling of the top and bottom pinch correction. It is faster and easier to use.
 
 ### Custom Maps ###
+
 **Separation Map**: A value between 0-1 that multiples the **Camera Separation**. This attribute is meant to be used with a grayscale texture mapped to the screen space. It's used to control the amount of 3D effect, and eliminate it where desired.
 
 **Head Turn Map**: A value 0-1 that controls the amount of the head turn. This attribute is meant to be used with a grayscale texture mapped using the screen space. Typical use, keep the head straight while looking at the top of the dome.
@@ -53,4 +54,4 @@ At this point, the DomemasterStereo shader will render a stereo fulldome image b
 
 You can control the stereoscopic effect seen in the LatLongStereo and DomemasterStereo shaders with the help of control texture maps. 
 
-The `Domemaster Stereo Shader` shader's **Separation Multiplier**, **Turn Multiplier**, **Head Tilt** attributes support control texture mapping. The images have to be applied using screen space coordinates.
+The DomemasterStereo shader's **Separation Multiplier**, **Turn Multiplier**, **Head Tilt** attributes support control texture mapping. The images have to be applied using screen space coordinates.
