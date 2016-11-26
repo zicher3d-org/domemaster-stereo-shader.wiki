@@ -1,4 +1,4 @@
-# Compiling a macOS Build #
+## Compiling a macOS Build ##
 
 The latest macOS versions of the Domemaster3D shaders for macOS require 10.9, 10.10, 10.11, or 10.12 due to Xcode compatibility issues. If you wish to run the Domemaster3D shader with on macOS 10.6, 10.7, or 10.8 you need to compile a legacy version of the shader on your own system.
 
@@ -12,7 +12,7 @@ There are two ways to download Xcode from Apple:
 
 **A)** You can download Xcode from Apple using the Mac App Store for $5.
 
-Or 
+Or
 
 **B)** You can register for a (free) [Mac Dev Center account](https://developer.apple.com/devcenter/mac/index.action) and download Xcode by searching for for the keywords "xcode 3.2.6". **Note:** You have to be logged into the Mac Dev Center for the download to be listed in the search results.
 
