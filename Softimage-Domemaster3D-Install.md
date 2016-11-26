@@ -1,9 +1,8 @@
 # Domemaster3D for Softimage #
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/Using-the-domemaster3D-lens-shader.png)
+![Using Domemaster3D](http://www.andrewhazelden.com/projects/domemaster3D/softimage/Using-the-domemaster3D-lens-shader.png)
 
 The domemaster3D lens shader works with the mental ray renderer in Softimage.
-
 
 ## Introduction ##
 
@@ -23,43 +22,43 @@ This is the user interface for the Domemaster3d lens shader. The `DomeAFL_FOV_St
 
 ### Version 1.6 - October, 2014 ###
 
-Added a `LatLong_Stereo` rendering shader for creating spherical formatted stereoscopic output. 
+- Added a "`LatLong_Stereo`" rendering shader for creating spherical formatted stereoscopic output. 
 
-Added a S3D Viewer tool for previewing anaglyph stereoscopic 3D comps in the Softimage FX Tree viewer.
+- Added a S3D Viewer tool for previewing anaglyph stereoscopic 3D comps in the Softimage FX Tree viewer.
 
-Updated the Automagic tool
+- Updated the Automagic tool
 
-Updated the Domemaster3D toolbar
+- Updated the Domemaster3D toolbar
 
-Updated the `domeAFL_FOV_Stereo` camera rig and SPDL files
+- Updated the "`domeAFL_FOV_Stereo`" camera rig and SPDL files
 
 ### Version 1.4 Beta 4 - March 23, 2014 ###
 
-Updated the Starglobe script to add realtime openGL and rendertime polygon subdivision smoothing on the "starry sky" quadsphere mesh.
+- Updated the Starglobe script to add realtime openGL and rendertime polygon subdivision smoothing on the "starry sky" quadsphere mesh.
 
-Added a DomeViewer toolbar button that creates a fulldome media viewer in Softimage. You can use the tool to review domemaster angular fisheye images, or video files.  
+- Added a DomeViewer toolbar button that creates a fulldome media viewer in Softimage. You can use the tool to review domemaster angular fisheye images, or video files.  
 
 ### Version 1.4 Beta 3 - March 4, 2014 ###
 
-Updated the toolbar scripts to stop Softimage from opening the floating property windows when the python button scripts are launched. This significantly reduces the floating window clutter.
+- Updated the toolbar scripts to stop Softimage from opening the floating property windows when the python button scripts are launched. This significantly reduces the floating window clutter.
 
 ### Version 1.4 Beta 2 - March 3, 2014 ###
 
-Improved the toolbar with a revised stereo camera rig, and improved starglobe tool, added a reference grid, an automagic fulldome tool, and new resolution presets. 
+- Improved the toolbar with a revised stereo camera rig, and improved starglobe tool, added a reference grid, an automagic fulldome tool, and new resolution presets. 
 
-Fixed an outstanding issue with the `domeAFL_FOV` spdl file so the 2D lens shader works correctly.
+- Fixed an outstanding issue with the `domeAFL_FOV` spdl file so the 2D lens shader works correctly.
 
 ### Version 1.4 Beta 1 - February 24, 2014 ###
 
-Ported the Domemaster3D shelf from Maya to Softimage, added a Softimage version of the Starglobe tool.
+- Ported the Domemaster3D shelf from Maya to Softimage, added a Softimage version of the Starglobe tool.
 
 ### Version 1.1 - January 23, 2014 ###
 
-The domeAFL library has been recompiled to match the shader binary in the Maya and 3DS Max release and the latlong_lens shader has been added to the addon.
+- The domeAFL library has been recompiled to match the shader binary in the Maya and 3DS Max release and the latlong_lens shader has been added to the addon.
 
 ### Version 1.0 - June 15, 2012 ###
 
-This is the beta version of the Domemaster3D Lens Shader for Softimage. It has been tested with Softimage 2013 64-bit on Windows 7.
+- This is the beta version of the Domemaster3D Lens Shader for Softimage. It has been tested with Softimage 2013 64-bit on Windows 7.
 
 ## User Generated Movies ##
 
@@ -69,10 +68,9 @@ Here are a few interesting projects created by artists using the Domemaster3D sh
 
 Xterov was created using the `DomeAFL_FOV` shader with Softimage XSI and ICE.
 
-[![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/xterov_thumbnail.png)](http://vimeo.com/5179290)
+[![Xterov](http://www.andrewhazelden.com/projects/domemaster3D/softimage/xterov_thumbnail.png)](http://vimeo.com/5179290)
 
 [http://vimeo.com/51792909](http://vimeo.com/51792909)
-
 
 ## Installation Instructions ##
 ### Softimage on Windows ###
@@ -81,22 +79,23 @@ Open Softimage.
 
 From the File Menu Select > Add-On > Install...
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/1.File-install-add-ons.png)
+![Install Addons](http://www.andrewhazelden.com/projects/domemaster3D/softimage/1.File-install-add-ons.png)
 
 In the Install Add-On window next to the Filename **Select a File...** section click on the button labeled **...**.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/2.install-addons-select-an-addon.png)
+![Install the Selected Addon](http://www.andrewhazelden.com/projects/domemaster3D/softimage/2.install-addons-select-an-addon.png)
 
 In the file dialogue select the file **domemaster3D.xsiaddon**. This is the add-on package file that contains the Domemaster3D shader .dll and .spdl files. Click the **OK** Button.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/3.select-the-addon.png)
+![Select Addon File](http://www.andrewhazelden.com/projects/domemaster3D/softimage/3.select-the-addon.png)
 
 The files that are contained in the **domemaster3D.xsiaddon** package will be listed in the Install Add-On window. Click the **Install** button to load the Domemaster3D files. 
 
 By default the files will be copied into the folder:
+
 `C:\Users\Autodesk\Softimage_2013\Addons\domemaster3D`
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/4.click-install.png)
+![Click Install](http://www.andrewhazelden.com/projects/domemaster3D/softimage/4.click-install.png)
 
 Quit Softimage.
 
@@ -111,11 +110,12 @@ You should now have the following new lens shaders:
 - `LatLong_Stereo`
 - `rob_lookup_background`
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/preset-manager-lens-shader-nodes.png)
+![Preset Manager](http://www.andrewhazelden.com/projects/domemaster3D/softimage/preset-manager-lens-shader-nodes.png)
 
 The Render Tree preset manager lists the available lens shaders.
 
 ## How to add a Lens Shader in Softimage ##
+
 ### Select Your Camera ###
 
 Open the explorer window to view all of the cameras in the current scene. The hotkey is **Ctrl-8**.
@@ -130,13 +130,13 @@ In the Camera Editor window click on the "Lens Shaders" tab. This view lists len
 
 Let's attach a new lens shader to the current camera. In the "Lens Shaders" tab click the Add button
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/camera-editor.png)
+![Camera Editor](http://www.andrewhazelden.com/projects/domemaster3D/softimage/camera-editor.png)
 
 Click the Add button in the Camera Editor to add a lens shader.
 
-Pick one of the lens shaders from the pop-up menu such as `domeAFL_FOV_Stereo`.
+Pick one of the lens shaders from the pop-up menu such as "`domeAFL_FOV_Stereo`".
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/camera-editor-add-button.png)
+![Camera Editor Add Button](http://www.andrewhazelden.com/projects/domemaster3D/softimage/camera-editor-add-button.png)
 
 Choose a lens shader from the pop-up menu.
 
@@ -199,16 +199,15 @@ Maps used for the various multipliers and tilt settings will have to be custom m
 
 ## Node connections ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/Render-Tree-view.png)
+![Render Tree](http://www.andrewhazelden.com/projects/domemaster3D/softimage/Render-Tree-view.png)
 
 This is a screenshot of the render tree with the custom texture map applied using the camera's screen space.
 
-Set the `mib_texture_vector` "selspace" aka. select space value to 4 (screen space) to enable the camera UV space projection. This means the texture will be loaded using a projection to the UV space coordinates of the camera.
+Set the "`mib_texture_vector`" "selspace" aka. select space value to 4 (screen space) to enable the camera UV space projection. This means the texture will be loaded using a projection to the UV space coordinates of the camera.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/mib_texture_vector-settings-for-screen-space.png)
+![Texture Vector Node](http://www.andrewhazelden.com/projects/domemaster3D/softimage/mib_texture_vector-settings-for-screen-space.png)
 
-Set the `mib_texture_vector` selspace value to 4 to map the texture to screen space.
-
+Set the "`mib_texture_vector`" selspace value to 4 to map the texture to screen space.
 
     mib_texture_vector.out -> mib_texture_remap.input
         
@@ -232,49 +231,49 @@ In the Render Tree toolbar click the update icon (circular arrows) to load the c
 
 Scroll down in the Render tree sidebar to the SPDL Shaders -> lens section. Add a `domeAFL_FOV_stereo` shader to the work area.
 
-Connect `domeAFL_FOV_Stereo.out` to the Camera Lens Shaders.item
+Connect "`domeAFL_FOV_Stereo.out`" to the Camera Lens Shaders.item
 
 ### Let's create the supporting nodes for the custom separation map ###
 
-The `rob_lookup_background` shader lets you preview your camera coordinate space Separation and Head Turn Map textures before you map them to the domemaster shader `DomeAFL_FOV_Stereo` node.
+The "`rob_lookup_background`" shader lets you preview your camera coordinate space Separation and Head Turn Map textures before you map them to the domemaster shader `DomeAFL_FOV_Stereo` node.
 
-Scroll up to the Processing -> Conversion section in the render tree. Add a "Color to Scalar" node to the work area. This node will convert the texture from an RGB image into a greyscale "tex" image. Connect `Color_To_Scalar.out` to `rob_lookup_background.tex`
+Scroll up to the **Processing -> Conversion** section in the render tree. Add a "Color to Scalar" node to the work area. This node will convert the texture from an RGB image into a greyscale "tex" image. Connect "`Color_To_Scalar.out`" to "`rob_lookup_background.tex`".
 
-Scroll down in the Render tree sidebar to the mental ray -> texture section. Add a `mib_texture_filter_lookup` node to the work area. This node merges the image data with our custom camera space UV coordinates. Connect `mib_texture_filter_lookup.out` to `Color_to_Scalar.input`.
+Scroll down in the Render tree sidebar to the mental ray -> texture section. Add a `mib_texture_filter_lookup` node to the work area. This node merges the image data with our custom camera space UV coordinates. Connect "`mib_texture_filter_lookup.out`" to "`Color_to_Scalar.input`".
 
-Double click on the `mib_texture_filter_lookup` node in the render tree to open the editor. In the editor window next to the tex attribute click the New button. In the pop-up menu select "New From File...".
+Double click on the "`mib_texture_filter_lookup`" node in the render tree to open the editor. In the editor window next to the tex attribute click the New button. In the pop-up menu select **New From File...**.
 
-A "New Image Clip" dialogue will appear that lets you select a file texture from your hard drive. Select the file `separation_map.png` from the `domemaster3D_sample_project\Pictures` folder. Click the "OK" Button.
+A "New Image Clip" dialogue will appear that lets you select a file texture from your hard drive. Select the file "`separation_map.png`" from the "`domemaster3D_sample_project\Pictures`" folder. Click the "OK" Button.
 
-The `mib_texture_filter_lookup` node should now display a crescent shaped preview icon in the "tex" section.
+The "`mib_texture_filter_lookup`" node should now display a crescent shaped preview icon in the "tex" section.
 
 Let's connect the custom nodes to create the camera space UV coordinates. Start by closing any floating editor windows.
 
-We need to add two more nodes to the Render Tree. In the sidebar click on the mental ray -> textures section add a `mib_texture_vector` and a `mib_texture_remap` node.
+We need to add two more nodes to the Render Tree. In the sidebar click on the **mental ray -> textures** section add a "`mib_texture_vector`" and a "`mib_texture_remap`" node.
 
-Double click on the `mib_texture_vector` node. In the editor window change the `mib_texture_vector` node's selspace value to 4. This means the node will select the UV space for the texture from the current camera's UV coordinates. Close the floating editor window.
+Double click on the "`mib_texture_vector`" node. In the editor window change the "`mib_texture_vector`" node's selspace value to 4. This means the node will select the UV space for the texture from the current camera's UV coordinates. Close the floating editor window.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/mib_texture_vector-settings-for-screen-space.png)
+![Texture Vector Screen Space Settings](http://www.andrewhazelden.com/projects/domemaster3D/softimage/mib_texture_vector-settings-for-screen-space.png)
 
-Set the `mib_texture_vector` selspace value to 4 to map the texture to screen space.
+Set the "`mib_texture_vector`" selspace value to 4 to map the texture to screen space.
 
-Connect the `mib_texture_vector.out` to the `mib_texture_remap.input`.
+Connect the "`mib_texture_vector.out`" to the "`mib_texture_remap.input`".
 
-Connect the `mib_texture_remap.out` to the `mib_texture_filter_lookup.coord`.
+Connect the "`mib_texture_remap.out`" to the "`mib_texture_filter_lookup.coord`".
 
 Deselect all of the nodes in the render tree. From the Tools menu in the Render Tree window select Rearrange (Ctrl-R) to cleanup the work area.
 
-To see the results of the `rob_lookup_background` shader you need to click the "preview" or "render" buttons.
+To see the results of the "`rob_lookup_background`" shader you need to click the "preview" or "render" buttons.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/using-the-rob_lookup_background-shader.png)
+![Using the Rob Lookup Background Shader](http://www.andrewhazelden.com/projects/domemaster3D/softimage/using-the-rob_lookup_background-shader.png)
 
-This is what the `rob_lookup_background` shader looks like with a separation map applied.
+This is what the "`rob_lookup_background`" shader looks like with a separation map applied.
 
 ### Example Domemaster3D Softimage Scenes ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/sample-project-files.png)
+![Sample Project Files](http://www.andrewhazelden.com/projects/domemaster3D/softimage/sample-project-files.png)
 
-The domemaster3D Softimage add-on comes with a few examples.
+The Domemaster3D Softimage add-on comes with a few examples.
 
 - `domemaster3D_project_softimage_2013.zip`
   - `color-cube.scn`
@@ -289,60 +288,60 @@ The domemaster3D Softimage add-on comes with a few examples.
 
 ### Creating a Stereo Camera Rig ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/create-a-new-stereo-camera.png)
+![Create a new stereo camera](http://www.andrewhazelden.com/projects/domemaster3D/softimage/create-a-new-stereo-camera.png)
 
 You can create a new stereo camera rig using the Camera View menu item
 
 From the Camera View menu, select New Camera > Stereo. We now have a new stereo camera rig in our scene. We need to edit the stereo rig's camera properties. From the Stereo menu item select **Properties...**
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/stereo-camera-properties1.png)
+![Stereo Camera Properties 1](http://www.andrewhazelden.com/projects/domemaster3D/softimage/stereo-camera-properties1.png)
 
 You can edit the Softimage stereo camera rig properties using the stereo menu item.
 
-In the camera properties window set the Stereo Type of **Off**. This will allow the `DomeAFL_FOV_Stereo` shader to control the camera separation settings.
+In the camera properties window set the Stereo Type of **Off**. This will allow the "`DomeAFL_FOV_Stereo`" shader to control the camera separation settings.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/stereo-camera-properties.png)
+![Stereo Camera Properties 2](http://www.andrewhazelden.com/projects/domemaster3D/softimage/stereo-camera-properties.png)
 
-When creating your own Softimage stereo camera rig set the Stereo Type to Off so the `DomeAFL_FOV Stereo` node controls the camera separation.
+When creating your own Softimage stereo camera rig set the Stereo Type to Off so the "`DomeAFL_FOV Stereo`" node controls the camera separation.
 
-You can now copy the `domeAFL_FOV_Stereo` shading network we created in the section titled "How to make the custom map connections" in the Render tree by selecting the nodes and selecting "Copy Shader Branch". Apply a copy of the whole shading network to the center "StereoCamera", right "StereoCameraRight", and left "StereoCameraLeft" cameras in the Stereo Camera Rig.
+You can now copy the "`domeAFL_FOV_Stereo`" shading network we created in the section titled "How to make the custom map connections" in the Render tree by selecting the nodes and selecting "Copy Shader Branch". Apply a copy of the whole shading network to the center "StereoCamera", right "StereoCameraRight", and left "StereoCameraLeft" cameras in the Stereo Camera Rig.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/stereo-camera-rig-explorer.png)
+![Stereo Camera Rig Explorer](http://www.andrewhazelden.com/projects/domemaster3D/softimage/stereo-camera-rig-explorer.png)
 
 This is the Explorer view of the Softimage stereo camera.
 
-Open the `DomeAFL_FOV_Stereo` node connected to each camera view in the rig. In the **`DomeAFL_FOV_Stereo`** node set the Camera popup menu item to match the name of the connected camera view.
+Open the "`DomeAFL_FOV_Stereo`" node connected to each camera view in the rig. In the **`DomeAFL_FOV_Stereo`** node set the Camera popup menu item to match the name of the connected camera view.
 
 For example set the camera setting to "Left" for the lens shader connected to the `StereoCamera_Left` camera.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/stereo-camera-left.png)
+![Stereo Camera Left](http://www.andrewhazelden.com/projects/domemaster3D/softimage/stereo-camera-left.png)
 
 These are the settings I used for the **left camera** in the stereo rig.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/stereo-camera-right.png)
+![Stereo Camera Right](http://www.andrewhazelden.com/projects/domemaster3D/softimage/stereo-camera-right.png)
 
 These are the settings I used for the **right camera** in the stereo rig.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/center-stereo-camera-view.png)
+![Center Stereo Camera View](http://www.andrewhazelden.com/projects/domemaster3D/softimage/center-stereo-camera-view.png)
 
 These are the settings I used for the **center camera** in the stereo rig.
 
-You can render a "center" camera view by setting the `DomeAFL_FOV_Stereo` node to "Center" for the lens shader connected to the StereoCamera view.
+You can render a "center" camera view by setting the "`DomeAFL_FOV_Stereo`" node to "Center" for the lens shader connected to the StereoCamera view.
 
 ### Rendering the Passes ###
 
 You can render the Center, Left and Right camera passes at the same time by using the Render Manager.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/center-render-pass.png)
+![Center Render Pass](http://www.andrewhazelden.com/projects/domemaster3D/softimage/center-render-pass.png)
 
-The center camera is set to be rendered in the `Default_Pass` in the render manager.
+The center camera is set to be rendered in the "`Default_Pass`" in the render manager.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/left-render-pass.png)
+![Left Render Pass](http://www.andrewhazelden.com/projects/domemaster3D/softimage/left-render-pass.png)
 
-In the Render Manager I created another render pass called `Left_Pass`. I set the Pass Camera to `StereoCamera_Left`.
+In the Render Manager I created another render pass called "`Left_Pass`". I set the Pass Camera to `StereoCamera_Left`.
 
 With the three passes created we can now render all the camera views at the same time.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/softimage/render-all-passes.png)
+![Render All Passes](http://www.andrewhazelden.com/projects/domemaster3D/softimage/render-all-passes.png)
 
 To render the three cameras click the **Render > All Passes** Button.
