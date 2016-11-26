@@ -18,7 +18,7 @@ This is due to the fact that Maxwell Studio uses meters internally and the scene
 
 Near the top of the Optics section is a **Lens** attribute that lets you switch the current lens shader model.
 
-![Lens Model](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/latlong-lens-type-attr.png)
+![Lens Model](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/latlong-lens-attr.png)
 
 For this wiki page we are focusing on the LatLong Stereo lens model that outputs an latitude longitude format stereo image that is also called an equirectangular or spherical format.
 
