@@ -21,19 +21,21 @@
 
 # Introduction #
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/dometext_anaglyph.png)
+![Preview Image](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/dometext_anaglyph.png)
 
 The DomeText title tool makes it a snap to create raster titles and scrolling credits in Maya. When you add a new title element to your Maya scene the title creation settings are saved to the texture node. This makes it easy to re-edit and modify your DomeText title sequences.
 
 The DomeText tool supports a wide variety of image output formats and is powered by the open source [ImageMagick library](http://www.imagemagick.org/script/index.php "ImageMagick library"). ImageMagick is included with the Windows 64-bit release of the Domemaster3D shader. If you are on a Linux system, chances are you already have a copy of imagemagick installed with your operating system. 
 
-If you are interested in using the DomeText tool on Mac OS X, the ImageMagick library has to be installed separately. For the technically inclined Mac user you can install ImageMagick using Xcode and the [Mac Ports tool](https://www.macports.org/ "Mac Ports") with the terminal command:  
-`sudo ports install ImageMagick`
+If you are interested in using the DomeText tool on macOS, the ImageMagick library has to be installed separately. For the technically inclined macOS user you can install ImageMagick using Xcode and the [Mac Ports tool](https://www.macports.org/) with the terminal command:  
 
-ImageMagick for Mac OS X is also available from: [http://www.imagemagick.org/script/binary-releases.php#macosx](http://www.imagemagick.org/script/binary-releases.php#macosx "http://www.imagemagick.org/script/binary-releases.php#macosx")
+    sudo ports install ImageMagick
 
+You can also install ImageMagick using [homebrew](http://brew.sh):
 
+    brew install ImageMagick
 
+ImageMagick for macOS is also available from: [http://www.imagemagick.org/script/binary-releases.php#macosx](http://www.imagemagick.org/script/binary-releases.php#macosx)
 
 # Dome Text User Interface #
 
@@ -43,7 +45,7 @@ Here is a screenshot of the DomeText GUI. The DomeText window is dockable so you
 
 ## Copy Text Settings ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/copy-text-settings.png)
+![Settings](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/copy-text-settings.png)
 
 Any title text created using the DomeText tool can be updated using the **Copy Text Settings From** options menu. This menu provides an easy way to reload the original title creation settings back into the current DomeText window. It works by listing all of the DomeText created file nodes that exist in the Hypershade. When you select an item in the menu, the creation settings used in original title is recalled from the file node's Extra Attributes section and loaded into the DomeText window.
 
@@ -53,7 +55,7 @@ If you want to better organize your Maya scene, you can rename the "title card" 
 
 ## Text Entry ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/text-entry.png)
+![Text Entry](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/text-entry.png)
 
 When you create a title you can type in or paste your title message in the text entry field. The entry field is flexible and supports extended characters and internationalized character encoding systems. You are free to add spaces, tabs, and hard formatted newlines to your titles. The DomeText tool automatically wraps long paragraphs so you don't have to worry about adding hard carriage returns to a block of text.
 
@@ -61,23 +63,21 @@ If you have a longer title sequence and want the text to look crisper, you can s
 
 ## Font Styles ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/font-styles.png)
+![Font Styles](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/font-styles.png)
 
 The **Font** options menu lists all of the fonts that are installed in your operating system's font folder(s). The default font is the classic sanserif typeface "Arial".
 
-On Windows the default font folder is:
+**On Windows the default font folder is:**
 
 `C:\Windows\Fonts\`  
 
-
-On Mac OS X the font folders are:
+**On Mac OS X the font folders are:**
 
 `/Library/Fonts/`  
 `/System/Library/Fonts/`  
 `~/Library/Fonts/`  
 
-
-On Linux the default font folder is:
+**On Linux the default font folder is:**
 
 `/usr/share/fonts/`  
 
@@ -105,7 +105,7 @@ The **Kerning** control allows you to adjust the spacing between each character.
  
 ## Color Styles ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/color-styles.png)
+![Color Styles](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/color-styles.png)
 
 The Color Styles section controls the background transparency setting, and the foreground and background colors used on the rendered DomeText.
 
@@ -113,7 +113,7 @@ The **Foreground Color** swatch controls the color of the rendered text. You can
 
 In the color swatch window you can change your color picker from HSV (Hue Saturation Value) over to the RGB (Red Green Blue) color picker by clicking on the HSV popup menu and changing the color picker to RGB 0-1, or RGB 0-255. The RGB 0-255 format will be the most familiar color palette for longtime Adobe Photoshop users.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/changing-the-color-picker.png)
+![Color Picker](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/changing-the-color-picker.png)
 
 The **Background Color** swatch controls the area behind the rendered text. The background color value you choose here is also used as the "default color" value on the Maya file texture node which will become visible if text animation is used to scroll the dome text message outside the visible UV space of your supporting dome text geometry. If you want a solid fill color to be visible in the background behind your dome text you need to uncheck the "Transparent Background" control.
 
@@ -125,7 +125,7 @@ If you un-check the transparent background option the text will be rendered with
 
 ## Image Controls ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/image-controls.png)
+![Image Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/image-controls.png)
 
 The Image Controls section allows you to choose the folder where the DomeText image is saved, the file name and file type, and the image width and height. 
 
@@ -172,7 +172,7 @@ If you set the Image Height to the (auto) mode the DomeText raster texture is cr
 
 ## Shape Controls ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/shape-controls.png)
+![Shape Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/shape-controls.png)
 
 You can use the **Align Text to Camera** options menu to select a Maya camera in your scene. The DomeText tool will then create an aim constraint to keep the text caption aligned towards the selected camera during your animation. If you move the text element or the camera the DomeText supporting shape will update the rotation automatically to face towards the selected camera.
 
@@ -195,7 +195,7 @@ If you want a cylinder shape to have a larger diameter you need to increase the 
 
 ## Texture Placement ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/texture-placement.png)
+![Texture Placement](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/texture-placement.png)
 
 The **Flip Text Direction** control will mirror your text horizontally which is handy if you chose to use the cylinder shape and want to make the text readable with the camera placed either on the inside or the outside of the shape.
 
@@ -205,7 +205,7 @@ If you are creating a scrolling title sequence you will probably want to disable
 
 ## Text Animation Controls ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/text-animation-controls.png)
+![Text Animation Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/text-animation-controls.png)
 
 The **Auto Scroll Direction** popup menu allows you to have the text scroll in a preset direction. You can choose between **Off**, **Scroll Left**, **Scroll Right**, **Scroll Up**, and **Scroll Down**.
 
@@ -219,7 +219,7 @@ The **Loop Animation** control makes it easy to create a continuously animated t
 
 Note: If you want the text to scroll continuously it is important to have the text wrapping "WrapU" and "WrapV" options enabled.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/cylindrical-dome-text.png)
+![Cylindrical Text](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/cylindrical-dome-text.png)
 
 You can place a continuously scrolling message on the cylinder shape and the text will chase around in a circular fashion using either the **Scroll Left** or **Scroll Right** direction. 
 
@@ -227,12 +227,13 @@ If you want to have a cylinder with a short height and a large diameter you can 
 
 ## Custom ImageMagick Text Options ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/custom-imagemagick-text-options.png)
+![Custom ImageMagick Text](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/custom-imagemagick-text-options.png)
 
-The powerful open source Imagemagick graphics library is used to generate the DomeText graphic elements. The `Custom ImageMagick Text Options` field allows you to paste in your own [http://www.imagemagick.org/script/convert.php](http://www.imagemagick.org/script/convert.php "Imagemagick terminal commands") that will be added to the command line when the DomeText image is generated.
+The powerful open source Imagemagick graphics library is used to generate the DomeText graphic elements. The `Custom ImageMagick Text Options` field allows you to paste in your own [Imagemagick terminal commands](http://www.imagemagick.org/script/convert.php) that will be added to the command line when the DomeText image is generated.
 
 If you click the Imagemagick Help wizard icon you can see the list of available options. This wizard icon links to the ImageMagick convert tool webpage:
-[http://www.imagemagick.org/script/convert.php](http://www.imagemagick.org/script/convert.php "http://www.imagemagick.org/script/convert.php")
+
+[http://www.imagemagick.org/script/convert.php](http://www.imagemagick.org/script/convert.php)
 
 There are over 250 options available using the custom options text field. You can rotate and transform the frame, perform image filtering commands like like glows and blurs, load SVG graphics, and custom image background textures.
 
@@ -242,7 +243,7 @@ The -draw command allows you to create vector graphics primitives in the DomeTex
 
 ## Generating the Text ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/dometext-buttons.png)
+![Buttons](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/dometext-buttons.png)
 
 When you hit the **Create Text** button the new DomeText title is added to your scene.
 
@@ -262,19 +263,19 @@ The DomeText creation data can be viewed using the Hypershade and the Attribute 
 
 Expand the Extra Attributes section. Every option that was selected in the DomeText tool is now visible as an extra attribute that is stored with the file texture node.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/extra-attributes.png)
+![Extra Attributes](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/extra-attributes.png)
 
 To re-edit an existing title you can reload these extra attribute settings. Let's try this out. 
 
 After you create a few sample DomeText titles, scroll up to the top of the DomeText window. The **Copy Text Settings From** popup menu allows you to recall previous DomeText creation settings. By selecting one of the items in the options menu you will reload the previous title setting in the title tool.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/restore-dometext-creation-settings.png)
+![Text Creation Settings](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/restore-dometext-creation-settings.png)
 
 After you change the DomeText options you can click the "Create Text" button to create a revised title element.
 
 # Animating the Text Manually #
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/animated-horizontal-vertical-translate.png)
+![Animated Translate](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/animated-horizontal-vertical-translate.png)
 
 If you want to manually animate the text placement you can set keyframes on the vertical translate and horizontal translate controls. These settings are found on the Maya file texture node under the Extra Attributes section.
 
@@ -286,16 +287,15 @@ If you create and animate scrolling text with a solid (non-transparent) backgrou
 
 # My First DomeText Titles#
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/sample-title-crawl.png)
+![Title Crawl](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/sample-title-crawl.png)
 
 Let's create a scrolling credits title sequence in Maya.
 
 Start by clicking the DomeText icon in the Domemaster3D shelf.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/dometext-shelf-item.png)
+![Shelf Items](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/dometext-shelf-item.png)
 
 Paste the following sample text in the Text Entry field:
-
 
     Domemaster3D
     Title Generator
@@ -335,7 +335,7 @@ Set the Start Frame to **1** so the scrolling text animation starts on the first
 
 Uncheck the loop animation checkbox so the animated scrolling credits only scroll once.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/sample-credits-settings.png)
+![Sample Credits Settings](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/sample-credits-settings.png)
 
 Once you've set up the DomeText settings we are ready to create the new graphic elements.
 
@@ -347,15 +347,15 @@ You will need to set the viewport to use smooth shading with hardware texturing 
 
 The DomeText tool will scan the default font folders on your computer to locate the installed fonts. This process is automatic and the list is updated every time you click the DomeText icon in the shelf.
 
-On Windows the DomeText tool looks for fonts in the folder:
+**On Windows the DomeText tool looks for fonts in the folder:**
 
 `C:\Windows\Fonts\`
 
-On Mac OS X the DomeText tool looks for fonts in the following folders:
+**On macOS the DomeText tool looks for fonts in the following folders:**
 
 `~/Library/Fonts/`, `/Library/Fonts/`, and `/System/Library/Fonts/`
 
-On Linux the DomeText tool looks for fonts in the following folder:
+**On Linux the DomeText tool looks for fonts in the following folder:**
 
 `/usr/share/fonts/`
 
