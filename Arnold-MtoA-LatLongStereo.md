@@ -10,7 +10,7 @@ To change the LatLongStereo attributes, select the camera in your scene. Open th
 
 ## Known Issues ##
 
-The current version of the Arnold Domemaster3D shaders (as of 2015-02-23) are a development build. At this point in time there is no easy way to create screen space texture maps using Arnold's MtoA and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates.
+The current version of the Arnold Domemaster3D shaders for Maya are a development build. At this point in time there is no easy way to create screen space texture maps using Arnold's MtoA, HtoA, C4DtoA, and SItoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates.
 
 The LatLongStereo shader generally works fine. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute. The LatLongStereo shader should be rendered with a 2:1 aspect ratio to avoid vertically over-rendering the scene's FOV angle.
 
@@ -49,5 +49,5 @@ Also the LatLongStereo shader expects a 2:1 aspect ratio render resolution for t
 
 You can control the stereoscopic effect seen in the LatLongStereo and DomemasterStereo shaders with the help of control texture maps. 
 
-The `LatLong Stereo` shader's **Separation Multiplier** attribute supports control texture mapping. The image has to be applied using screen space coordinates.
+The LatLongStereo shader's **Separation Multiplier** attribute supports control texture mapping. The image has to be applied using screen space coordinates.
 
