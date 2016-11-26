@@ -1,4 +1,4 @@
-# DomeGrid Introduction #
+## DomeGrid Introduction ##
 
 ![DomeGrid User Interface Screenshot](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-user-interface.png)
 
@@ -8,12 +8,11 @@ The controls for the DomeGrid tool are accessed by opening the Outliner and sele
 
 ![Select the domeGrid group](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-select-domegrid-transform-object.png)
 
-# DomeGrid User Interface #
+## DomeGrid User Interface ##
 
 This is a screenshot of the domeGrid's **Extra Attribute** controls interface in the Attribute Editor. 
 
 ![Dome Grid Attributes](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-attributes.png)
-
 
 The following settings can be adjusted on the **`domeGrid`** group node:
 
@@ -29,7 +28,7 @@ The following settings can be adjusted on the **`domeGrid`** group node:
 - Grid Line Color
 - Grid Line Transparency
 
-## Field Of View ##
+### Field Of View ###
 
 ![Field Of View Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-fov-control.png)  
 
@@ -37,7 +36,7 @@ The **Field of View** control makes it easy to display a dome grid pattern with 
 
 ![Field of View Demo](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-fov-demo.png)  
 
-## Dome Radius ##
+### Dome Radius ###
 
 ![Dome Radius Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-dome-radius-control.png)  
 
@@ -45,31 +44,31 @@ The **Dome Radius** control allows you to scale the size of the DomeGrid geometr
 
 For example the **Dome Spans** default value of 12 matches the default 180 degree **Field of View** nicely. If you increased the **Field of View** to 360 degrees then doubling the **Dome Spans** value to 24 will keep the same square-ish proportions on the grid wirelines.
 
-## Dome Spans ##
+### Dome Spans ###
 
 ![Dome Spans Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-dome-spans-control.png)  
 
 The **Dome Spans** control adjusts the vertical resolution of the grid shape by adding more rows of detail on the dome grid mesh. The control range is 4-40 spans.
 
-## Dome Sections ##
+### Dome Sections ###
 
 ![Dome Sections Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-dome-sections-control.png)  
 
 The **Dome Sections** control adjusts the horizontal resolution of the grid shape by adding more columns of detail on the dome grid mesh. The control range is 4-120 sections.
 
-## Display Mode ##
+### Display Mode ###
 
 ![Display Mode Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-display-mode-control.png)  
 
 The **Display Mode** can be used to set the DomeGrid to "Off" (a hidden state), a "Wireframe" mode, a "Shaded" mode, or a "Wireframe on Shaded" mode.
 
-## Double Sided Shading ##
+### Double Sided Shading ###
 
 ![Double Sided Shading Control](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domegrid/domegrid-double-sided-shading-control.png)  
 
 The **Double Sided Shading** control makes it possible to look "through" the DomeGrid surface from either the inside or outside view.
 
-## Color Controls ##
+### Color Controls ###
 
 When you combine the features of the ***Grid Surface Color*** and ***Grid Line Color*** controls you can create some really creative color styles in seconds, especially if you combine them with the **Grid Line** and **Grid Surface** transparency features. 
 
@@ -107,7 +106,7 @@ The **Dome Surface Color** swatch lets you use a color picker to select a color 
 
 The **Grid Surface Transparency** control allows you to have a solid, semi-transparent, or fully transparent background fill color on the dome shape.
 
-# DomeGrid Example Video #
+## DomeGrid Example Video ##
 
 This is a preview video that shows a few of the Domemaster3D DomeGrid features:  
 [http://www.youtube.com/watch?v=5yC4Vw-Asq8](http://www.youtube.com/watch?v=5yC4Vw-Asq8)
