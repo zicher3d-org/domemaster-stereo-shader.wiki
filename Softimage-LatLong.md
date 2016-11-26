@@ -1,4 +1,4 @@
-# `LatLong_lens` shader for Softimage x64 #
+# `LatLong_lens` shader for Softimage #
 
 ![Adding a lens shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/latlong/softimage_latlong_project_rendering.png)
 
