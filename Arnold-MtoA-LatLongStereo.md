@@ -33,6 +33,7 @@ Also the LatLongStereo shader expects a 2:1 aspect ratio render resolution for t
 **Zenith Mode**: This attribute allows you to adjust the `LatLongStereo` lens shader to work with either a horizontal orientation (Zenith Mode OFF), or an upwards / vertical orientation (Zenith Mode ON) that lines up with the upright view orientation of the `Domemaster Stereo Shader` shaders.
 
 ### Custom Maps ###
+
 **Separation Map**: A value between 0-1 that multiples the **Camera Separation**. This attribute is meant to be used with a grayscale texture mapped to the screen space. It's used to control the amount of 3D effect, and eliminate it where desired.
 
 ### Image Orientation ###
@@ -50,4 +51,3 @@ Also the LatLongStereo shader expects a 2:1 aspect ratio render resolution for t
 You can control the stereoscopic effect seen in the LatLongStereo and DomemasterStereo shaders with the help of control texture maps. 
 
 The LatLongStereo shader's **Separation Multiplier** attribute supports control texture mapping. The image has to be applied using screen space coordinates.
-
