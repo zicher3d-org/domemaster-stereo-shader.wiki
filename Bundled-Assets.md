@@ -26,15 +26,15 @@ The Domemaster3D shader includes a variety of bundled assets to help with fulldo
 
 # Where is the Sourceimages Directory? #
 
-On Windows the sourceimages folder is located at:  
+**On Windows the sourceimages folder is located at:**  
 
     C:\Program Files\Domemaster3D\sourceimages
 
-On Mac OS X the sourceimages folder is located at:  
+**On macOS the sourceimages folder is located at:**  
  
 	/Applications/Domemaster3D/sourceimages
 
-On Linux the sourceimages folder is located at:  
+**On Linux the sourceimages folder is located at:**  
 
 	/opt/Domemaster3D/sourceimages
 
@@ -218,7 +218,7 @@ The standalone Maya .ma and .mb example scene files can be accessed by unzipping
 ----------
 
 
-If you have difficulty re-linking the Visor textures maps on Mac OS X or Linux you should try using the standalone Maya .ma and .mb scene files. 
+If you have difficulty re-linking the Visor textures maps on macOS or Linux you should try using the standalone Maya .ma and .mb scene files. 
 
 Note:  When a visor example is used in Maya it is added to your current scene. This means it uses your current render settings and timeline control settings. If you open the standalone .ma and .mb example scene files they will use the custom render settings that are saved in each file which will make some of the scenes look a bit better by default.
 
