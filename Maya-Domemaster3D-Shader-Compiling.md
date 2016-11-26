@@ -1,12 +1,12 @@
-# Compiling a Mac OS X Build #
+# Compiling a macOS Build #
 
-The latest Mac versions of the Domemaster3D shaders for Mac OS X require 10.9, 10.10, or 10.11 due to Xcode compatibility issues. If you wish to run the Domemaster3D shader with on Mac OS X 10.6, 10.7, or 10.8 you need to compile a legacy version of the shader on your own system.
+The latest macOS versions of the Domemaster3D shaders for macOS require 10.9, 10.10, 10.11, or 10.12 due to Xcode compatibility issues. If you wish to run the Domemaster3D shader with on macOS 10.6, 10.7, or 10.8 you need to compile a legacy version of the shader on your own system.
 
-This step-by-step guide should explain everything you need to do to compile a native Maya on Mac OS X version of the Domemaster3D shaders.
+This step-by-step guide should explain everything you need to do to compile a native Maya on macOS version of the Domemaster3D shaders.
 
 ### Step 1. Get the Xcode Compiler ###
 
-You need to start by downloading a copy of Apple's Xcode compiler that will run on your legacy Mac system. The most recent version of Xcode for Mac OS X 10.6 Snow Leopard users is Xcode 3.2.6
+You need to start by downloading a copy of Apple's Xcode compiler that will run on your legacy macOS system. The most recent version of Xcode for macOS X 10.6 Snow Leopard users is Xcode 3.2.6
 
 There are two ways to download Xcode from Apple:
 
