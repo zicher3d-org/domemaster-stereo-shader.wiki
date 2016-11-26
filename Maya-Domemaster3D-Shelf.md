@@ -121,19 +121,19 @@ The 2:1 aspect ratio resolution buttons are optimized for the `LatLong` and `Lat
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-open-project.png) Open Maya Project Folder Button ##
 
-The **PRO** button opens the current Maya project folder in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilus (Linux).
+The **PRO** button opens the current Maya project folder in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (macOS), Windows Explorer, or Nautilus (Linux).
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-open-scenes.png) Open Scenes Folder Button ##
 
-The **SCN** button opens the `scenes` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilus (Linux).
+The **SCN** button opens the `scenes` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (macOS), Windows Explorer, or Nautilus (Linux).
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-open-sourceimages.png) Open Sourceimages Folder Button ##
 
-The **SRC** button opens the `sourceimages` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilus (Linux).
+The **SRC** button opens the `sourceimages` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (macOS), Windows Explorer, or Nautilus (Linux).
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-open-images.png) Open Images Folder Button ##
 
-The **IMG** button opens the `images` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (Mac OS X), Windows Explorer, or Nautilus (Linux).
+The **IMG** button opens the `images` folder for the current project in a new window on your desktop. This is the same as if you manually browsed to the folder using Finder (macOS), Windows Explorer, or Nautilus (Linux).
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-tmp.png) Open Temporary Folder Button ##
 
@@ -151,7 +151,7 @@ The diagnostics output is formatted in plain text format using the "markdown" sy
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-task.png) Task Manager Button ##
 
-This button will open the Mac OS X Activity Monitor, the Gnome System Monitor, or the Windows Task Manager. This is useful to check the efficiency of the renderer by inspecting the memory usage and the processor utilization.
+This button will open the macOS Activity Monitor, the Gnome System Monitor, or the Windows Task Manager. This is useful to check the efficiency of the renderer by inspecting the memory usage and the processor utilization.
 
 ## ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-upgrade-nodes.png) Upgrade Domemaster Node IDs Button ##
 
