@@ -11,7 +11,7 @@ This guide covers the Vray for Softimage version of the Domemaster3D Shaders.
 
 ## <a name="known-issues"></a>Known Issues ##
 
-The current version of the Vray Domemaster3D shaders (as of 2015-05-23 ) is a development build.
+The current version of the Vray Domemaster3D shaders is a development build.
 
 - A basic set of Vray for Sofimage SPDL and DSPreset files have been created for the DomemasterStereo and LatLongStereo lens shaders. 
 
