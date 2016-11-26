@@ -2,9 +2,9 @@
 
 ## <a name="credits"></a>Credits ##
 
-- Roberto Ziche created the original `domeAFL_FOV_Stereo` and `LatLong_Stereo` shader for mental ray on 3DS Max, and finished the Vray for Max shader port.
+- Roberto Ziche created the original "`domeAFL_FOV_Stereo`" and "`LatLong_Stereo`" shader for mental ray on 3DS Max, and finished the Vray for Max shader port.
 - Andrew Hazelden ported the shaders to Maya and Softimage, and added support for Vray and Arnold.
-- Daniel Ott created the original 2D `domeAFL_FOV` for mental ray.
+- Daniel Ott created the original 2D "`domeAFL_FOV`" for mental ray.
 - Thanks to Trygve Wastvedt for his help in getting the Vray for 3DS Max port started.
 - Thanks to Toshiyuki Takahei for preparing the Japanese translations of the Domemaster3D Wiki pages.
 
@@ -29,20 +29,31 @@
 
 ## <a name="version-history"></a>Version History ##
 
+### 2016-09-17 ###
+
+#### Vray for Maya ####
+
+- Added the DomeGrid function createDomeGrid() to create a spherical yellow reference grid in Maya.
+
+- Updated the Vray Automagic tool's Autosetup() function to add the DomeGrid and test shapes.
+
+- Edited the Dome Grid creation script so the catch command is used to handle the event that mental ray might not be installed and a doPaintEffectsToPoly function based Maya code dependency is going to try and change the .miFinalGatherCast attribute. Adjusted the line thickness on the Dome Grid.
+
+- Updated the Vray Domemaster3D menu items and created an "Open Directories" section to better categorize the entries.
+
 ### 2016-01-01 ###
 
-**Vray for 3DS Max**
+#### Vray for 3DS Max ####
 
-  Updated the Vray Domemaster Stereo and LatLong Stereo shaders.
+- Updated the Vray Domemaster Stereo and LatLong Stereo shaders.
   
-  Added a new automatic pole correction option for controlling the stereo effect that can be used in addition to the separation multiplier map. It uses a Start Angle and End Angle control to fade out the stereo.
+- Added a new automatic pole correction option for controlling the stereo effect that can be used in addition to the separation multiplier map. It uses a Start Angle and End Angle control to fade out the stereo.
 
-  Added a parallel camera option that skips the need to use the parallax distance control.
+- Added a parallel camera option that skips the need to use the parallax distance control.
 
-  Improved Neck Offset for matching against live action rig camera nodal point offsets.
+- Improved Neck Offset for matching against live action rig camera nodal point offsets.
 
-  Added a Hemirect control that lets you lock the top frame edge at the zenith for a cropped FOV in a LatLong frame rendering. This lets you render a vertically cropped 360x90 FOV LatLong image for example and then be able to convert it into a fulldome frame later as the top boundary of the "hemirect" is the zenith pole area.
-
+- Added a Hemirect control that lets you lock the top frame edge at the zenith for a cropped FOV in a LatLong frame rendering. This lets you render a vertically cropped 360x90 FOV LatLong image for example and then be able to convert it into a fulldome frame later as the top boundary of the "hemirect" is the zenith pole area.
 
 ### 2015-08-10 ###
 
@@ -52,13 +63,13 @@
 
 ### 2015-07-09 ###
 
-**Vray for Max**
+#### Vray for Max ####
 
 - Added a new Vray 3.2 for 3DS Max 2016 build of the DomemasterStereo and LatLongStereo shaders. 
 
 ### 2015-06-05 ###
 
-**Vray for Maya**
+#### Vray for Maya ####
 
 - Updated the Linux Makefiles to better link against the lib files.
 
@@ -68,19 +79,19 @@
 
 ### 2015-06-01 ###
 
-**Vray for Maya**
+#### Vray for Maya ####
 
 - Added new Linux makefiles for Vray 3.0 for Maya and Vray 2.5 for Maya. This allows users to compile their own Linux versions of the DomemasterStereo and LatLongStereo shaders.
 
 ### 2015-05-21 ###
 
-**Vray for Maya**
+#### Vray for Maya ####
 
 - Added Vray 3.0 for Maya on macOS Support. This build works with macOS X 10.9 Mavericks, and 10.10 Yosemite only.
 
 ### 2015-05-08 ###
 
-**Vray for Maya**
+#### Vray for Maya ####
 
 - Added a version info MEL script
 - Added a Vray for Maya shelf toolbar labeled `VrayDomemaster3D`
@@ -90,7 +101,7 @@
 
 ### 2015-04-02 ###
 
-**Vray for Maya**
+#### Vray for Maya ####
 
 - Synced the Vray for Maya code to include the 3DS Max "Neck Offset" and "Hemi-equirectangular" features.
 
@@ -98,13 +109,13 @@
 
 Note: The Domemaster3D Vray for Maya shader parameters have been updated and may break compatibility with the previous releases. This was done to syncronise the variable names in .vrscene exports with the 3DS Max version of the shaders.
 
-**Vray for Softimage**
+#### Vray for Softimage ####
 
 - Synced the Vray for Softimage SPDL code to include the 3DS Max "Neck Offset" and "Hemi-equirectangular" features.
 
 ### 2015-03-31 ###
 
-**Vray Standalone macOS Support**
+#### Vray Standalone macOS Support ####
 
 - Work has started on updating the macOS based makefiles for the Vray DomemasterStereo and LatLongStereo shaders. At this point the vray tool "`plgparams.bin`" on macOS correctly reports the shader parameters in the Vray 2.5 for Mac OS i386 build of the shaders. Unfortunately, there is still a lazy binding issue with the shaders when used with Vray Standalone.
 
@@ -112,7 +123,7 @@ Note: The Domemaster3D Vray for Maya shader parameters have been updated and may
 
 ![Plgparams Listing the Shader Parameters on the macOS 2](http://www.andrewhazelden.com/projects/domemaster3D/wiki/vray/vray_mac_plugin_params_domemasterstereo.png) 
 
-**Vray for Softimage Support**
+#### Vray for Softimage Support ####
 
 - A basic set of Vray for Sofimage SPDL and DSPreset files have been created for the DomemasterStereo and LatLongStereo lens shaders. The lens shader GUIs show up in Softimage but I haven't figured out the Softimage to Vray translator features yet which are required to export the lens shader data to a .vrscene file or activate the shader in the Vray Frame Buffer window.
 
@@ -121,7 +132,7 @@ Note: The Domemaster3D Vray for Maya shader parameters have been updated and may
 
 ### Version 0.5 - 2015-03-23 ###
 
-**3DS Max Builds Added**
+#### 3DS Max Builds Added ####
 
 - There are now initial builds of the Vray for 3DS Max version of the Domemaster3D shaders. These are the first development versions of the shader so some things are expected to change before the final release.
 
@@ -131,9 +142,9 @@ Note: The Domemaster3D Vray for Maya shader parameters have been updated and may
 
 ### Version 0.4 - 2015-02-28 ###
 
-**Maya Code Update:**
+#### Maya Update ####
 
-- Added a Vray for Maya `Post Translate Python Script` item that handles the export and rendering of the DomemasterStereo and LatLongStereo shaders. The `Post Translate Python Script` data is stored in the vraySettings node using the `.ptp` / `.postTranslatePython` attribute. 
+- Added a Vray for Maya `Post Translate Python Script` item that handles the export and rendering of the DomemasterStereo and LatLongStereo shaders. The "`Post Translate Python Script`" data is stored in the vraySettings node using the "`.ptp`" / "`.postTranslatePython`" attribute. 
 
 - When a DomemasterStereo or LatLongStereo Vray Extra Attribute is added to a Maya camera shape node and turned ON with the checkbox, a `Post Translate Python Script` code snippet is added automatically to the Vray Render Settings window.
 
