@@ -42,7 +42,7 @@ Then run the makefile from the terminal using:
 
     make -f Makefile.osx
 
-This will generate a file with the name `LatLong_Stereo.dylib` in the same folder.
+This will generate a file with the name "`LatLong_Stereo.dylib`" in the same folder.
 
 If this shader compiles correctly on your system, you can do the same steps for the other shaders:
 
@@ -61,6 +61,6 @@ You should be all set to start rendering immersive content.
 
 ### Step 5. Bonus - Compile the Rest of the Shaders ###
 
-If you would like to compile a copy of the domeAFL_FOV_Stereo, domeAFL_FOV, or domeAFL_WxH shaders, you can repeat the process listed above using the source code stored in the folder:
+If you would like to compile a copy of the "`domeAFL_FOV_Stereo`", "`domeAFL_FOV`", or "`domeAFL_WxH`" shaders, you can repeat the process listed above using the source code stored in the folder:
 
    /Applications/Domemaster3D/sources/domeAFL_2013/sources/
