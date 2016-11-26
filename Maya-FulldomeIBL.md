@@ -56,15 +56,15 @@ A 4K resolution version of [Aaron Bradbury's fulldome alignment pattern](http://
 
 The fulldomeAlignmentGrid_4k.png texture map is stored in the following Domemaster3D folder locations:
 
-** Windows Image Location:**   
+**Windows Image Location:**   
 
     C:\Program Files\Domemaster3D\sourceimages\fulldomeAlignmentGrid_4k.png
 
-** macOS Image Location:**  
+**macOS Image Location:**  
 
     /Applications/Domemaster3D/sourceimages/fulldomeAlignmentGrid_4k.png
 
-** Linux Image Location:**    
+**Linux Image Location:**    
 
     /opt/Domemaster3D/sourceimages/fulldomeAlignmentGrid_4k.png
 
