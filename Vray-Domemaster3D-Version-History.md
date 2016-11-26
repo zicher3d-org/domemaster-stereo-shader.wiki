@@ -8,7 +8,6 @@
 - Thanks to Trygve Wastvedt for his help in getting the Vray for 3DS Max port started.
 - Thanks to Toshiyuki Takahei for preparing the Japanese translations of the Domemaster3D Wiki pages.
 
-
 ## <a name="todo-list"></a>To Do List ##
 
 ### DomemasterStereo To Dos ###
@@ -20,10 +19,6 @@
 
 - Implement screen space texture coordinates
 
-### Vray for 3DS Max To Dos ###
-
-- Test the new Vray for 3DS Max shader builds.
-
 ### Vray for Softimage To Dos ###
 
 - Finish figuring out how the VRay/SI Bridge SDK works. Get the DomemasterStereo and LatLongStereo lens shader translator working in Softimage.
@@ -31,7 +26,6 @@
 ### Shader Testing To Dos ###
 
 - Generate a .vrscene file with screen space texture maps linked into the DomemasterStereo and LatLongStereo attributes. Verify the Maya/3DS Max/Softimage releases can all work with Vray Standalone.
-
 
 ## <a name="version-history"></a>Version History ##
 
