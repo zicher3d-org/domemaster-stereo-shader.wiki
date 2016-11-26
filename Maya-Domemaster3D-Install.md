@@ -4,7 +4,7 @@
 
 -  [Maya Installation Instructions](#maya-installation-instructions)
    *  [Having Installation Problems?](#having-installation-problems)
-   *  [macOS Tip](#mac-os-x-tip)
+   *  [macOS Tip](#macos-x-tip)
    *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Environment File](#maya-environment-file)
    *  [Maya Module Approach](#maya-module-approach)
@@ -13,8 +13,8 @@
    *  [Moving the Installation Directory](#moving-the-installation-directory)
    *  [Render Farm Note](#render-farm-note)
    *  [Manual Install for Maya 2010 to 2017 on Linux](#manual-install-for-maya-2010-to-2017-on-linux)
-   *  [Manual Install for Maya 2011 to 2017 x64 on macOS](#manual-install-for-maya-2011-to-2017-x64-on-macos)
-   *  [Manual Install for Maya 2010 to 2017 x64 on Windows](#manual-install-for-maya-2010-to-2017-x64-on-windows)
+   *  [Manual Install for Maya 2011 to 2017 on macOS](#manual-install-for-maya-2011-to-2017-on-macos)
+   *  [Manual Install for Maya 2010 to 2017 on Windows](#manual-install-for-maya-2010-to-2017-on-windows)
    *  [Manual Install for Mental Ray Standalone and Maya Satellite](#manual-install-for-mental-ray-standalone-and-maya-satellite)
 
 -  [Uninstaller Details](#uninstaller-details)
@@ -67,15 +67,15 @@ This will allow the unsigned Domemaster3D installer to create the `/Applications
 
 The Domemaster3D installer creates a new folder on your hard drive to hold the Domemaster3D shader, scripts, documentation, texture maps, source code, and the uninstaller program. 
 
-On Windows the Domemaster3D folder is located in:  
+**On Windows the Domemaster3D folder is located in:**  
 
 `C:\Program Files\Domemaster3D\`
 
-On macOS the Domemaster3D folder is located in:  
+**On macOS the Domemaster3D folder is located in:**  
 
 `/Applications/Domemaster3D/`
 
-On Linux the Domemaster3D folder is located in:  
+**On Linux the Domemaster3D folder is located in:**  
 
 `/opt/Domemaster3D/`
 
@@ -87,13 +87,16 @@ Check out the **[Maya Domemaster3D Presets wiki page](https://github.com/zicher3
 
 The Domemaster3D for Maya installer also places a **Maya.env** file in your user account's Maya Preference folder. If you have a pre-existing Maya.env file it is backed up with the name Maya.env.bak .
 
-On Windows the Maya.env file is located in:  
+**On Windows the Maya.env file is located in:**  
+
 `C:\Users\<User Account>\Documents\maya\<Maya Version Number>\Maya.env`
 
-On macOS the Maya.Env file is located in:  
+**On macOS the Maya.Env file is located in:**  
+
 `~/Library/Preferences/Autodesk/maya/<Maya Version Number>/Maya.env`
 
-On Linux the Maya.Env file is located in:  
+**On Linux the Maya.Env file is located in:**  
+
 `~/maya/<Maya Version Number>/Maya.env`
 
 The Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and  the icons folders.
@@ -131,13 +134,16 @@ As an example, here is the contents of the Domemaster3D Maya.env file that is in
 
 If you accidentally delete the Maya.env file there is a backup copy stored in the Domemaster3D folder.
 
-On Windows the backup Maya.env files are located in:  
+**On Windows the backup Maya.env files are located in:**  
+
 `C:\Program Files\Domemaster3D\maya\<Maya Version Number>\`
 
-On macOS the backup Maya.env files are located in:  
+**On macOS the backup Maya.env files are located in:**  
+
 `/Applications/Domemaster3D/<Maya Version Number>/`
 
-On Linux the backup Maya.env files are located in:  
+**On Linux the backup Maya.env files are located in:** 
+ 
 `/opt/Domemaster3D/maya/<Maya Version Number>/`
 
 There are three Maya.env files included for each Maya version. You should select the appropriate environment file for your platform, rename it to Maya.env and copy it to your User Account's Maya preference folder.
@@ -196,15 +202,18 @@ This will make sure the camera's field of view is correct and the stereo rig is 
 
 ## Manual Install for Maya 2010 to 2017 on Linux ##
 
-**Step 1.** Extract the ZIP file and copy the included "Domemaster3D" folder to:  
+**Step 1.** Extract the ZIP file and copy the included "Domemaster3D" folder to:
+  
 `/opt/Domemaster3D/`
 
 **Step 2.** Copy the Maya.env file to the user's maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
 
-The Domemaster3D shader's Maya.env files are located in:  
+The Domemaster3D shader's Maya.env files are located in: 
+ 
 `/opt/Domemaster3D/maya/<Maya Version Number>/`
 
-The Maya.env files for each specific Maya version are named:  
+The Maya.env files for each specific Maya version are named: 
+ 
 - Maya.env.linux
 - Maya.env.osx
 - Maya.env.win
@@ -230,7 +239,7 @@ The Domemaster3D shader v2.2 was compiled using CentOS Linux 7.
 If there are any issues with running the shader, the developer can be reached at: 
 andrew@andrewhazelden.com
 
-##  Manual Install for Maya 2011 to 2017 x64 on macOS ##
+##  Manual Install for Maya 2011 to 2017 on macOS ##
 
 **Step 1.** Extract the ZIP file and copy the included "Domemaster3D" folder to:  
 `/Applications/Domemaster3D/`
@@ -252,9 +261,11 @@ Note: If the modules folder doesn't exist yet, you should create it.Copy the May
 Copy the Maya.env file to the user's  maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
 
 The Domemaster3D shader's Maya.env files are located in:  
+
 `/Applications/Domemaster3D/<Maya Version Number>/`
 
 The Maya.env files for each specific Maya version are named:  
+
 - Maya.env.linux
 - Maya.env.osx
 - Maya.env.win
@@ -281,18 +292,19 @@ For the technically inclined macOS user you can install ImageMagick using Xcode 
 
     sudo ports install ImageMagick
 
-You can also install ImageMagick using [homebrew](http://brew.sh):
+You can also install ImageMagick using [homebrew](http://brew.sh) with the terminal command:
 
     brew install ImageMagick
 
-##  Manual Install for Maya 2010 to 2017 x64 on Windows ##
+##  Manual Install for Maya 2010 to 2017 on Windows ##
 
 **Step 1.** Extract the ZIP file and copy the included "Domemaster3D" folder to:  
 `C:\Program Files\Domemaster3D\`
 
 **Step 2.** You can choose to use the classical Maya.env file or the new Maya Module approach to load the Domemaster3D shader in Maya.
 
-Maya Module Approach
+**Maya Module Approach**
+
 If you are using Maya 2013-2017 you have the option of using the Domemaster3D.mod Maya module file for setting up the Domemaster3D shader in Maya. This approach works well in multi-user environments like media labs.
 
 Copy the Domemaster3D.mod Maya module file from `C:\Program Files\Domemaster3D\maya\modules\Domemaster3D.mod` to your user account's Maya modules folder:
@@ -301,11 +313,12 @@ Copy the Domemaster3D.mod Maya module file from `C:\Program Files\Domemaster3D\m
 
 Note: If the modules folder doesn't exist yet, you should create it.
 
-Maya ENV Approach
+**Maya ENV Approach**
 
 Copy the Maya.env file to the user's maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
 
 The Domemaster3D shader's Maya.env files are located in:  
+
 `C:\Program Files\Domemaster3D\maya\<Maya Version Number>\`
 
 The Maya.env files for each specific Maya version are named:  
@@ -328,44 +341,47 @@ This process can be used for Mental Ray Standalone and Maya Satellite render nod
 
 **Step 1.**  Extract the ZIP file and copy the included "Domemaster3D" folder to:
 
-Linux Install Path:  
+**Linux Install Path:**  
+
 `/Applications/Domemaster3D/`
 
-Windows Install Path:  
+**Windows Install Path:**  
+
 `C:\Program Files\Domemaster3D\`
 
-macOS Install Path:  
+**macOS Install Path:**  
+
 `/Applications/Domemaster3D/`
 
 **Step 2.** Copy the .mi 'include' files to your mental ray include folder.
 
 The Domemaster3D .mi include files are stored in the folder:
 
-Linux include Path:  
+**Linux include Path:**  
 `/Applications/Domemaster3D/mr-standalone/include/`
 
-Windows include Path:  
+**Windows include Path:**  
 `C:\Program Files\Domemaster3D\mr-standalone\include\`
 
-macOS include Path:  
+**macOS include Path:**  
 `/Applications/Domemaster3D/mr-standalone/include/`
 
 Copy the include files to your mrsat or ray directories:
 
-Windows Mental Ray Satellite include Install Path:  
+**Windows Mental Ray Satellite include Install Path:**  
 `C:\Program Files\Autodesk\mrsat<version number>-maya<version number>\include\`
 
-macOS Mental Ray Satellite include Install Path:  
+**macOS Mental Ray Satellite include Install Path:**  
 `/Applications/Autodesk/mrsat<version number>-maya<version number>/include/`
 
 or
 
 `/Applications/NVIDIA Corporation/mentalray-3.14-standalone-for-Maya-2017/shaders/include/`
 
-Linux Mental Ray Satellite include Install Path:  
+**Linux Mental Ray Satellite include Install Path:**  
 `/usr/autodesk/mentalraysat<version number>/include/`
 
-Linux Mental Ray Standalone include Install Path:  
+**Linux Mental Ray Standalone include Install Path:**  
 `/usr/local/mi/ray-<version number>/include/`
 
 
@@ -373,31 +389,31 @@ Linux Mental Ray Standalone include Install Path:
 
 The Domemaster3D shader lib files are stored in the folder:
 
-Linux Shader Lib Path:  
+**Linux Shader Lib Path:**  
 `/Applications/Domemaster3D/mr-standalone/linux-x64/`
 
-Windows Shader Lib Path:  
+**Windows Shader Lib Path:**  
 `C:\Program Files\Domemaster3D\mr-standalone\windows-x64\`
 
-macOS Shader Lib Path:  
+**macOS Shader Lib Path:**  
 `/Applications/Domemaster3D/mr-standalone/mac-x64/`
 
 Copy the library files to your mrsat or ray directories:
 
-Windows Mental Ray Satellite Lib Install Path:  
+**Windows Mental Ray Satellite Lib Install Path:**  
 `C:\Program Files\Autodesk\mrsat<version number>-maya<version number>\lib\`
 
-macOS Mental Ray Satellite Lib Install Path:  
+**macOS Mental Ray Satellite Lib Install Path:**  
 `/Applications/Autodesk/mrsat<version number>-maya<version number>/lib/`
 
 or
 
 `/Applications/NVIDIA Corporation/mentalray-3.14-standalone-for-Maya-2017/shaders/`
 
-Linux Mental Ray Satellite Lib Install Path:  
+**Linux Mental Ray Satellite Lib Install Path:**  
 `/usr/autodesk/mentalraysat<version number>-x64/lib/`
 
-Linux Mental Ray Standalone Lib Install Path:  
+**Linux Mental Ray Standalone Lib Install Path:**  
 `/usr/local/mi/ray-<version number>/lib/`
 
 # Uninstaller Details #
@@ -410,17 +426,16 @@ The Start Menu item is the easiest way to remove old versions of the Domemaster3
 
 ![Start Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/Domemaster3D-Uninstaller.png)
 
-
 ## Uninstaller Program ##
 
 ![Domemaster3D Program Files Folder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/Domemaster-Program-Folder.png)
 
 You can uninstall all of the components in the Domemaster3D shader using the uninstall application in the Domemaster3D program folder.
 
-On Windows the Domemaster3D uninstaller is located at:  
+**On Windows the Domemaster3D uninstaller is located at:**  
 `C:\Program Files\Domemaster3D\uninstall.exe`
 
-macOS the Domemaster3D uninstaller is located at:  
+**macOS the Domemaster3D uninstaller is located at:**  
 `/Applications/Domemaster3D/uninstall.app`
 
 If you have run the installer multiple times you may notice a few rollback files left in the Domemaster3D folder after the uninstallation is complete. At this point you can can delete the rollback folders and the Domemaster3D folder without any issues.
