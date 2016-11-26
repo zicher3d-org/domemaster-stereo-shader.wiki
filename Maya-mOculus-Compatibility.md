@@ -1,4 +1,4 @@
-The [mOculus for Maya plugin](https://sellfy.com/moculusio) by Dominik Capodieci is a popular tool for exploring your Maya scenes in real-time stereo 3D on an Oculus Rift head mounted display. 
+The [VR-Plugin / mOculus for Maya plugin](http://vr-plugin.com/) by Dominik Capodieci is a popular tool for exploring your Maya scenes in real-time stereo 3D on an Oculus Rift head mounted display. 
 
 This wiki page will explain how to use the mOculus plugin at the same time as the Domemaster3D lens shaders are active in Maya. The key to using the mOculus for Maya plugin is that the default stereo rig in Maya has to be set to "StereoCamera" when the Oculus Rift Viewport window is active.
 
@@ -16,7 +16,6 @@ If you want to use mOculus for Maya, then you need to set the default stereo rig
 
 You can do this by selecting the **Domemaster3D > Dome Cameras > Choose a Default Stereo Rig > StereoCamera** menu item. Unfortunately, this technique of using the "Choose a Default Stereo Rig" menu command is not persistent between each restart of Maya.
 
-
 ## Editing the mOculus Shelf Tool ##
 
 One way to get mOculus to select the default stereo rig each time it is run is to edit the mOculus shelf tool. We can add two lines of Python code to take care of the default stereo camera rig switching automatically.
@@ -24,7 +23,6 @@ One way to get mOculus to select the default stereo rig each time it is run is t
 ![Edit the Shelf tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/moculus/2-edit-shelf-icon.png)
 
 Select the mOculus shelf tab. Then right click on the mOculus shelf tool item that has a the "eye" icon. In the popup menu select the **Edit** item to open up the Shelf Editor window.
-
 
 ![Shelf Editor](http://www.andrewhazelden.com/projects/domemaster3D/wiki/moculus/3-edit-the-moculus-shelf-tool.png)
 
