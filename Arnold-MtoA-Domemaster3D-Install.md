@@ -87,7 +87,7 @@ and copy it to your Maya projects folder here:
 
 ### macOS 64-bit ###
 
-**Step 1.** Download and install the macOS version of the file "Domemaster3D v2.1.2B Beta for Maya + 3DS Max" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
+**Step 1.** Download and install the macOS version of the file "Domemaster3D <Version> for Maya + 3DS Max" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
 
 **Step 2.** Open up the new Domemaster3D folder:
 
@@ -129,7 +129,7 @@ and copy it to your Maya projects folder here:
 
 ### Linux 64-bit ###
 
-**Step 1.** Download and install the manual installation version of the file "Domemaster3D v2.1.2B Beta for Maya + 3DS Max" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
+**Step 1.** Download and install the manual installation version of the file "Domemaster3D <Version> for Maya + 3DS Max" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
 
 **Step 2.** Open up the new Domemaster3D folder:
 
