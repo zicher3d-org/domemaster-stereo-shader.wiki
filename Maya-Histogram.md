@@ -1,19 +1,16 @@
-# Table of Contents#
+## Table of Contents ##
 - [Introduction](#introduction)
 - [Using the Histogram Tool](#using-the-histogram-tool)  
 
-
-# Introduction #
+## Introduction ##
 
 The **Histogram** tool uses ImageMagick to calculate a histogram analysis for the current image in the render view. There are tabs for viewing RGB, or separated luma, red, green, and blue histogram channels.
 
 ![Histogram Tool Tabs](http://www.andrewhazelden.com/projects/domemaster3D/wiki/histogram/histogram-tool.gif) 
 
-
-# Using the Histogram Tool #
+## Using the Histogram Tool ##
 
 To add a Histogram tab to your sidebars you can use either the Domemaster3D Menu item "Dome Histogram" (found in the Rendering menu set) or the Domemaster3D Histogram shelf tool.
-
 
 ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domemaster3d_version_1.5/shelf-icons-histogram.png) Let's start by clicking the Histogram shelf tool icon.
 
@@ -34,9 +31,3 @@ The Histogram window has a dockable window interface you can drag to the left or
 Here is an example of a fulldome image in the Maya Render View and the resulting plot in the Histogram window. Since the image was taken on an overcast day there isn't a lot of contrast in the image and the histogram plot doesn't show a lot of variance.
 
 ![Maya Histogram View](http://www.andrewhazelden.com/projects/domemaster3D/wiki/histogram/histogram-rendering-layout.png)
-
-
-
-
-
-
