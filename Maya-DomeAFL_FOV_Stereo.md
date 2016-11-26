@@ -1,6 +1,6 @@
 # Introduction #
 
-The `DomeAFL_FOV_Stereo` lens shader renders stereoscopic fulldome content using the mental ray renderer. The node operates by creating an angular fisheye output that is drawn using a panoramic style of stereo rendering which is different than a traditional parallel camera technique because it takes care of the left and right stereo crossover zone that would occur at the back of the fulldome theater screen.
+The "`DomeAFL_FOV_Stereo`" lens shader renders stereoscopic fulldome content using the mental ray renderer. The node operates by creating an angular fisheye output that is drawn using a panoramic style of stereo rendering which is different than a traditional parallel camera technique because it takes care of the left and right stereo crossover zone that would occur at the back of the fulldome theater screen.
 
 Let's explore the Maya user interface for the render node.
 
@@ -16,13 +16,13 @@ Once a rig has been added to your scene, you can edit the fulldome settings by s
 
 ![Maya Outliner](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_outliner_domestereocamera.png)
 
-Next, you need to open the attribute editor window to the `center_domeAFL_FOV_Stereo` tab. The `domeAFL_FOV_Stereo` node controls are now visible.
+Next, you need to open the attribute editor window to the "`center_domeAFL_FOV_Stereo`" tab. The "`domeAFL_FOV_Stereo`" node controls are now visible.
 
-Note: The attributes on the left and right camera's `domeAFL_FOV_Stereo` nodes are driven using an expression from the `center_domeAFL_FOV_Stereo` control.
+Note: The attributes on the left and right camera's "`domeAFL_FOV_Stereo`" nodes are driven using an expression from the "`center_domeAFL_FOV_Stereo`" control.
 
 # Attribute Editor Controls #
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_domeafl_fov_stereo_controls.png)
+![Attribute Editor Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_domeafl_fov_stereo_controls.png)
 
 Let's go over the controls, one at a time.
 
@@ -32,7 +32,7 @@ The "Domemaster Stereo Shader" section has the primary controls for the fulldome
 
 ### Camera ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_camera_control.png)
+![Camera](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_camera_control.png)
 
 The camera popup menu tells the node which view it's rendering. The options are "Center", "Left", and "Right". The "Center" control can be used to render a regular 2D fulldome image.
 
@@ -40,7 +40,7 @@ Since we added the fulldome stereo rig to the scene using the shelf preset the c
 
 ### Field of View ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_fov_control.png)
+![FOV Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_fov_control.png)
 
 The field of view control adjusts the focal length of the angular fisheye rendering. By default a fulldome image has a 180 degree field of view. 
 
@@ -50,7 +50,7 @@ Tip: If you want to render a full 360 degree angular fisheye image you will need
 
 ### Dome Radius ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_dome_radius_control.png)
+![Dome Radius](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_dome_radius_control.png)
 
 The Dome Radius control can be thought of as a fulldome equivalent of the standard zero parallax zone in Maya's default stereo camera rig. This control adjusts the distance in the scene where the depth converges in the left and right eye views.
 
@@ -58,13 +58,13 @@ Objects placed closer to the camera than the dome radius distance appear to come
 
 ### Dome Forward Tilt ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_forward_tilt_control.png)
+![Dome Forward Tilt](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_forward_tilt_control.png)
 
 This control can be used to compensate for a tilted theater screen. If your theater has no tilt angle you can leave this value at zero.
 
 ### Cameras Separation ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_cameras_separation.png)
+![Cameras Separation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_cameras_separation.png)
 
 This controls the stereo base of the stereo camera rig and is measured in scene units. Since a typical Maya scene is set to use centimeters the camera separation is set to 6.5 cm.
 
@@ -78,37 +78,37 @@ Fulldome artist Aaron Bradbury [http://www.luniere.com/](http://www.luniere.com/
 
 ### Dome Tilt Compensation ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_dome_tilt_checkbox.png)
+![Dome Tilt Compensation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_dome_tilt_checkbox.png)
 
 This checkbox enables or disables the Dome Forward Tilt control.
 
 ### Vertical Mode ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_vertical_mode_checkbox.png)
+![Vertical Mode](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_vertical_mode_checkbox.png)
 
 The vertical mode checkbox can be used if you have a curved fulldome screen that is mounted vertically against a wall and the viewers look forward at the screen.
 
 ## Stereo Display Controls ##
 
-These controls are used to adjust the orange hemispherical preview shape that is added to the fulldome camera rig. The preview shape will update in realtime to show changes to the dome radius (the zero parallax zone), and the `domeAFL_FOV_Stereo` node's current field of view setting.
+These controls are used to adjust the orange hemispherical preview shape that is added to the fulldome camera rig. The preview shape will update in realtime to show changes to the dome radius (the zero parallax zone), and the "`domeAFL_FOV_Stereo`" node's current field of view setting.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_fov_display_modes.jpg)
+![Stereo Display Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_fov_display_modes.jpg)
 
 ### FOV Display Mode ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_fov_display_mode_control.png)
+![FOV Display Mode](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_fov_display_mode_control.png)
 
 The FOV display mode lets you choose the shading style used on the hemispherical preview surface that is attached to the stereo camera rig. The options are: Off, Wireframe, Shaded, and Wireframe on Shaded.
 
 ### Zero Parallax Color ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_zero_parallax_color_swatch.png)
+![Zero Parallax Color](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_zero_parallax_color_swatch.png)
 
 This color swatch controls the surface shader applied to the hemispherical preview shape.
 
 ### Zero Parallax Transparency ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_zero_parallax_transparency_control.png)
+![Zero Parallax Transparency](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_zero_parallax_transparency_control.png)
 
 The transparency slider allows you to make the hemispherical preview shape solid, or semi-transparent. The default value is 0.25 or 25% transparent.
 
@@ -116,14 +116,14 @@ A value of 0 makes the surface completely solid, and a value of 1.0 or 100% make
 
 ### Double Sided Shading ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_fov_double_sided_control.png)
+![Double Sided Shading](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_fov_double_sided_control.png)
 
 Double sided shading make the inside and outside of the hemispherical preview shape visible. Setting the mode to show frontfaces or backfaces can make it easier to see through the hemispherical shape.
 
 
 ### Safe Viewing Controls ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_safe_viewing_controls.png)
+![Safe Viewing Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_safe_viewing_controls.png)
 
 These controls are still under development and will be used to display a dome optimized safe viewing volume shape that can be thought of as an "envelope zone" that the primary action in the scene should take place inside of.
 
@@ -131,7 +131,7 @@ The controls will adjust a preview shape that indicates the closest and furthest
 
 ## Custom Maps ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_custom_maps_controls.png)
+![Custom Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_custom_maps_controls.png)
 
 This section allows you to link a screen space texture map to control the separation multiplier, turn multiplier, and the head tilt attributes. 
 
@@ -143,7 +143,7 @@ If you use the DomeRamp tool on the separation multiplier attribute you can dyna
 
 ## Image Orientation ##
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_image_orientation.png)
+![Image Orientation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_image_orientation.png)
 
 The FlipX and FlipY controls allow you to mirror the image horizontally or vertically at render time.
 
@@ -157,17 +157,17 @@ This control will flip the rendered image vertically.
 
 ## Extra Attributes ##
 
-The `DomeAFL_FOV_Stereo` node has a few extra attributes that are used internally. These settings are to be used by a technical director and don't need to be adjusted by an artist.
+The "`DomeAFL_FOV_Stereo`" node has a few extra attributes that are used internally. These settings are to be used by a technical director and don't need to be adjusted by an artist.
 
 ### Dome Version ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_dome_version_control.png)
+![Dome Version](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_dome_version_control.png)
 
-The Dome Version attribute tracks the version of the software that was used to create the original camera rig. The current value is 1. This control will allow future editions of the `DomeAFL_FOV_Stereo` node to upgrade an existing camera rig and add new controls and preferences.
+The Dome Version attribute tracks the version of the software that was used to create the original camera rig. The current value is 1. This control will allow future editions of the "`DomeAFL_FOV_Stereo`" node to upgrade an existing camera rig and add new controls and preferences.
 
 ### Preview Shape ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_preview_shape_control.png)
+![Preview Shape](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_preview_shape_control.png)
 
 This attribute tracks the name of the orange hemispherical preview shape that is attached to the current camera. This shape is created dynamically by the FOV Display Mode controls.
 
@@ -175,14 +175,14 @@ The preview shape "DomeStereoCameraPreviewHemisphere" and the preview curve 'Dom
 
 If you are curious, you can take a look in the outliner and expand the shape node + "plus sign" on the DomeStereoCamera rig. You will notice the preview curve and hemisphere geometry listed at the bottom of the stereo rig's group.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_outliner_preview_shape.png)
+![Preview Shape](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_outliner_preview_shape.png)
 
 
 ### Preview Curve ###
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_preview_curve_control.png)
+![Preview Curve](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_preview_curve_control.png)
 
-This attribute tracks the name of the NURBS curve used to drive the creation of the orange hemispherical preview shape. The curve's shape adjusts in realtime based upon the `domeAFL_FOV_Stereo` node's current dome radius and the field of view settings. 
+This attribute tracks the name of the NURBS curve used to drive the creation of the orange hemispherical preview shape. The curve's shape adjusts in realtime based upon the "`domeAFL_FOV_Stereo`" node's current dome radius and the field of view settings. 
 
 Note: The preview curve is hidden from the Maya scene with the "Intermediate Object" checkbox on the NurbsCuve.
 
@@ -190,17 +190,17 @@ Note: The preview curve is hidden from the Maya scene with the "Intermediate Obj
 
 When you are working in the Maya viewport you can get a realtime stereoscopic 3D view of your scene if you look through the stereo camera rig. This view is rendered with a wide angle mode in openGL and is very helpful for working out comfortable camera separation, and dome radius settings in realtime with a pair of red/cyan anaglyph 3D glasses.
 
-Let's look through the stereo camera rig. Open the Panels menu in the viewport. Select the `Stereo > DomeStereoCamera` menu item. This will put us inside the stereo fulldome camera.
+Let's look through the stereo camera rig. Open the Panels menu in the viewport. Select the **Stereo > DomeStereoCamera** menu item. This will put us inside the stereo fulldome camera.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_switch_to_stereo_view.png)
+![Switch to Stereo View](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_switch_to_stereo_view.png)
 
 Let's enable openGL anaglyph 3D rendering in the viewport. In the Stereo menu in the viewport, select either "Anaglyph" for a full color display mode, or "Luminance Anaglyph" for a black and white anaglyph version of the scene.
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_realtime_stereo_anaglyph.png)
+![Stereo Anaglyph](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/maya_realtime_stereo_anaglyph.png)
 
 This screenshot shows a simple scene that has been rendered with the fulldome stereo camera on the left and openGL on the right (with luminance anaglyph mode enabled).
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/rendered_vs_realtime_fulldome_blockworld.png)
+![Rendered vs Realtime Fulldome](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeafl_fov_stereo/rendered_vs_realtime_fulldome_blockworld.png)
 
 Since the viewport lacks raytracing support we can't see an exact match of the distortion in the fulldome image. 
 
@@ -210,12 +210,11 @@ We can use the hemispherical preview shape in shaded mode to "cut through" the s
 
 # Fixing Texture Artifacts #
 
-If you are experience a texturing artifact in your renderings that looks like a blurry streak that runs through a surface material it is caused by mental ray texture sampling issues on Maya native file texture nodes. A solution to this problem is to switch to using a native `mentalrayTexture` node to apply textures to your surface materials. 
+If you are experience a texturing artifact in your renderings that looks like a blurry streak that runs through a surface material it is caused by mental ray texture sampling issues on Maya native file texture nodes. A solution to this problem is to switch to using a native "`mentalrayTexture`" node to apply textures to your surface materials. 
 
 For more details on the mental ray texturing artifact that effects 360 degree lens shaders check out the wiki topic [Creating domeAFL Optimized Surface Materials](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-Domemaster3D-Tips-and-Tricks#creating-domeafl-optimized-surface-materials).
 
 There are three Domemaster3D shelf tools named `color material`, `color + bump material`, and `color image sequence material` that make it easier to start creating mental ray shading networks that use a mentalrayTexture node.
-
 
 ## Pre and Post Render MEL Scripts ##
 
@@ -223,17 +222,19 @@ When a panoramic stereo camera is added to a Domemaster3D based scene using eith
 
 ![Maya Pre Render MEL Scripts](http://www.andrewhazelden.com/projects/domemaster3D/wiki/pre-render-mel-scripts.png)
 
-If you have a scene with the Domemaster3D shader present and for some reason you need to manually add the Pre Render / Post Render MEL scripts, you should use the following values:
+If you have a scene with the Domemaster3D shader present and for some reason you need to manually add the Pre Render / Post Render MEL scripts, there is an "ADD" button on the right side of the Domemaster3D shelf that can do this for you. If you want to do this manually you can use the following values:
 
-Pre Render MEL Script (Run when a new rendering is launched):  
+**Pre Render MEL Script (Run when a new rendering is launched):**
+ 
 `source "domeRender.mel"; domemaster3DPreRenderMEL();`
 
-Post Render MEL Script (Run when a rendering is completed):  
+**Post Render MEL Script (Run when a rendering is completed):** 
+ 
 `source "domeRender.mel"; domemaster3DPostRenderMEL();`
 
 ### Prepping for Rendering on the Cloud ###
 
-The Domemaster3D shader typically uses a Pre-render and Post-render MEL scripts to control the stereoscopic settings on the domeAFL_FOV_Stereo and LatLong_Stereo fulldome camera rigs at render time.
+The Domemaster3D shader typically uses a Pre-render and Post-render MEL scripts to control the stereoscopic settings on the "`domeAFL_FOV_Stereo`" and "`LatLong_Stereo`" fulldome camera rigs at render time.
 
 If the Domemaster3D shader is installed on a render farm that does not allow jobs to be submitted with Pre-render and Post-render MEL scripts in the Render Settings window, render farm customers should remove any Pre-render or Post-render MEL script commands in their Maya render settings.
 
