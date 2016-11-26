@@ -1,4 +1,4 @@
-# Table of Contents #
+## Table of Contents ##
 
 - [3D Studio Max Installation Instructions](#3d-studio-max-installation-instructions)
    *  [Visual Studio Redistributable Package](#visual-studio-redistributable-package)
@@ -9,7 +9,7 @@
    *  [Uninstall Start Menu Item](#uninstall-start-menu-item)
    *  [Uninstaller Program](#uninstaller-program)
 
-# 3D Studio Max Installation Instructions #
+## 3D Studio Max Installation Instructions ##
 
 The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with 3DS Max 2009-2017. The installer allows you to choose which version of Max you want to use with the fulldome rendering shader.
 
@@ -19,7 +19,7 @@ If you customized the location of your of 3DS Max program folder, you can specif
 
 ![3DS Max Custom Shaders Path Selection](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/3dsmax-installer-shaders-directory.png)
 
-The Domemaster3D installer creates a new folder on your hard drive to hold the Domemaster3D documentation, texture maps, source code, and the uninstaller program. 
+The Domemaster3D installer creates a new folder on your hard drive to hold the Domemaster3D documentation, texture maps, source code, and the uninstaller program.
 
 The folder is located at:  
 
@@ -29,17 +29,17 @@ A copy of the Domemaster3D mental ray shader lib & include files are stored in t
 
 `C:\Program Files\Domemaster3D\max\shaders`
 
-## Visual Studio Redistributable Package##
+### Visual Studio Redistributable Package ###
 
 The Domemaster3D release for Windows has been compiled with Visual Studio 2012. If your system doesn't have the [Visual Studio 2012 (VC++ 11.0) x64 Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=30679) installed you can download it. If you have trouble loading the lens shader .dll files in 3DS Max this is usually the cause of the problem.
 
-## Installer Software ##
+### Installer Software ###
 
 The Domemaster3D installer software was created with the assistance of [Bitrock InstallBuilder's](http://installbuilder.bitrock.com/) open source developer program.
 
 ![Bitrock InstallBuilder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/bitrock_installer.png)
 
-# Using the Shaders in 3DS Max #
+## Using the Shaders in 3DS Max ##
 
 When you start 3D Studio Max, you will have 6 new mental ray lens shaders:
 
@@ -74,7 +74,7 @@ The **LatLong Stereo Shader** shader is a stereoscopic spherical/equirectagular/
 
 The **rob lookup background** lens shader is a utility shader that is used to double check the **Separation Multiplier**, **Turn Multiplier**, and **Head Tilt** texture maps are projected into "screen space" coordinates before they are applied to the **Domemaster Stereo Shader**.
 
-# Domemaster Stereo Shader Controls #
+## Domemaster Stereo Shader Controls ##
 
 ![Domemaster Stereo Shader](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/max-domemaster-stereo-shader-node.png)
 
@@ -104,7 +104,7 @@ Important: Maps used for the various multipliers and tilt settings will have to 
 
 **Vertical Mode**: Enables the vertical dome mode which automatically adjusts the head turn setting and adds a turn compensation for the upper and lower part of the dome. It's a simplified and optimized version of the Dome Tilt Compensation with a 90 degree tilt angle, but with a different automatic handling of the top and bottom pinch correction. It is faster and easier to use.
 
-# LatLong Stereo Shader Controls #
+## LatLong Stereo Shader Controls ##
 
 ![LatLong Stereo Node](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/max-latlong_stereo-node.png)
 
@@ -126,9 +126,9 @@ Important: Maps used for the various multipliers and tilt settings will have to 
 
 **Zenith Mode**: This attribute allows you to adjust the `LatLong Stereo` lens shader to work with either a horizontal orientation (Zenith Mode OFF), or an upwards / vertical orientation (Zenith Mode ON) that lines up with the upright view orientation of the `DomeAFL FOV` / `Domemaster Stereo Shader` shaders.
 
-# Screen Space Texture Maps #
+## Screen Space Texture Maps ##
 
-You can control the stereoscopic effect seen in the LatLong Stereo and Domemaster Stereo shaders with the help of control texture maps. The `LatLong Stereo` shader's **Separation Multiplier**, and the `Domemaster Stereo Shader` shader's **Separation Multiplier**, **Turn Multiplier**, **Head Tilt** attributes support control texture mapping. The images have to be applied using screen space coordinates. 
+You can control the stereoscopic effect seen in the LatLong Stereo and Domemaster Stereo shaders with the help of control texture maps. The `LatLong Stereo` shader's **Separation Multiplier**, and the `Domemaster Stereo Shader` shader's **Separation Multiplier**, **Turn Multiplier**, **Head Tilt** attributes support control texture mapping. The images have to be applied using screen space coordinates.
 
 This special screen space mapping is achieved in 3DS Max by opening up the bitmap texture's **Coordinates** section and enabling the **Environ** radio button. The mapping attribute is then set to **Screen**.
 
@@ -142,7 +142,7 @@ You can also create your own control map images if you want to precisely control
 
 Important: if you get jagged edges in your renderings where the maps have a gradient, make sure you have the proper map filtering or use 16-bit grayscale maps.
 
-## Domemaster Stereo Control Maps ##
+### Domemaster Stereo Control Maps ###
 
 ![Domemaster Stereo Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/domemaster-control-maps.png)
 
@@ -150,20 +150,22 @@ Important: if you get jagged edges in your renderings where the maps have a grad
 `separation_map.png`  
 `turn_map.png`  
 
-## LatLong Stereo Control Maps ##
+### LatLong Stereo Control Maps ###
 
 ![LatLong Stereo Control Maps](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/latlong-control-maps.png)
 
 `latlong_separation_map.png`  
 
-# Manual Install for 3DS Max 2009 to 2017 x64 #
+## Manual Install for 3DS Max 2009 to 2017 x64 ##
 
-**Step 1.**  Extract the ZIP file and copy the included "Domemaster3D" folder to:  
+**Step 1.**  Extract the ZIP file and copy the included "Domemaster3D" folder to:
+
 `C:\Program Files\Domemaster3D\`
 
 **Step 2.** Copy the .mi 'include' files to your 3DS Max mental ray include folder.
 
 The Domemaster3D .mi include files are stored in the folder:  
+
 `C:\Program Files\Domemaster3D\max\shaders\include\`
 
 The Domemaster3D mental ray shader .mi include files should be copied in one of the following the 3DS Max folders:  
@@ -178,10 +180,10 @@ The Domemaster3D mental ray shader .mi include files should be copied in one of 
     C:\Program Files\Autodesk\3ds Max 2010\mentalray\shaders_autoload\include
     C:\Program Files\Autodesk\3ds Max 2009\mentalray\shaders_autoload\include
 
-
 **Step 3.** Copy the .dll 'library' files to your 3DS Max mental ray shader folder.
 
 The Domemaster3D .dll shader lib files are stored in the folder:  
+
 `C:\Program Files\Domemaster3D\max\shaders\lib\`
 
 The Domemaster3D mental ray shader .dll files should be copied in one of the following the 3DS Max folders:  
@@ -196,32 +198,32 @@ The Domemaster3D mental ray shader .dll files should be copied in one of the fol
     C:\Program Files\Autodesk\3ds Max 2010\mentalray\shaders_autoload\shaders
     C:\Program Files\Autodesk\3ds Max 2009\mentalray\shaders_autoload\shaders
 
-
 **Step 4.** Add the Domemaster3D "bin" folder to your Windows System path:  
+
 `C:\Program Files\Domemaster3D\bin`
 
 This is done by opening the **System** Control Panel, and selecting **Advanced
 System Properties** > **Environment Variables** and then editing the current
 **Path** system variable.
 
-# Uninstaller Details #
+## Uninstaller Details ##
 
 The installation program creates a start menu folder for the **Domemaster3D** shader. If you want to uninstall the **Domemaster3D** software you can use the item in the Windows **Start** menu or the uninstaller application in the `Domemaster3D` program folder.
 
-## Uninstall Start Menu Item ##
+### Uninstall Start Menu Item ###
 
 The Start Menu item is the easiest way to remove old versions of the **Domemaster3D** shader.
 
 ![Start Menu](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/Domemaster3D-Uninstaller.png)
 
-
-## Uninstaller Program ##
+### Uninstaller Program ###
 
 ![Domemaster3D Program Files Folder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/Domemaster-Program-Folder.png)
 
 You can uninstall all of the components in the **Domemaster3D** shader using the uninstall application in the `Domemaster3D` program folder.
 
-On Windows the Domemaster3D uninstaller is located at:  
+On Windows the Domemaster3D uninstaller is located at:
+
 `C:\Program Files\Domemaster3D\uninstall.exe`
 
 If you have run the installer multiple times you may notice a few rollback files left in the `Domemaster3D` folder after the uninstallation is complete. At this point you can can delete the rollback folders and the `Domemaster3D` folder without any issues.
