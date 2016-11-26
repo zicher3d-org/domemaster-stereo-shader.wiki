@@ -1,4 +1,4 @@
-# Table of Contents #
+## Table of Contents ##
 
 -  [Introduction](#introduction)
 -  [Dome Text User Interface](#dome-text-user-interface)
@@ -19,7 +19,7 @@
 -  [Fulldome Animation Example](#dometext-fulldome-animation-example)
 -  [Closing Notes](#closing-notes)
 
-# Introduction #
+## Introduction ##
 
 ![Preview Image](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/dometext_anaglyph.png)
 
@@ -37,13 +37,13 @@ You can also install ImageMagick using [homebrew](http://brew.sh):
 
 ImageMagick for macOS is also available from: [http://www.imagemagick.org/script/binary-releases.php#macosx](http://www.imagemagick.org/script/binary-releases.php#macosx)
 
-# Dome Text User Interface #
+## Dome Text User Interface ##
 
 Here is a screenshot of the DomeText GUI. The DomeText window is dockable so you can have the window floating, or it can be attached to the left or right side of your Maya user interface.
 
 ![DomeText Window GUI](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/welcome-to-dometext.png)
 
-## Copy Text Settings ##
+### Copy Text Settings ###
 
 ![Settings](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/copy-text-settings.png)
 
@@ -53,7 +53,7 @@ When a new title graphic is created a default name like "dometextFileNode1" is g
 
 If you want to better organize your Maya scene, you can rename the "title card" file texture nodes in either the Hypershade or Attribute Editor window. You will see the revised node names the next time you run the DomeText tool and open the **Copy Text Settings From** options menu.
 
-## Text Entry ##
+### Text Entry ###
 
 ![Text Entry](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/text-entry.png)
 
@@ -61,7 +61,7 @@ When you create a title you can type in or paste your title message in the text 
 
 If you have a longer title sequence and want the text to look crisper, you can set the Image Height (and possibly Image Width) manually to a higher setting in the Image Controls section. This will keep the title from being cropped off or looking pixelated. If your titles are particularly long and tall you can set the Image Height to (auto) and manually scale the 1:1 aspect ratio of the generated text to match the length of the text.
 
-## Font Styles ##
+### Font Styles ###
 
 ![Font Styles](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/font-styles.png)
 
@@ -103,7 +103,7 @@ The **Font Size** attribute controls the height and width of the rasterized Dome
 
 The **Kerning** control allows you to adjust the spacing between each character. This is useful if you want to make a paragraph of text appear condensed (tightly packed) or widely spaced out. This control uses **Points** as the measurement. You can use either a negative or positive value for kerning. A positive kerning value spaces text out. A negative kerning value will pull characters closer together than the default spacing for a font. This can be used to create an overlapping letter style which could be useful for a bold logo or title. The valid range for the Kerning control is from -1024 points to 2048 points.
  
-## Color Styles ##
+### Color Styles ###
 
 ![Color Styles](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/color-styles.png)
 
@@ -123,7 +123,7 @@ The **Transparent Background** checkbox allows you to create text that is render
 
 If you un-check the transparent background option the text will be rendered with a fully anti-aliased color channel.
 
-## Image Controls ##
+### Image Controls ###
 
 ![Image Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/image-controls.png)
 
@@ -170,7 +170,7 @@ The **Image Height** can be set to:
 
 If you set the Image Height to the (auto) mode the DomeText raster texture is created with an automatically sized height that will fit all of the entered text on-screen. The downside with the (auto) height is you will have to scale your generated shape to the correct aspect ratio manually with the scale tool in Maya as this mode sets the text to use a 1:1 aspect ratio on the output geometry.
 
-## Shape Controls ##
+### Shape Controls ###
 
 ![Shape Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/shape-controls.png)
 
@@ -193,7 +193,7 @@ The **Shape Height** control allows you to choose how big to make the DomeText g
 
 If you want a cylinder shape to have a larger diameter you need to increase the **Image Width** setting found under the **Image Control** section to pad out the border of the DomeText generated image.
 
-## Texture Placement ##
+### Texture Placement ###
 
 ![Texture Placement](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/texture-placement.png)
 
@@ -203,7 +203,7 @@ The **Text Wrapping** modes allow you to have the scrolling DomeText message rep
 
 If you are creating a scrolling title sequence you will probably want to disable the WrapV checkbox so the credits only scroll once vertically on-screen.
 
-## Text Animation Controls ##
+### Text Animation Controls ###
 
 ![Text Animation Controls](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/text-animation-controls.png)
 
@@ -225,7 +225,7 @@ You can place a continuously scrolling message on the cylinder shape and the tex
 
 If you want to have a cylinder with a short height and a large diameter you can change the image width and height values to a wide screen aspect ratio like an image width of 8192 pixels, and an image height of 512 or 256 pixels.
 
-## Custom ImageMagick Text Options ##
+### Custom ImageMagick Text Options ###
 
 ![Custom ImageMagick Text](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/custom-imagemagick-text-options.png)
 
@@ -241,7 +241,7 @@ The -draw command allows you to create vector graphics primitives in the DomeTex
 
 [http://www.imagemagick.org/script/command-line-options.php#draw](http://www.imagemagick.org/script/command-line-options.php#draw "http://www.imagemagick.org/script/command-line-options.php#draw")
 
-## Generating the Text ##
+### Generating the Text ###
 
 ![Buttons](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/dometext-buttons.png)
 
@@ -253,7 +253,7 @@ The **Load Image in Render View** button makes it possible to view the raw DomeT
 
 Keep in mind when you view the DomeText image the Render View the "transparent background" setting was used to smooth the alpha channel in the texture and a hard edge was intentionally kept on the color channel to avoid color fringing during the mental ray rendering process.
 
-# Re-editing DomeText #
+## Re-editing DomeText ##
 
 After you create a DomeText title your settings are stored as re-editable "Extra Attributes" on the generated file texture node. 
 
@@ -273,7 +273,7 @@ After you create a few sample DomeText titles, scroll up to the top of the DomeT
 
 After you change the DomeText options you can click the "Create Text" button to create a revised title element.
 
-# Animating the Text Manually #
+## Animating the Text Manually ##
 
 ![Animated Translate](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/animated-horizontal-vertical-translate.png)
 
@@ -285,7 +285,7 @@ If you create the DomeText with WrapU and WrapV enabled the text will loop / wra
 
 If you create and animate scrolling text with a solid (non-transparent) background color, the DomeText tool sets the same background color used in the raster image as the **Default Color** value on the Maya file texture node. This makes it possible to scroll the raster title text off screen and maintain a solid color background on the geometry.
 
-# My First DomeText Titles#
+## My First DomeText Titles ##
 
 ![Title Crawl](http://www.andrewhazelden.com/projects/domemaster3D/wiki/dometext/sample-title-crawl.png)
 
@@ -343,7 +343,7 @@ Click the **Create Text** button to generate the new title elements.
 
 You will need to set the viewport to use smooth shading with hardware texturing enabled to see the new title graphics. Set the out point in the Maya timeline to 360 frames to match the sequence duration. When you scrub the timeline in Maya you will see the animated title graphic scroll upwards in the viewport.
 
-# DomeText Font Folders #
+## DomeText Font Folders ##
 
 The DomeText tool will scan the default font folders on your computer to locate the installed fonts. This process is automatic and the list is updated every time you click the DomeText icon in the shelf.
 
@@ -361,12 +361,12 @@ The DomeText tool will scan the default font folders on your computer to locate 
 
 `/usr/share/fonts/`
 
-# DomeText Fulldome Animation Example #
+## DomeText Fulldome Animation Example ##
 
 [http://www.youtube.com/watch?v=94i571O2E9o](http://www.youtube.com/watch?v=94i571O2E9o "http://www.youtube.com/watch?v=94i571O2E9o")
 
 The DomeText Code Uplink Animation uses the convert characters to hex single column, and DomeText animation features to display a futuristic fulldome Matrix digital rain world.
 
-# Closing Notes #
+## Closing Notes ##
 
 If you would like to see new features added to the DomeText tool, feel free to post a comment on the NING group or to send a feature suggestion using the [https://github.com/zicher3d-org/domemaster-stereo-shader/issues](https://github.com/zicher3d-org/domemaster-stereo-shader/issues) **Issue** feature.
