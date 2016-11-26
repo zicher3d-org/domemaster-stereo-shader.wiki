@@ -81,10 +81,10 @@ The presets are accessed by clicking on the `dome_mib_texture_remap` node in the
 
 The angular/fulldome presets are named:  
 
-- `angular_180_degree_remap`
-- `angular_220_degree_remap`
-- `angular_270_degree_remap`
-- `angular_360_degree_remap`
+          angular_180_degree_remap
+          angular_220_degree_remap
+          angular_270_degree_remap
+          angular_360_degree_remap
 
 **Note:** *The HemirectIBL tool presets are also listed in the same window since the hemirect image based lighting tool uses the same mib_texture_remap node to prepare the image framing. The main difference between the FulldomeIBL and HemirectIBL tools is that the FulldomeIBL tool applies the imagery to the mentalrayIBLshape node using an angular mapping and the hemirectIBL tool uses a spherical mapping.*
 
@@ -102,13 +102,13 @@ There is a set of remapColor presets that can be used to boost the brightness of
 
 The remapColor presets are named: 
  
-- `default_settings`
-- `ldr_to_hdr_boost_05x`
-- `ldr_to_hdr_boost_10x`
-- `ldr_to_hdr_boost_15x`
-- `ldr_to_hdr_boost_20x`
-- `ldr_to_hdr_boost_25x`
-- `ldr_to_hdr_boost_30x`
+          default_settings
+          ldr_to_hdr_boost_05x
+          ldr_to_hdr_boost_10x
+          ldr_to_hdr_boost_15x
+          ldr_to_hdr_boost_20x
+          ldr_to_hdr_boost_25x
+          ldr_to_hdr_boost_30x
 
 ![Choosing the Right remapColor Preset](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/remap-color-presets.png)
 
@@ -136,7 +136,6 @@ If you click on the **`mib_texture_lookup`** node **tex** attribute ![navigation
 
 If you click on the **`mib_texture_lookup`** node **coord** attribute ![navigation](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/nav-arrow.png) arrow you will arrive at the **`mib_texture_remap`** node which has the texture placement controls that can be used to adjust the "field of view" settings for the FulldomeIBL environment map texture. You can use this node to apply an attribute preset like `angular_180_degree_remap` or `angular_220_degree_remap`.
 
-
 ### FulldomeIBL With Alpha Masking ###
 
 ![FulldomeIBL With An Alpha Mask](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/fulldomeibl-with-mask-attribute-editor-nav.png)
@@ -159,7 +158,7 @@ If you click on the **`mib_texture_lookup`** node **coord** attribute ![navigati
 
 Since it's handy to be able to use moving image sequences in the background of your fulldome renderings, I've extended the features available in the mentalrayTexture node so it can handle image sequence based file textures.To do this, the FulldomeIBL tool uses the same "image sequence" add-on expression and Extra Attributes as the "color image sequence" tool in the Domemaster3D shelf.  
 
-You can read more about the image sequence feature on the [Maya mentalrayTexture Image Sequence Wiki Page](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mentalrayTexture-Image-Sequences). The wiki page includes details on how to set up the Extra Attributes so you can feed in your animated texture maps using one of the following based  formats:
+You can read more about the image sequence feature on the [Maya mentalrayTexture Image Sequence Wiki Page](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mentalrayTexture-Image-Sequences). The wiki page includes details on how to set up the Extra Attributes so you can feed in your animated texture maps using one of the following based formats:
 
 - name (Single Frame)  
 - name.ext (Single Frame)  
@@ -172,11 +171,9 @@ You can read more about the image sequence feature on the [Maya mentalrayTexture
 
 ![Fulldome mentalrayTexture image sequences](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fulldomeibl/fulldome-animated-mentalraytexture-node.png)
 
-
 # Rendering FulldomeIBL Scenes #
 
 The FulldomeIBL image sequence mode requires your render farm software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence. 
 
 For more details on the image sequence mode rendering process check out the [Render Farm Software section on the mentalrayTexture Image Sequences wiki page](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-mentalrayTexture-Image-Sequences#render-farm-software-setup).
-
 
