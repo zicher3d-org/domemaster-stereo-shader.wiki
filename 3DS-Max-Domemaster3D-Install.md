@@ -4,14 +4,14 @@
    *  [Visual Studio Redistributable Package](#visual-studio-redistributable-package)
 - [Using the Shaders in 3DS Max](#using-the-shaders-in-3ds-max)
 - [Domemaster Stereo Shader Controls](#domemaster-stereo-shader-controls)
-- [Manual Install for 3DS Max 2009 to 2015 x64](#manual-install-for-3ds-max-2009-to-2015-x64)
+- [Manual Install for 3DS Max 2009 to 2017 x64](#manual-install-for-3ds-max-2009-to-2017-x64)
 - [Uninstaller Details](#uninstaller-details)
    *  [Uninstall Start Menu Item](#uninstall-start-menu-item)
    *  [Uninstaller Program](#uninstaller-program)
 
 # 3D Studio Max Installation Instructions #
 
-The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with 3DS Max 2009-2015. The installer allows you to choose which version of Max you want to use with the fulldome rendering shader.
+The Domemaster installer makes it easy to use the 64-bit Domemaster3D shader with 3DS Max 2009-2017. The installer allows you to choose which version of Max you want to use with the fulldome rendering shader.
 
 ![3DS Max Install Options](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/3dsmax-installer-options.png)
 
@@ -106,8 +106,7 @@ Important: Maps used for the various multipliers and tilt settings will have to 
 
 # LatLong Stereo Shader Controls #
 
-![](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/max-latlong_stereo-node.png)
-
+![LatLong Stereo Node](http://www.andrewhazelden.com/projects/domemaster3D/wiki/3dsmax/max-latlong_stereo-node.png)
 
 **Field of View Vertical**: Controls the vertical FOV angle (in degrees) of the rendered Latitude/Longitude image.
 
@@ -157,11 +156,10 @@ Important: if you get jagged edges in your renderings where the maps have a grad
 
 `latlong_separation_map.png`  
 
-# Manual Install for 3DS Max 2009 to 2015 x64 #
+# Manual Install for 3DS Max 2009 to 2017 x64 #
 
 **Step 1.**  Extract the ZIP file and copy the included "Domemaster3D" folder to:  
 `C:\Program Files\Domemaster3D\`
-
 
 **Step 2.** Copy the .mi 'include' files to your 3DS Max mental ray include folder.
 
@@ -170,6 +168,8 @@ The Domemaster3D .mi include files are stored in the folder:
 
 The Domemaster3D mental ray shader .mi include files should be copied in one of the following the 3DS Max folders:  
 
+    C:\Program Files\Autodesk\3ds Max 2017\Plugins\NVIDIA\Shaders\shaders_autoload\mentalray\include
+    C:\Program Files\Autodesk\3ds Max 2016\NVIDIA\shaders_autoload\mentalray\include
     C:\Program Files\Autodesk\3ds Max 2015\NVIDIA\shaders_autoload\mentalray\include
     C:\Program Files\Autodesk\3ds Max 2014\NVIDIA\shaders_autoload\mentalray\include
     C:\Program Files\Autodesk\3ds Max 2013\NVIDIA\shaders_autoload\mentalray\include
@@ -186,6 +186,8 @@ The Domemaster3D .dll shader lib files are stored in the folder:
 
 The Domemaster3D mental ray shader .dll files should be copied in one of the following the 3DS Max folders:  
 
+    C:\Program Files\Autodesk\3ds Max 2017\Plugins\NVIDIA\Shaders\shaders_autoload\mentalray\shaders
+    C:\Program Files\Autodesk\3ds Max 2016\NVIDIA\shaders_autoload\mentalray\shaders
     C:\Program Files\Autodesk\3ds Max 2015\NVIDIA\shaders_autoload\mentalray\shaders
     C:\Program Files\Autodesk\3ds Max 2014\NVIDIA\shaders_autoload\mentalray\shaders
     C:\Program Files\Autodesk\3ds Max 2013\NVIDIA\shaders_autoload\mentalray\shaders
