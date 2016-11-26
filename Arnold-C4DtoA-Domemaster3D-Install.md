@@ -8,7 +8,7 @@ This guide covers the Cinema4D + [Arnold C4DtoA plugin renderer](https://www.sol
 
 ## Known Issues ##
 
-The current version of the Arnold Domemaster3D shaders (as of 2015-11-05) are a development build. At this point in time there is no easy way to create stereoscopic production centric screen space texture maps using Arnold's C4DtoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates.
+The current version of the Arnold Domemaster3D shaders are a development build. At this point in time there is no easy way to create stereoscopic production centric screen space texture maps using Arnold's C4DtoA render nodes. This means a solution has to be developed inside the Domemaster3D shaders that will remap an existing texture map into screen space coordinates.
 
 The LatLongStereo shader generally works fine. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute. 
 
@@ -26,7 +26,7 @@ At this point, the DomemasterStereo shader will render a stereo fulldome image b
 
 **Step 1.** Download and install the [Visual Studio 2012 (VC++ 11.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=30679).
 
-**Step 2.** Download and install the file "Domemaster3D `<version>` for Maya + 3DS Max on Windows 64-bit" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
+**Step 2.** Download and install the Windows file from the section on the "Domemaster3D `<version>` for Maya + 3DS Max" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
 
 **Step 3.** Open up the new Domemaster3D folder:
 
@@ -59,11 +59,11 @@ Copy the Domemaster3D Cinema4D UI **res** resource files into the Arnold C4DtoA 
 
 `C:\Program Files\Domemaster3D\arnold\scenes\C4DtoA Sample Project\`
 
-### Mac OS X ###
+### macOS ###
 
-**Step 1.** Download and install the file "Domemaster3D v1.9 for Maya + 3DS Max on Windows 64-bit" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
+**Step 1.** Download and install the macOS version of the file from "Domemaster3D `<version>` for Maya + 3DS Max" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
 
-**Step 2.** Open up the new Domemaster3D shadersfolder:
+**Step 2.** Open up the new Domemaster3D shaders folder:
 
 `/Application/Domemaster3D/arnold/c4dtoa/shaders/`
 
@@ -80,7 +80,7 @@ Maya Shader Files:
     LatLongStereo.dylib
     LatLongStereo.mtd
 
-**Step 3.** Open up the Domemaster3D Resource folder :
+**Step 3.** Open up the Domemaster3D Resource folder:
 
 `/Application/Domemaster3D/arnold/c4dtoa/res/`
 
@@ -123,7 +123,6 @@ With the current beta version of the DomemasterStereo and LatLong Stereo shaders
 - Camera Center View = 0
 - Camera Left View = 1
 - Camera Right View = 2
-
 
 In C4DtoA, the Arnold lens shader’s metadata (.mtd) file is used to set the default settings like the minimum and maximum values for each of the controls so it is possible for an end user to adjust the default values to meet their production needs.
 
