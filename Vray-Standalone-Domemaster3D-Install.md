@@ -22,13 +22,13 @@
 
 ### <a name="overview"></a>Overview ###
 
-This guide covers the Vray Standalone version of the Domemaster3D Shaders.
+This guide covers the Vray Standalone version of the Domemaster3D Shaders. This specific shader library file is from the Vray for Maya development branch.
 
 ### <a name="known-issues"></a>Known Issues ###
 
-The current version of the Vray Domemaster3D shaders for Maya are a development build. The Vray Domemaster3D shaders for 3DS Max release are complete.
+The current version of the Vray Domemaster3D shaders for Maya/Vray Standalone are a development build. The Vray Standalone version generally works for 2D mono panoramic renderings without too many issues but the screen space mapping features for the lens shaders is still a work in progress.
 
-The Vray Standalone version generally works without too many issues.
+The Vray Domemaster3D shaders for Maya/Vray Standalone don't have feature parity at the moment with the 3DS Max version of the lens shaders which are complete from a development perspective.
 
 More work needs to be done to apply a black overlay to the circular outside area of the domemaster frame. Right now the DomemasterStereo shader will fill the outside circular area in the frame with a solid color based upon the current data at the 0/0/0 X/Y/Z ray angle. Also the shader doesn't apply a circular alpha channel overlay yet.
 
