@@ -101,7 +101,7 @@ or
 
 `C:\Program Files\Common Files\Autodesk Shared\Modules\Maya\<Maya Version>\`
 
-**Step 4.** Copy the .dll files to the vray-plugins directory:  
+**Step 4.** Copy the .dll files from `C:\Program Files\Domemaster3D\vray\install\maya\vray <Vray Version> for Maya\shaders\windows x64\` to the vray-plugins directory:  
 
 `C:\Program Files\Autodesk\Maya<Version>\vray\vrayplugins\`
 
@@ -110,7 +110,7 @@ Vray Plugin Files:
     vray_DomemasterStereo.dll
     vray_LatLongStereo.dll
 
-**Step 5.** Copy the Vray script files to the Vray scripts folder:  
+**Step 5.** Copy the Vray script files from `C:\Program Files\Domemaster3D\vray\install\maya\vray <Vray Version> for Maya\vray scripts\` to the Vray scripts folder:  
 
 `C:\Program Files\Autodesk\Maya<Version>\vray\scripts\`
 
@@ -124,7 +124,7 @@ Vray Script Files:
 
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-**Step 6.** Copy the Maya shelf files to your user account's Maya shelf folder:
+**Step 6.** Copy the Maya shelf file from `C:\Program Files\Domemaster3D\vray\maya\shelves\shelf_VRayDomemaster3D.mel` to your user account's Maya shelf folder:
 
 `C:\Users\<User Account>\Documents\maya\<Version>\prefs\shelves\`
 
@@ -149,7 +149,7 @@ or
 
 If the modules folder doesn't exist in the destination folder path, then create the modules directory too.
 
-**Step 3.** Copy the .so files to the vray-plugins directory:  
+**Step 3.** Copy the .so files from `/Applications/Domemaster3D/vray/install/maya/vray <Vray Version> for Maya/shaders/mac mavericks yosemite/` to the vray-plugins directory:  
 
 `/Applications/Autodesk/maya<Version>/vray/vrayplugins/`
 
@@ -158,7 +158,7 @@ Vray Plugin Files:
     vray_DomemasterStereo.so
     vray_LatLongStereo.so
 
-**Step 4.** Copy the Vray script files to the Vray scripts folder:  
+**Step 4.** Copy the Vray script files from `/Applications/Domemaster3D/vray/install/maya/vray <Vray Version> for Maya/vray scripts/`  to the Vray scripts folder:  
 
 `/Applications/Autodesk/maya<Version>/vray/scripts/`
 
@@ -170,10 +170,10 @@ Vray Script Files:
     vrayAEFunctions.mel
     domeVrayRender.py
 
+
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-**Step 5.**
-Copy the Maya shelf files to your user account's Maya shelf folder:
+**Step 5.** Copy the Maya shelf file from `/Applications/Domemaster3D/vray/maya/shelves/shelf_VRayDomemaster3D.mel` to your user account's Maya shelf folder:
 
 `~/Library/Preferences/Autodesk/maya/<Version>/prefs/shelves/`
 
@@ -194,7 +194,7 @@ Copy the Maya module file "VrayDomemaster3D.mod" from the Domemaster3D "modules"
 
 If the modules folder doesn't exist in the destination folder path, then create the modules directory too.
 
-**Step 3.** Copy the .so files to the vray-plugins directory:  
+**Step 3.** Copy the .so files from `/opt/Domemaster3D/vray/install/maya/vray <Vray Version> for Maya/shaders/linux x64/` to the vray-plugins directory:  
 
 `/usr/Autodesk/Maya<Version>/vray/vrayplugins/`
 
@@ -203,7 +203,7 @@ Vray Plugin Files:
     vray_DomemasterStereo.so
     vray_LatLongStereo.so
 
-**Step 4.** Copy the Vray script files to the Vray scripts folder:  
+**Step 4.** Copy the Vray script files from `/opt/Domemaster3D/vray/install/maya/vray <Vray Version> for Maya/vray scripts/` to the Vray scripts folder:  
 
 `/usr/Autodesk/Maya<Version>/vray/scripts/`
 
@@ -217,7 +217,7 @@ Vray Script Files:
     
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-**Step 5.** Copy the Maya shelf files to your user account's Maya shelf folder:
+**Step 5.** Copy the Maya shelf file from `/opt/Domemaster3D/vray/maya/shelves/shelf_VRayDomemaster3D.mel` to your user account's Maya shelf folder:
 
 `~/maya/<Version>/prefs/shelves/`
 
@@ -231,7 +231,7 @@ Vray Script Files:
 
 `cd C:\Program Files\Chaos Group\V-Ray\Maya <Version> for x64\samples\vray_plugins\cameras\`
 
-**Step 3.** Copy the Domemaster3D `vray_DomemasterStereo` and `vray_LatLongStereo` source code folders into the vray cameras source code folder. 
+**Step 3.** Copy the Domemaster3D "`vray_DomemasterStereo`" and "`vray_LatLongStereo`" source code folders into the vray cameras source code folder. 
 
 **Step 4.** Set the compiling mode to "release" and compile the source code in Visual Studio 2013 with the following project files:
 
@@ -243,7 +243,6 @@ If you are running an older version of Visual Studio you can use the legacy Micr
 `vray_DomemasterStereo.dsp`  
 `vray_LatLongStereo.dsp`  
 
-
 ### <a name="mac-os-64-bit-compile"></a>macOS 64-bit Compile ###
 
 The first version of Vray for macOS support has been added to the lens shaders. macOS 10.9 Mavericks or 10.10 Yosemite is required to use the lens shaders.
@@ -254,7 +253,7 @@ The first version of Vray for macOS support has been added to the lens shaders. 
 
 **Step 3.** Copy the Vray SDK Lib and Include files into the matching folders located next to the source code files.
 
-**Step 4.** Use the macOS makefile to compile a new `vray_DomemasterStereo.so` and `vray_LatLongStereo.so` shader:  
+**Step 4.** Use the macOS makefile to compile a new "`vray_DomemasterStereo.so`" and "`vray_LatLongStereo.so`" shader:  
 
 `make -f MakefileMavericks.osx`
 
@@ -276,6 +275,6 @@ You can check your compiled .so architecture with the following commands:
 
 **Step 3.** Copy the Vray SDK Lib and Include files into the matching folders located next to the source code files.
 
-**Step 4.** Use the Linux makefile to compile a new `vray_DomemasterStereo.so` and `vray_LatLongStereo.so` shader:  
+**Step 4.** Use the Linux makefile to compile a new "`vray_DomemasterStereo.so`" and "`vray_LatLongStereo.so`" shader:  
 
 `make -f Makefile`
