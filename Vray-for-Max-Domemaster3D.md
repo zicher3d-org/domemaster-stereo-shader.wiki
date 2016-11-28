@@ -252,10 +252,10 @@ Vray Plugin Files:
 
 `C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin\plugins`
 
-Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2017 for the `<Max Version>` if you are using 3DS Max 2017.
+Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2016 for the `<Max Version>` if you are using 3DS Max 2016.
 
 **Step 4.** Edit the Windows ENV Path and add the VRay RT `Bin` folder to the list.
 
 `;C:\Program Files\Chaos Group\V-Ray\RT for 3ds Max <Max Version> for x64\bin`
 
-Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2017 for the `<Max Version>` if you are using 3DS Max 2017.
+Note: Change `<Max Version>` to the release number of 3DS Max. Example: Write in 2016 for the `<Max Version>` if you are using 3DS Max 2016.
