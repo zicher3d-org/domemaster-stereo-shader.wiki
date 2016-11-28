@@ -122,7 +122,7 @@ Vray Script Files:
     vrayAEFunctions.mel
     domeVrayRender.py
 
-**Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
+**Note:** Several of the Vray script files listed above already exist in the standard Vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
 **Step 6.** Copy the Maya shelf file from `C:\Program Files\Domemaster3D\vray\maya\shelves\shelf_VRayDomemaster3D.mel` to your user account's Maya shelf folder:
 
@@ -149,7 +149,7 @@ or
 
 If the modules folder doesn't exist in the destination folder path, then create the modules directory too.
 
-**Step 3.** Copy the .so files from `/Applications/Domemaster3D/vray/install/maya/vray <Vray Version> for Maya/shaders/mac mavericks yosemite/` to the vray-plugins directory:  
+**Step 3.** Copy the .so files from `/Applications/Domemaster3D/vray/install/maya/vray <Vray Version> for Maya/shaders/mac x64/` to the vray-plugins directory:  
 
 `/Applications/Autodesk/maya<Version>/vray/vrayplugins/`
 
@@ -171,12 +171,11 @@ Vray Script Files:
     domeVrayRender.py
 
 
-**Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
+**Note:** Several of the Vray script files listed above already exist in the standard Vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
 **Step 5.** Copy the Maya shelf file from `/Applications/Domemaster3D/vray/maya/shelves/shelf_VRayDomemaster3D.mel` to your user account's Maya shelf folder:
 
 `~/Library/Preferences/Autodesk/maya/<Version>/prefs/shelves/`
-
 
 ### <a name="linux-64-bit"></a>Linux 64-bit ###
 
@@ -215,7 +214,7 @@ Vray Script Files:
     vrayAEFunctions.mel
     domeVrayRender.py
     
-**Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
+**Note:** Several of the Vray script files listed above already exist in the standard Vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
 **Step 5.** Copy the Maya shelf file from `/opt/Domemaster3D/vray/maya/shelves/shelf_VRayDomemaster3D.mel` to your user account's Maya shelf folder:
 
@@ -227,7 +226,7 @@ Vray Script Files:
 
 **Step 1.** Install Visual Studio 2013 Community Edition and Vray Standalone (which includes a copy of the Vray plugin SDK).
 
-**Step 2.** Open a new command prompt and cd into the vray cameras source code folder:
+**Step 2.** Open a new command prompt and cd into the Vray cameras source code folder:
 
 `cd C:\Program Files\Chaos Group\V-Ray\Maya <Version> for x64\samples\vray_plugins\cameras\`
 
@@ -245,7 +244,7 @@ If you are running an older version of Visual Studio you can use the legacy Micr
 
 ### <a name="mac-os-64-bit-compile"></a>macOS 64-bit Compile ###
 
-The first version of Vray for macOS support has been added to the lens shaders. macOS 10.9 Mavericks or 10.10 Yosemite is required to use the lens shaders.
+The Vray for macOS support has been added to the lens shaders.
 
 **Step 1.** Install Xcode.
 
