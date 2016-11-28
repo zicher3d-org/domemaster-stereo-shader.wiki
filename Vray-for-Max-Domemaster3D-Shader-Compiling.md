@@ -60,17 +60,17 @@ If you are running the **3DS Max 2016 SDK** installer for example, it will place
 
 ## Install Domemaster3D for Windows ##
 
-**Step 4.** Download the newest copy of Domemaster3D from the Domemaster Stereo Shader project's [GitHub releases page](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) and using either the preferred approach of the automated Windows installer, or the manual install zip file.
+**Step 4.** Download the newest copy of Domemaster3D from the Domemaster Stereo Shader project's [GitHub releases page](https://github.com/zicher3d-org/domemaster-stereo-shader/releases). You can use either the preferred approach of the automated Windows installer, or the manual install zip file to install Domemaster3D on Windows.
 
 This installation process will create a new Domemaster3D folder on your hard disk:
 
 `C:\Program Files\Domemaster3D\`
 
-**Step 5.** Open up the Domemaster3D folder using the Windows Explorer folder view and browse into the Vray source code folder:
+**Step 5.** Open up the Domemaster3D folder using the Windows Explorer folder view and browse into the lens shader's Vray source code folder:
 
 `C:\Program Files\Domemaster3D\vray\source\3dsmax\vray 3.0 for 3ds Max 2015\`
 
-You should see two folder items in this directory:
+You should see two lens shader folder items in this directory:
 
     vraydomemasterstereo
     vraylatlongstereo
@@ -79,29 +79,29 @@ If you need to compile a version of the lens shaders to work with an older Vray 
 
 `C:\Program Files\Domemaster3D\vray\source\3dsmax\vray legacy code\`
 
-Select the "`vraydomemasterstereo`" and "`vraylatlongstereo`" source code folders and copy then into this directory:
+Select the "`vraydomemasterstereo`" and "`vraylatlongstereo`" lens shader source code folders and copy them into this folder:
 
 `C:\Program Files\Chaos Group\V-Ray\3dsmax <Max Version> for x64\samples\3dsmax_plugins\`
 
-This will place a folders named "`vraylatlongstereo`" and "`vraydomemasterstereo`" into the vray samples 3dsmax_plugins source code folder which will allow the source code and Visual Studio project files to be able to compile correctly using relative paths to find the Vray include and header files.
+This will place a folders named "`vraylatlongstereo`" and "`vraydomemasterstereo`" into the Vray samples 3dsmax_plugins source code folder. This allows the Visual Studio project files to be able to compile correctly using relative paths to find the Vray library and header files.
 
-When you look at the source code examples, you might notice that Vray hasn't updated the Visual Studio (Microsoft Developer Studio) **.dsp** project files that come with the source code in years. This means the project files have to be manually edited and revised.
+When you look at the source code examples, you might notice that Vray hasn't updated the Visual Studio (Microsoft Developer Studio) **.dsp** project files that come with the source code in years. This means the project files have to be manually edited and revised when using newer versions of Visual Studio like Visual Studio 2013.
 
 ## Editing a Visual Studio Project File ##
 
-**Step 6.** We are going to use a programmer's text editor like [Notepad++](https://notepad-plus-plus.org/download/), to search and replace each of the Domemaster3D for Vray lens shader's Visual Studio project files for occurrences of the 3DS Max version number like "2015" and replace the references with active version of 3DS Max we want to compile the shader with.
+**Step 6.** We are going to use a programmer's text editor like [Notepad++](https://notepad-plus-plus.org/download/), to search and replace content inside of the Domemaster3D for Vray lens shader's Visual Studio project files for occurrences of the 3DS Max version number like "2015" and replace those references with the active version of 3DS Max we want to compile the lens shader with.
 
-For example we could search for "2015" and replace that text with "2014" to generate a 3DS Max 2014 compatible visual studio solution.  Or we could search for every occurrence of "2015" and replace that with "2016" for 3DS Max 2016, or "2017" for 3DS Max 2017.
+For example we could search for "2015" (for 3DS Max 2015), and replace that text with "2014" to generate a 3DS Max 2014 compatible visual studio solution.  Or we could search for every occurrence of "2015" and replace that with "2016" for 3DS Max 2016, or "2017" for 3DS Max 2017 support.
 
 After you have done the 3DS Max version number find and replace editing operation, you should do a second round of find and replaces to adjust for the current 3DS Max SDK folder location.
 
- The SDK folder moved down a directory between the Max 2015 and Max 2014 releases from "`3ds Max 2015 SDK\maxsdk\`" to "`3ds Max 2014 SDK\`". So this type of editing would mean we search for the word "`maxsdk\`" and replace it with nothing ie: "".
+The SDK folder moved down a directory between the Max 2015 and Max 2014 releases from "`3ds Max 2015 SDK\maxsdk\`" to "`3ds Max 2014 SDK\`". So this type of editing would mean we search for the word "`maxsdk\`" and replace it with nothing ie: "" if we wanted to compile a version of the shaders to work with the older 3DS Max release.
 
-It is a good idea to search for the Visual Studio version folder string "vc11" and change it to "vc101".
+It is a good idea to search for the Visual Studio version string "vc11" and change it to the newer "vc101" value.
 
-Also, the capitalization of the library file "`paramblk2.lib`" in Max 2015 needs to be changed to a capital letter based fileame of "`Paramblk2.lib`" on Max 2014.
+Also, the capitalization of the library file "`paramblk2.lib`" in Max 2015 needs to be changed to a capital letter based filename of "`Paramblk2.lib`" if we are compiling a version of the lens shaders for Max 2014.
 
-The following Visual Studio files have to be edited with the "2015" to "2014" find and replace command:
+The following Visual Studio files have to be edited with the "2015" find and replace command to make the lens shaders compile with a different version of 3DS Max:
 
     vraylatlongstereo.dsp
     vraylatlongstereo.sln
@@ -129,7 +129,9 @@ and
 
 `C:\Program Files\Chaos Group\V-Ray\3dsmax 2014 for x64\samples\3dsmax_plugins\vraylatlongstereo\vraylatlongstereo.sln`
 
-Set the compiler to output a Max Release Official (non debugging version) and compile the source code. If everything worked out as expected should now have a freshly compiled Vray for 3DS Max lens shader.
+Set the compiler to output a Max Release Official (non debugging version) and compile the source code. If everything worked as expected in Visual Studio, you should now have a freshly compiled Vray for 3DS Max lens shader. You can read in the Visual Studio output logs where the newly compiled lens shader file was saved.
+
+This new lens shader file will have a name like "`vraydomemasterstereo2015.dlo`" or "`vraylatlongstereo2015.dlo`" if you are compiling a 3DS Max 2015 version. If you are compiling a different version of the shader it will have that Max version number written just before the `.dlo` file extension on the shader dll library file.
 
 **Note:** If you forget to change the Visual Studio output to the release version and have the project set to a Debugging version of the shader you will get a compiler error. Now would be a good time to try the instructions in step 8 again and switch Visual Studio to the Max Release Official output and the error messages will disappear.
 
