@@ -1,5 +1,3 @@
-# Vray for Maya Domemaster3D #
-
 ## Table of Contents ##
 
 *    [Overview](#overview)
@@ -14,7 +12,7 @@
     +    [Linux 64-bit](#linux-64-bit)
 *    [Compiling Instructions](#compiling-instructions)
     +    [Windows 64-bit](#windows-64-bit-compile)
-    +    [macOS 64-bit](#macOS-64-bit-compile)
+    +    [macOS 64-bit](#macos-64-bit-compile)
     +    [Linux 64-bit](#linux-64-bit-compile)
 
 ## <a name="overview"></a>Overview ##
@@ -43,7 +41,7 @@ There is now a custom VrayDomemaster3D shelf that makes it easier to use the Dom
 
 You can add a custom Vray lens shader to a Maya camera using the **VRay Extra Attributes** feature. 
 
-To turn a normal camera into a DomemasterStereo or LatLongStereo formatted camera, select the camera's shape node in the Attribute Editor window. Open the **Attributes > VRay** menu, and select either the "`DomemasterStereo camera`" or "`LatLongStereo camera`" items. 
+To turn a normal camera into a DomemasterStereo or LatLongStereo formatted camera, select the camera's shape node in the Attribute Editor window. Open the **Attributes > VRay** menu, and select either the "`DomemasterStereo camera`" or "`LatLongStereo camera`" items.
 
 At this point you can turn ON the lens shader by scrolling down to the bottom of the Attribute Editor window and expanding the "`Extra VRay Attributes`" section. Then enable the appropriate "`Treat as a Vray DomemasterStereo`" or "`Treat as a Vray LatLongStereo Cam`" checkbox.
 
@@ -81,9 +79,29 @@ You can also delete the python code in the **Mel/Python Callbacks** `Post Transl
 
 ### <a name="windows-64-bit"></a>Windows 64-bit ###
 
-**Step 1.** Download the [Visual Studio 2013 (VC++ 12.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=40784).
+**Step 1.** Download and install the [Visual Studio 2013 (VC++ 12.0) Redistributable Package](http://www.microsoft.com/en-us/download/details.aspx?id=40784).
 
-**Step 2.** Copy the .dll files to the vray-plugins directory:  
+**Step 2.** Download and install the file "Domemaster3D for Maya + 3DS Max on Windows 64-bit" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
+
+**Step 3.** Open up the new Domemaster3D modules folder:
+
+`C:\Program Files\Domemaster3D\vray\maya\modules\`
+
+Copy the Maya module file "VrayDomemaster3D.mod" from the Domemaster3D "modules" folder to:
+
+(Single User Modules Install)
+
+`C:\Users\<User Account>\Documents\maya\<Maya Version>\modules\`
+
+If the modules folder doesn't exist in the destination folder path, then create the modules directory too.
+
+or
+
+(System Wide Modules Install)
+
+`C:\Program Files\Common Files\Autodesk Shared\Modules\Maya\<Maya Version>\`
+
+**Step 4.** Copy the .dll files to the vray-plugins directory:  
 
 `C:\Program Files\Autodesk\Maya<Version>\vray\vrayplugins\`
 
@@ -92,9 +110,9 @@ Vray Plugin Files:
     vray_DomemasterStereo.dll
     vray_LatLongStereo.dll
 
-**Step 3.** Copy the Vray script files to the Vray scripts folder:  
+**Step 5.** Copy the Vray script files to the Vray scripts folder:  
 
-`C:\Program Files\Autodesk\Maya<Version>\vray\scripts`
+`C:\Program Files\Autodesk\Maya<Version>\vray\scripts\`
 
 Vray Script Files:
 
@@ -106,32 +124,43 @@ Vray Script Files:
 
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-**Step 4.** Copy the icon files to your user account's Maya icon folder:
-
-`C:\Users\<User Account>\Documents\maya\<Version>\prefs\icons`
-
-**Step 5.** Copy the Maya script files to your user account's Maya scripts folder, or a shared Maya scripts folder:
-
-`C:\Users\<User Account>\Documents\maya\<Version>\scripts`
-
 **Step 6.** Copy the Maya shelf files to your user account's Maya shelf folder:
 
-`C:\Users\<User Account>\Documents\maya\<Version>\prefs\shelves`
+`C:\Users\<User Account>\Documents\maya\<Version>\prefs\shelves\`
 
-### <a name="macOS-64-bit"></a>macOS 64-bit ###
+### <a name="mac-64-bit"></a>macOS 64-bit ###
 
-**Step 1.** Copy the .so files to the vray-plugins directory:  
+**Step 1.** Download and install the file "Domemaster3D for Maya on macOS" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
 
-`/Applications/Autodesk/maya<Version>/vray/vrayplugins`
+**Step 2.** Open up the new Domemaster3D modules folder:
+`/Applications/Domemaster3D/ray/maya/modules/`
+
+Copy the Maya module file "VrayDomemaster3D.mod" from the Domemaster3D "modules" folder to:
+
+(Single User Modules Install)
+
+`/Users/<User Account>/Library/Preferences/Autodesk/maya/<Maya Version>/modules/`
+
+or
+
+(System Wide Modules Install)
+
+`/Users/Shared/Autodesk/modules/maya/<Maya Version>/`
+
+If the modules folder doesn't exist in the destination folder path, then create the modules directory too.
+
+**Step 3.** Copy the .so files to the vray-plugins directory:  
+
+`/Applications/Autodesk/maya<Version>/vray/vrayplugins/`
 
 Vray Plugin Files:
 
     vray_DomemasterStereo.so
     vray_LatLongStereo.so
 
-**Step 2.** Copy the Vray script files to the Vray scripts folder:  
+**Step 4.** Copy the Vray script files to the Vray scripts folder:  
 
-`/Applications/Autodesk/maya<Version>/vray/scripts`
+`/Applications/Autodesk/maya<Version>/vray/scripts/`
 
 Vray Script Files:
 
@@ -143,21 +172,29 @@ Vray Script Files:
 
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-**Step 3.** Copy the icon files to your user account's Maya icon folder:
+**Step 5.**
+Copy the Maya shelf files to your user account's Maya shelf folder:
 
-`~/Library/Preferences/Autodesk/maya/<Version>/prefs/icons`
+`~/Library/Preferences/Autodesk/maya/<Version>/prefs/shelves/`
 
-**Step 4.** Copy the Maya script files to your user account's Maya scripts folder, or a shared Maya scripts folder:
-
-`~/Library/Preferences/Autodesk/maya/<Version>/scripts`
-
-**Step 5.** Copy the Maya shelf files to your user account's Maya shelf folder:
-
-`~/Library/Preferences/Autodesk/maya/<Version>/prefs/shelves`
 
 ### <a name="linux-64-bit"></a>Linux 64-bit ###
 
-**Step 1.** Copy the .so files to the vray-plugins directory:  
+**Step 1.** Download and install the file "Domemaster3D Manual Install for Maya + 3DS Max + Mental Ray Standalone 64-bit on Windows, macOS, Linux" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
+
+**Step 2.** Open up the new Domemaster3D modules folder:
+
+`/opt/Domemaster3D/vray/maya/modules/`
+
+Copy the Maya module file "VrayDomemaster3D.mod" from the Domemaster3D "modules" folder to:
+
+(Single User Modules Install)
+
+`~/maya/<Maya Version>/modules/`
+
+If the modules folder doesn't exist in the destination folder path, then create the modules directory too.
+
+**Step 3.** Copy the .so files to the vray-plugins directory:  
 
 `/usr/Autodesk/Maya<Version>/vray/vrayplugins/`
 
@@ -166,9 +203,9 @@ Vray Plugin Files:
     vray_DomemasterStereo.so
     vray_LatLongStereo.so
 
-**Step 2.** Copy the Vray script files to the Vray scripts folder:  
+**Step 4.** Copy the Vray script files to the Vray scripts folder:  
 
-`/usr/Autodesk/Maya<Version>/vray/scripts`
+`/usr/Autodesk/Maya<Version>/vray/scripts/`
 
 Vray Script Files:
 
@@ -180,17 +217,9 @@ Vray Script Files:
     
 **Note:** Several of the vray script files listed above already exist in the standard vray install. Those items need to be replaced with new ones that have the DomemasterStereo and LatLongStereo modules integrated in the settings. You should make a backup copy of the original files so you can restore them if required.
 
-**Step 3.** Copy the icon files to your user account's Maya icon folder:
-
-`~/maya/<Version>/prefs/icons`
-
-**Step 4.** Copy the Maya script files to your user account's Maya scripts folder, or a shared Maya scripts folder:
-
-`~/maya/<Version>/scripts`
-
 **Step 5.** Copy the Maya shelf files to your user account's Maya shelf folder:
 
-`~/maya/<Version>/prefs/shelves`
+`~/maya/<Version>/prefs/shelves/`
 
 ## <a name="compiling-instructions"></a>Compiling Instructions ##
 
@@ -200,7 +229,7 @@ Vray Script Files:
 
 **Step 2.** Open a new command prompt and cd into the vray cameras source code folder:
 
-`cd C:\Program Files\Chaos Group\V-Ray\Maya <Version> for x64\samples\vray_plugins\cameras`
+`cd C:\Program Files\Chaos Group\V-Ray\Maya <Version> for x64\samples\vray_plugins\cameras\`
 
 **Step 3.** Copy the Domemaster3D `vray_DomemasterStereo` and `vray_LatLongStereo` source code folders into the vray cameras source code folder. 
 
@@ -214,7 +243,8 @@ If you are running an older version of Visual Studio you can use the legacy Micr
 `vray_DomemasterStereo.dsp`  
 `vray_LatLongStereo.dsp`  
 
-### <a name="macOS-64-bit-compile"></a>macOS 64-bit Compile ###
+
+### <a name="mac-os-64-bit-compile"></a>macOS 64-bit Compile ###
 
 The first version of Vray for macOS support has been added to the lens shaders. macOS 10.9 Mavericks or 10.10 Yosemite is required to use the lens shaders.
 
