@@ -90,7 +90,7 @@ Copy the Domemaster3D Cinema4D UI **res** resource files into the Arnold C4DtoA 
 
 **Step 5.** The Domemaster3D for Cinema4D + C4DtoA example scene files are located at:
 
-`/Application/Domemaster3D/arnold/scenes/C4DtoA Sample Project/`
+`/Applications/Domemaster3D/arnold/scenes/C4DtoA Sample Project/`
 
 ## How are the Lens Shaders Applied in Cinema4D? ##
 
