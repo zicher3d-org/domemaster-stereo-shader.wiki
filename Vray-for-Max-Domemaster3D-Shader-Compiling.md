@@ -99,8 +99,6 @@ After you have done the 3DS Max version number find and replace editing operatio
 
 The SDK folder moved down a directory between the Max 2015 and Max 2014 releases from "`3ds Max 2015 SDK\maxsdk\`" to "`3ds Max 2014 SDK\`". So this type of editing would mean we search for the word "`maxsdk\`" and replace it with nothing ie: "" if we wanted to compile a version of the shaders to work with the older 3DS Max release.
 
-It is a good idea to search for the Visual Studio version string "vc11" and change it to the newer "vc101" value.
-
 Also, the capitalization of the library file "`paramblk2.lib`" in Max 2015 needs to be changed to a capital letter based filename of "`Paramblk2.lib`" if we are compiling a version of the lens shaders for Max 2014.
 
 The following Visual Studio files have to be edited with the "2015" find and replace command to make the lens shaders compile with a different version of 3DS Max:
