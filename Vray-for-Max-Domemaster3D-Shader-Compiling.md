@@ -125,6 +125,8 @@ and
     // Vray 3.4 for Max 2014 Change[ACH]
     RefResult VRayCamera::NotifyRefChanged(Interval changeInt, RefTargetHandle hTarget, PartID& partID, RefMessage message) {
 
+Also when compiling a Max 2014 build you need to search for the Visual Studio version string "vc11" and change it to the newer "vc101" value.
+
 **Step 8.** Use Visual Studio 2013 to open the "`vraylatlongstereo.sln`" file located at:
 
 `C:\Program Files\Chaos Group\V-Ray\3dsmax 2014 for x64\samples\3dsmax_plugins\vraylatlongstereo\vraylatlongstereo.sln`
