@@ -69,9 +69,11 @@ The Domemaster3D installer software was created with the assistance of [Bitrock 
 
 ### macOS Tip ##
 
-If you are running macOS 10.9, 10.10, 10.11, or 10.12 you need to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run.
+The latest macOS version of the Domemaster3D v2.2 installer, and the lens shader .dylib and .so files are digitally signed with an Apple developer certificate. This means you should no longer have to adjust your macOS Gatekeeper security settings when installing and using the lens shaders.
 
-This will allow the unsigned Domemaster3D installer to create the `/Applications/Domemaster3D` resource folder.
+In previous Domemaster3D releases if you were running macOS 10.9 - 10.12 you needed to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run.
+
+This allowed the unsigned Domemaster3D installer to create the `/Applications/Domemaster3D` resource folder.
 
 ![macOS System Preferences](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/disable_gatekeeper_on_mac_os_x.png)
 
