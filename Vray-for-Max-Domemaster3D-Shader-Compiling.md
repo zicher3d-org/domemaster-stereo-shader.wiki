@@ -48,7 +48,9 @@ If you are running the **3DS Max 2016 SDK** installer for example, it will place
 
 `C:\Program Files\Autodesk\3ds Max 2016 SDK\maxsdk\`
 
-**Note:** The Max 2017 and newer installers should place the files in a similar SDK folder naming structure as the 2016 SDK version uses but you can never be 100% sure as Autodesk likes to switch things up every so often on how files are installed.
+If you are running the **3DS Max 2017 SDK** installer for example, it will place the files at:
+
+`C:\Program Files\Autodesk\3ds Max 2017 SDK\maxsdk\`
 
 ## Install Vray for 3DS Max ##
 
