@@ -113,18 +113,18 @@ The following Visual Studio files have to be edited with the "2015" find and rep
 **Step 7.** I had to edit the Max 2015 based lens shader `vraylatlongstereo.cpp` source code file to change the following lines for Max 2014 compatibility:
 
     // From ReferenceMaker
-    //Vray 3.0 for Max 2015 Change [ACH]
+    // Vray 3.4 for Max 2015 Change [ACH]
     //RefResult NotifyRefChanged(NOTIFY_REF_CHANGED_ARGS);
 
-    //Vray 3.0 for Max 2014 Change [ACH]
+    // Vray 3.4 for Max 2014 Change [ACH]
     RefResult NotifyRefChanged(Interval changeInt, RefTargetHandle hTarget, PartID& partID, RefMessage message);
 
 and
 
-    // Vray 3.0 for Max 2015 Change [ACH]
+    // Vray 3.4 for Max 2015 Change [ACH]
     //RefResult VRayCamera::NotifyRefChanged(NOTIFY_REF_CHANGED_ARGS) {
 
-    // Vray 3.0 for Max 2014 Change[ACH]
+    // Vray 3.4 for Max 2014 Change[ACH]
     RefResult VRayCamera::NotifyRefChanged(Interval changeInt, RefTargetHandle hTarget, PartID& partID, RefMessage message) {
 
 **Step 8.** Use Visual Studio 2013 to open the "`vraylatlongstereo.sln`" file located at:
