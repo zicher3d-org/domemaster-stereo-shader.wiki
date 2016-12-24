@@ -127,6 +127,8 @@ The Domemaster3D for Maya installer also places a **Maya.env** file in your user
 
 `~/maya/<Maya Version Number>/Maya.env`
 
+**macOS and Linux Note:** The `~/` symbol is used in a file path to represent the location of the current user account's home folder. On a macOS system seeing `~/` means the equivalent thing as writing in `/Users/<User Account>/`. On a Linux system seeing `~/` means the equivalent thing as writing in /home/<User Account>/.
+
 The Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and  the icons folders.
 
 As an example, here is the contents of the Domemaster3D Maya.env file that is installed for Maya 2016 on Windows:
