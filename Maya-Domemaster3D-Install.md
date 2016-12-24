@@ -4,7 +4,9 @@
 
 -  [Maya Installation Instructions](#maya-installation-instructions)
    *  [Having Installation Problems?](#having-installation-problems)
-   *  [macOS Tip](#macos-x-tip)
+      *  [Windows VC++ Runtime Library](#windows-vc-runtime-library)
+      *  [macOS Compatibility](#macos-compatibility)
+   *  [macOS Tip](#macos-tip)
    *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Module Approach](#maya-module-approach)
    *  [Maya Environment File](#maya-environment-file)
