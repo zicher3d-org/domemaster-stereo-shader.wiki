@@ -2,6 +2,30 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 2.2.1 - December 27, 2016 ##
+
+### Installer ###
+
+- Added new entries in the Domemaster3D installer for using the lens shaders with V-Ray for 3ds Max 2014-2017, Arnold for Cinema4D R16-R18, and mental ray 3.14 standalone for Maya 2016-2017.
+  
+### Maya DomeViewer ###
+  
+- Updated the DomeViewer tool to add support for viewing stereoscopic 360° imagery. You can now set the Stereo Format control to "None - Mono 2D", "Side by Side Stereo", "Over Under Stereo", and "Stereo Image Pair". The Stereo Display control can be set to "Full Color Anaglyph", "Luminance Anaglyph", "Freeview (Parallel)", "Freeview (Crossed)", "Horizontal Interlace", "Checkerboard", "Center Eye", "Left Eye", and "Right Eye".
+  
+- Renamed the DomeViewer "Gear VR Mono Cube" Panoramic Format to "Gear VR Cube"
+  
+- Edited the DomeViewer tool to add support for the "Facebook Vertical Strip Cube" Panoramic Format 
+  
+- Fixed a DomeViewer "LG360" Panoramic Format preview icon loading issue
+  
+### Arnold MaxtoA for 3ds Max Beta ###
+
+- Started developing the Arnold MaxtoA for 3ds Max 2017 shaders by edited the metadata file to add a "max.category" entry for each of the shaders, and created custom Maxscript .ms based scripted controller files.
+
+### V-Ray for Max ###
+
+- Compiled new V-Ray 3.4 for 3ds Max 3014, 2016, and 2017 lens shaders builds using Visual Studio 2013 Community Edition.
+
 ## Version 2.2 - December 9, 2016 ##
 
 ### Installer ###
