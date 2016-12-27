@@ -45,6 +45,7 @@ The following panoramic formats are supported:
 - Ricoh Theta S Camera
 - Facebook Cube Map 3x2
 - Facebook Pyramid
+- Facebook Vertical Strip
 - LG360 Camera
 - Samsung Gear 360 Camera
 
@@ -59,7 +60,26 @@ The dome viewer tool supports the following media formats:
 - exr  
 - mov available on Mac OS X  
 - qt available on Mac OS X  
-- avi available on Windows  
+- avi available on Windows 
+
+You can load stereoscopic 360&deg; imagery in the following image layouts:
+
+- None - Mono 2D
+- Side by Side Stereo
+- Over Under Stereo
+- Stereo Image Pair
+
+The stereo display control allows you to view the stereo imagery using:
+
+- Full Color Anaglyph
+- Luminance Anaglyph
+- Freeview (Parallel)
+- Freeview (Crossed)
+- Horizontal Interlace
+- Checkerboard
+- Center Eye
+- Left Eye
+- Right Eye
 
 ## Dome Viewer User Interface ##
 
@@ -85,7 +105,13 @@ When you set the **Media Type** to the Movie File setting a **movie** node is ad
 
 If you want to display a high resolution animation in the Dome Viewer it is recommended to use the image sequence option over the movie file.
 
+The **Stereo Format** control allows you to choose how the stereoscopic 360&deg; left and right views are loaded. The available choices are "None - Mono 2D", "Side by Side Stereo", "Over Under Stereo", and "Stereo Image Pair".
+
+The **Stereo Display** control allows you to choose how the stereoscopic 360&deg; imagery will be viewed in Maya's realtime stereo viewport window. The available choices are "Full Color Anaglyph", "Luminance Anaglyph", "Freeview (Parallel)", "Freeview (Crossed)", "Horizontal Interlace", "Checkerboard", "Center Eye", "Left Eye", and "Right Eye".
+
 The folder icon next to the **Image Name** field allows you to select media from your hard drive.
+
+If you set the **Stereo Format** control to "Stereo Image Pair" then you will be presented with a **Left Image Name** and **Right Image Name** set of image browsing controls.
 
 ### Viewer Options ###
 
