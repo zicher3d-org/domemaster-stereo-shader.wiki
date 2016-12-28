@@ -161,7 +161,7 @@ The **Create Viewer** button adds an immersive viewer to the scene.
 
 **Note:** It is important to save your current scene before running this command as Maya won't ask you to save any unsaved changes before loading the DomeViewer.
 
-The **Load Image in Render View** button loads the current image that is listed in the **Image Name** text field in the Render View window. The image is auto-sized to fit the Render View window size. You can view the image at the native resolution by pressing the 1:1 button in the Render View toolbar.
+The **Load Image into Render View** button loads the current image that is listed in the **Image Name** text field in the Render View window. The image is auto-sized to fit the Render View window size. You can view the image at the native resolution by pressing the 1:1 button in the Render View toolbar.
 
 ### View Navigation Controls ###
 
