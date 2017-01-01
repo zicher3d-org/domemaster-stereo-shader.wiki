@@ -77,7 +77,7 @@ The **HemirectIBL** tool creates a custom mentalrayTexture based shading network
 
 **Note:** The HemirectIBL image sequence mode requires your render farm software to distribute the rendering job using 1 frame per packet / render slice so a new image is loaded for each frame of the sequence. The *HemirectIBL* tool works with Maya's improved "emit light" IBL lighting system.  
 
-### IPR Viewport ###
+### ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-domeviewport-ipr.png)  IPR Viewport ###
 
 The IPR Viewport tool creates a new torn off "persp" viewport window using your active camera view. This window has the mental ray 3.14 based interactive viewport rendering mode active which provides an efficient way to preview the camera framing in a 360 degree panoramic scene with a mental ray lens shader active. 
 
