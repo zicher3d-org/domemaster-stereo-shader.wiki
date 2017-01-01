@@ -105,7 +105,11 @@ When you set the **Media Type** to the Movie File setting a **movie** node is ad
 
 If you want to display a high resolution animation in the Dome Viewer it is recommended to use the image sequence option over the movie file.
 
+![Stereo Format](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-stereo-format.png)
+
 The **Stereo Format** control allows you to choose how the stereoscopic 360&deg; left and right views are loaded. The available choices are "None - Mono 2D", "Side by Side Stereo", "Over Under Stereo", and "Stereo Image Pair".
+
+![Stereo Display](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-stereo-display.png)
 
 The **Stereo Display** control allows you to choose how the stereoscopic 360&deg; imagery will be viewed in Maya's realtime stereo viewport window. The available choices are "Full Color Anaglyph", "Luminance Anaglyph", "Freeview (Parallel)", "Freeview (Crossed)", "Horizontal Interlace", "Checkerboard", "Center Eye", "Left Eye", and "Right Eye".
 
