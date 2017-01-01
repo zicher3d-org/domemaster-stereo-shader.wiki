@@ -85,7 +85,7 @@ The stereo display control allows you to view the stereo imagery using:
 
 This is a screenshot of the DomeViewer GUI. The window is dockable so you can have the window floating or stuck to the left or right side of your Maya user interface.
 
-![DomeViewer Window](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-v1.9.png)
+![DomeViewer Window](http://www.andrewhazelden.com/projects/domemaster3D/wiki/domeviewer/domeviewer-v2.2.2.png)
 
 ### Panorama Options ###
 
