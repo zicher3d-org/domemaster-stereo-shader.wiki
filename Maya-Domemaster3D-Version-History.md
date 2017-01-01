@@ -56,7 +56,7 @@ This is the version history for the Maya Domemaster3D shader.
 
 ### V-Ray for Max ###
 
-- Compiled new V-Ray 3.4 for 3ds Max 2014, 2016, and 2017 lens shaders builds using Visual Studio 2013 Community Edition.
+- Compiled new V-Ray 3.4 for 3ds Max 2014 - 2017 lens shaders builds using Visual Studio 2013 Community Edition.
 
 ## Version 2.2 - December 9, 2016 ##
 
