@@ -6,7 +6,7 @@
 
 ## Introduction ##
 
-The Maya version of the Domemaster3D shader includes a custom shelf with 32 tools that help automate the fulldome and VR production process, and features a matching Domemaster3D Menu system.
+The Maya version of the Domemaster3D shader includes a custom shelf with 46 tools that help automate the fulldome and VR production process, and features a matching Domemaster3D Menu system.
 
 ![Maya Domemaster3D Shelf](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/domemaster3d-v2.2.2-shelf.png)
 
