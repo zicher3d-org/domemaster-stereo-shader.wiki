@@ -116,11 +116,11 @@ Copy the Domemaster3D.mod Maya module file to your user account's Maya modules f
 
 **On Windows the Domemaster3D.mod file is located at:**  
 
-`C:\Program Files\Domemaster3D\maya\modules\Domemaster3d.mod`
+`C:\Program Files\Domemaster3D\maya\modules\Domemaster3D.mod`
 
 **On macOS the Domemaster3D.mod file is located at:**  
 
-`/Applications/Domemaster3D/maya/modules/Domemaster3d.mod`
+`/Applications/Domemaster3D/maya/modules/Domemaster3D.mod`
 
 **On Linux the Domemaster3D.mod file is located at:**  
 
