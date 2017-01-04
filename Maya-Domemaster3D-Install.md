@@ -243,9 +243,25 @@ This will make sure the camera's field of view is correct and the stereo rig is 
 
 `/opt/Domemaster3D/`
 
-**Step 2.** Copy the Maya.env file to the user's maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
+**Step 2.** You can choose to use the classical `Maya.env` file or the new Maya Module approach to load the Domemaster3D shader in Maya.
 
-The Domemaster3D shader's Maya.env files are located in:
+**Maya Module Approach**
+
+If you are using Maya 2013-2017 you have the option of using the Domemaster3D.mod Maya module file for setting up the Domemaster3D shader in Maya. This approach works well in multi-user environments like media labs.
+
+Copy the `Domemaster3D.mod` Maya module file from `/opt/Domemaster3D/maya/modules/` to your user account's Maya modules folder:
+
+`$HOME/maya/<Maya Version Number>/modules/`
+
+Note: If the modules folder doesn't exist yet, you should create it.
+
+**Linux Note:** The `~/` and `$HOME` symbols are used in a file path to represent the location of the current user account's home folder. On a Linux system seeing `~/` or `$HOME` means the equivalent thing as writing in `/home/<User Account>/`.
+
+**Maya ENV Approach**
+
+Copy the Maya.env file to the user's maya version specific settings folder. A `Maya.env` file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
+
+The Domemaster3D shader's `Maya.env` files are located in:
 
 `/opt/Domemaster3D/maya/<Maya Version Number>/`
 
@@ -291,8 +307,7 @@ Copy the Domemaster3D.mod Maya module file from `/Applications/Domemaster3D/maya
 
 `/Applications/Domemaster3D/<Maya Version Number>/modules/`
 
-Note: If the modules folder doesn't exist yet, you should create it.Copy the Maya.env file to the user's  maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
-
+Note: If the modules folder doesn't exist yet, you should create it.
 **Maya ENV Approach**
 
 Copy the Maya.env file to the user's  maya version specific settings folder. A Maya.env file is used to specify the custom shader path for the Domemaster3D mental ray shaders, the location of the Maya shelf, the scripts folder, the attrPresets folder, and the icons folders.
@@ -325,13 +340,13 @@ The Imagemagick Project also hosts a macOS build version of the library:
 
 [http://www.imagemagick.org/script/binary-releases.php#macosx](http://www.imagemagick.org/script/binary-releases.php#macosx)
 
+You can install ImageMagick using [homebrew](http://brew.sh) with the terminal command:
+
+    brew install ImageMagick
+
 For the technically inclined macOS user you can install ImageMagick using Xcode and the [Mac Ports tool](https://www.macports.org/) with the terminal command:  
 
     sudo ports install ImageMagick
-
-You can also install ImageMagick using [homebrew](http://brew.sh) with the terminal command:
-
-    brew install ImageMagick
 
 ###  Manual Install for Maya 2010 to 2017 on Windows ###
 
@@ -365,7 +380,6 @@ The Maya.env files for each specific Maya version are named:
 
 To use the appropriate Maya.env file you need to select the right one for your platform, rename it to "Maya.env", and copy it to your user account's "Maya version-x64" folder:  
 `C:\Users\<Your User Account>\Documents\Maya\<Maya Version Number>\`
-
 
 **Step 3.** Add the Domemaster3D "bin" folder to your Windows System path:  
 `C:\Program Files\Domemaster3D\bin`
