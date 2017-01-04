@@ -107,7 +107,16 @@ If you are using Maya 2013-2017 you have the option of using the Domemaster3D.mo
 
 Copy the Domemaster3D.mod Maya module file to your user account's Maya modules folder:
 
+**Windows:**
 `C:\Users\<Your User Account>\Documents\Maya\<Maya Version Number>\modules\`
+
+**macOS:**
+`~/Library/Preferences/Autodesk/maya/<Maya Version Number>/modules/`
+
+**Linux:**
+`$HOME/maya/<Maya Version Number>/modules/`
+
+The Domemaster3D module is is included in the Domemaster3D/maya/modules/ folder.
 
 **On Windows the Domemaster3D.mod file is located at:**  
 
@@ -121,7 +130,9 @@ Copy the Domemaster3D.mod Maya module file to your user account's Maya modules f
 
 `/opt/Domemaster3D/maya/modules/Domemaster3D.mod`
 
-Note: If the modules folder doesn't exist yet, you should create it.
+** Note:**  If the modules folder doesn't exist yet, you should create it.
+
+**Linux 7 macOS Note:** The `~/` and `$HOME` symbols are used in a file path to represent the location of the current user account's home folder. On a Linux system seeing `~/` or `$HOME` means the equivalent thing as writing in `/home/<User Account>/`.
 
 ### Maya Environment File ###
 
