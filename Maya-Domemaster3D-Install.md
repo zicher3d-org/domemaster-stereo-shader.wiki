@@ -105,9 +105,21 @@ You can manually set up Domemaster3D using a new Maya Module approach to load th
 
 If you are using Maya 2013-2017 you have the option of using the Domemaster3D.mod Maya module file for setting up the Domemaster3D shader in Maya. This approach works well in multi-user environments like media labs.
 
-Copy the Domemaster3D.mod Maya module file from `C:\Program Files\Domemaster3D\maya\modules\Domemaster3D.mod` to your user account's Maya modules folder:
+Copy the Domemaster3D.mod Maya module file to your user account's Maya modules folder:
 
 `C:\Users\<Your User Account>\Documents\Maya\<Maya Version Number>\modules\`
+
+**On Windows the Domemaster3D.mod file is located at:**  
+
+`C:\Program Files\Domemaster3D\maya\modules\Domemaster3d.mod`
+
+**On macOS the Domemaster3D.mod file is located at:**  
+
+`/Applications/Domemaster3D/maya/modules/Domemaster3d.mod`
+
+**On Linux the Domemaster3D.mod file is located at:**  
+
+`/opt/Domemaster3D/maya/modules/Domemaster3D.mod`
 
 Note: If the modules folder doesn't exist yet, you should create it.
 
