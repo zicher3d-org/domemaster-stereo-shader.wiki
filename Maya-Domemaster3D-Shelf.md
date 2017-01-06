@@ -16,6 +16,10 @@ The Maya version of the Domemaster3D shader includes a custom shelf with 46 tool
 
 The **AutoMagic** tool creates a "`domeAFL_FOV_Stereo`" based fulldome stereo camera rig and adds a hemispherical reference grid to the scene.
 
+###  ![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-automagick-latlong.png) AutoMagic LatLong 3D Button ###
+ 
+The **AutoMagic LatLong** tool creates a "`LatLong_Stereo`" based stereo camera rig and adds a spherical reference grid to the scene.
+
 ### [![Shelf Tool](http://www.andrewhazelden.com/projects/domemaster3D/wiki/shelf/shelf-icons-stereo-rig.png) Domemaster3D Button](https://github.com/zicher3d-org/domemaster-stereo-shader/wiki/Maya-DomeAFL_FOV_Stereo) ###
 
 The **Domemaster3D** tool creates a stereo fulldome camera rig with the "`domeAFL_FOV_Stereo`" lens shader applied.
