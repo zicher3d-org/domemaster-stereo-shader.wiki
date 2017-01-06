@@ -42,7 +42,7 @@ Here is an example using Maya Batch with the domeDiagnostics() MEL function on M
 
 Here is an example using Maya Batch with the domeDiagnostics() MEL function on Linux. For the example it is expected that the mayabatch program folder is in your system path variable.
 
-    mayabatch -script "/opt/Domemaster3D/maya/common/scripts/domeDiagnostics.mel" -command "domeDiagnostics();"
+    maya -batch -script "/opt/Domemaster3D/maya/common/scripts/domeDiagnostics.mel" -command "domeDiagnostics();"
 
 ## Diagnostics Report ##
 
