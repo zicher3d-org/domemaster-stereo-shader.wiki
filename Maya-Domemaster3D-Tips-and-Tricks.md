@@ -97,7 +97,7 @@ If the default textures are missing when you open a scene you will get a mental 
     // Error: (mental ray) : {TEXS}/sourceimages/separation_map.png: registry entry {TEXS} not found //
     // Error: (mental ray) : {TEXS}/sourceimages/separation_map.png: registry entry {TEXS} not found //
 
-To fix the error you need to make sure the Domemaster3D textures are in the `C:\Program Files\Domemaster3D\sourceimages` folder on Windows or the `/Applications/Domemaster3D/sourceimages` folder on macOS. It is possible to copy the default textures into your current project's sourceimages directory and tell Maya to refresh your scene.
+To fix the error you need to make sure the Domemaster3D textures are in the `C:\Program Files\Domemaster3D\sourceimages` folder on Windows, or the `/Applications/Domemaster3D/sourceimages` folder on macOS, or the `/opt/Domemaster3D/sourceimages` folder on Linux. It is possible to copy the default textures into your current project's sourceimages directory and tell Maya to refresh your scene.
 
 If you get a missing texture error you can refresh your active scene either by switching to a new Maya scene using the **File > New Scene** menu item and then re-opening your current scene, or by quitting and restarting Maya.
 
