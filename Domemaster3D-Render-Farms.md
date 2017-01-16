@@ -1,4 +1,4 @@
-According to their websites, the following cloud based render farm services have listed Domemaster3D as being installed on their systems:
+According to their websites, the following cloud based render farm services have Domemaster3D installed on their systems:
 
  *  [Rebusfarm](https://us.rebusfarm.net/en/news/2253-domemaster-3d-lens-shader-for-maya-2013-2016)
  *  [GarageFarm.Net](http://garage.farm)
