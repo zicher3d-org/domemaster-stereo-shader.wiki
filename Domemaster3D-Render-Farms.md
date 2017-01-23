@@ -5,4 +5,5 @@ According to their websites, the following cloud based render farm services have
  *  [Render Online](https://www.render-online.com/features/supported-software-list)
  *  [FoxRender Farm](http://www.foxrenderfarm.com.au/specs-software.html)
  *  [Robust Fox](http://fox.robust.my/renderfarm.html)
- 
+ *  [Render Rocket](http://www.renderrocket.com/mc/pluginlist.aspx) (Legacy Domemaster3D v1.7.4)
+
