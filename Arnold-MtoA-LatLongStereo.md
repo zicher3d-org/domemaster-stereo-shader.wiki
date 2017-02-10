@@ -51,3 +51,13 @@ Also the LatLongStereo shader expects a 2:1 aspect ratio render resolution for t
 You can control the stereoscopic effect seen in the LatLongStereo and DomemasterStereo shaders with the help of control texture maps. 
 
 The LatLongStereo shader's **Separation Multiplier** attribute supports control texture mapping. The image has to be applied using screen space coordinates.
+
+### Comfortable Stereo Settings ###
+
+Here is a little tip that will help you work out some initial "comfortable" stereo settings to use in the Domemaster3D lens shaders:
+
+Use Maya's distance measurement tool to check how far it is in the top view from the stereo camera to your main object of interest like a character, or to about the middle point depth wise in the scene from the camera's point of view.
+
+Select the stereo camera rig's left camera in the Maya outliner. Enter the distance value you measured as the "Zero Parallax Distance" in the Attribute Editor.
+
+Then take your Zero Parallax Distance and divide it by 120 and enter this resulting number in the Camera Separation attribute in the lens shader. This should get the stereoscopic effect to be in the rough "ballpark zone" that is comfortable for the viewer regardless of what scene unit size you modeled your Maya project using.
