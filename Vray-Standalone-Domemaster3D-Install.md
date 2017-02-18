@@ -131,17 +131,17 @@ You can list all of the active Vray Shader nodes using the plugin parameters too
 #### <a name="windows-node-list"></a>Windows Node List ####
 
 `cd C:\Program Files\Chaos Group\V-Ray\Standalone for x64\bin\x64\vc101\`  
-`plgparams.exe -list`
+`plgparams.exe -list`  
 
 #### <a name="macOS-node-list"></a>macOS Node List ####
 
 `cd /Applications/ChaosGroup/V-Ray/Standalone_for_snow_leopard_x86/bin/snow_leopard_x86/gcc-4.2/`  
-`./plgparams.bin -list`
+`./plgparams.bin -list`  
 
 #### <a name="linux-node-list"></a>Linux Node List ####
 
-`cd /usr/ChaosGroup/V-Ray/Maya2017-x64/bin/`
-`./plgparams -list`
+`cd /usr/ChaosGroup/V-Ray/Maya2017-x64/bin/`  
+`./plgparams -list`  
 
 #### <a name="node-parameters"></a>Node Parameters ####
 
