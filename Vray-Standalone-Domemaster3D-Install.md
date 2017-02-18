@@ -140,7 +140,8 @@ You can list all of the active Vray Shader nodes using the plugin parameters too
 
 #### <a name="linux-node-list"></a>Linux Node List ####
 
-`./plgparams.bin -list`
+`cd /usr/ChaosGroup/V-Ray/Maya2017-x64/bin/`
+`./plgparams -list`
 
 #### <a name="node-parameters"></a>Node Parameters ####
 
