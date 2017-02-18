@@ -133,7 +133,7 @@ Vray Script Files:
 **Step 1.** Download and install the file "Domemaster3D for Maya on macOS" from the [Domemaster Project's GitHub Releases](https://github.com/zicher3d-org/domemaster-stereo-shader/releases) page or from [Andrew Hazelden's blog](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/).
 
 **Step 2.** Open up the new Domemaster3D modules folder:
-`/Applications/Domemaster3D/ray/maya/modules/`
+`/Applications/Domemaster3D/vray/maya/modules/`
 
 Copy the Maya module file "VrayDomemaster3D.mod" from the Domemaster3D "modules" folder to:
 
