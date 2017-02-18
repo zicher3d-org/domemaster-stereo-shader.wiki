@@ -135,8 +135,13 @@ You can list all of the active Vray Shader nodes using the plugin parameters too
 
 #### <a name="macOS-node-list"></a>macOS Node List ####
 
+`cd /Applications/Autodesk/maya2017/vray/bin`  
+`./plgparams -list`  
+
+or
+
 `cd /Applications/ChaosGroup/V-Ray/Standalone_for_snow_leopard_x86/bin/snow_leopard_x86/gcc-4.2/`  
-`./plgparams.bin -list`  
+`./plgparams -list`  
 
 #### <a name="linux-node-list"></a>Linux Node List ####
 
