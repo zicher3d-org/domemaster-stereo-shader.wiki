@@ -7,6 +7,7 @@
 - [Using Mental Ray Physical Sun and Sky](#using-mental-ray-physical-sun-and-sky)
 - [Mental Ray Subsurface Shading and Lens Shaders](#mental-ray-subsurface-shading-and-lens-shaders)
 - [Maya Fluid Effects and Mental Ray Lens Shaders](#maya-fluid-effects-and-mental-ray-lens-shaders)
+- [Animating Lens Shader Attributes](#animating-lens-shader-attributes)
 
 ## Setting up a new Maya Project ##
 
@@ -451,3 +452,21 @@ Now that we have the **LatLongStereo** camera rig and the fluid effect container
 If we do a render at this point, the image looks a lot better. The lens shader artifact is greatly reduced and is a lot less visible:
 
 ![Zenith Mode Off](http://www.andrewhazelden.com/projects/domemaster3D/wiki/fluid-effects/fluid-zenith-mode-on.png)
+
+## Animating Lens Shader Attributes ##
+
+If you want to be able to keyframe animate lens shader attributes in Maya 2016+ you need to open the Maya Preferences window and disable parallel evaluation.
+
+This is done by going to the **Windows > Settings/Preferences > Preferences** menu item.
+
+In the Preferences window click on the **Settings > Animation** section on the left side of the view. Then in the main part of the preferences window under the **Evaluation** heading set the **Evaluation mode** to DG.
+
+Click the "Save" button to accept these changes.
+
+![Maya Animation Evaluation Mode](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maya-keyframe-attributes-evaluation-mode.png)
+
+To place a keyframe on a lens shader attribute, select the "`center_LatLong_Stereo`" item in the Hypershade's **Utility** tab. 
+
+Then open the Channel Box and right click on the attribute you want to animate. In the contextual menu select the **Key Selected** menu item.
+
+![Maya Key Selected](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maya-keyframe-attributes-key-selected.png)
