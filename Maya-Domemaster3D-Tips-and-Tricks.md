@@ -471,6 +471,8 @@ Then open the Channel Box and right click on the attribute you want to animate. 
 
 ![Maya Key Selected](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maya-keyframe-attributes-key-selected.png)
 
+### Keyframing Lens Shaders Using MEL ###
+
 If you want to use MEL scripting to manually set keyframes on the lens shader attributes you can use a code snippet like this:
 
     // Set keyframes on the current LatLong FOV settings:
