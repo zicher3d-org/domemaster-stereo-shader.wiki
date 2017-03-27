@@ -470,3 +470,16 @@ To place a keyframe on a lens shader attribute, select the "`center_LatLong_Ster
 Then open the Channel Box and right click on the attribute you want to animate. In the contextual menu select the **Key Selected** menu item.
 
 ![Maya Key Selected](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maya-keyframe-attributes-key-selected.png)
+
+If you want to use MEL scripting to manually set keyframes on the lens shader attributes you can use a code snippet like this:
+
+    // Set keyframes on the current LatLong FOV settings:
+    setKeyframe "center_LatLong_Stereo.FOV_Vert_Angle";
+    setKeyframe "center_LatLong_Stereo.FOV_Horiz_Angle";
+
+    // Set a Keyframe on the camera separation attribute
+    setKeyframe "center_LatLong_Stereo.Cameras_Separation";
+
+    // Set a Keyframe on the zero parallax distance
+    setKeyframe "center_LatLong_Stereo.Parallax_Distance";
+
