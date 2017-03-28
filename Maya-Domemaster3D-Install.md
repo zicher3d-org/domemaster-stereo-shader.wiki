@@ -207,9 +207,11 @@ The backup Maya.env files are named:
 
 You can override the default 90 degree Maya viewport field of view setting by editing your Maya.env file and un-commenting the last `//DOMEMASTER3D_MAYA_REALTIME_FOV=4` command at the end of the file by removing the two // characters.
 
-This `DOMEMASTER3D_MAYA_REALTIME_FOV` environment variable allows you to change the Domemaster3D cameras default focal length (in mm units) that is visible in the "persp" viewport window in Maya. This control only effects the realtime Maya viewport and is a separate setting from adjusting the FOV value in the lens shader itself that is used at render time.
+For the Domemaster3D.mod module file you can edit the DOMEMASTER3D_MAYA_REALTIME_FOV=4 lines in the document with a "Find & Replace" approach in a text editor to change interactive Maya viewport FOV value from using a 4mm focal length to a 35 mm focal length like this:
 
-If you don't want to use a Maya.env file to set this option, you can also add that environment variable to the Maya module file, or to your operating systems environment variables.
+`DOMEMASTER3D_MAYA_REALTIME_FOV=35`
+
+This `DOMEMASTER3D_MAYA_REALTIME_FOV` environment variable allows you to change the Domemaster3D cameras default focal length (in mm units) that is visible in the "persp" viewport window in Maya. This control only effects the realtime Maya viewport and is a separate setting from adjusting the FOV value in the lens shader itself that is used at render time.
 
 ### Moving the Installation Directory ###
 
