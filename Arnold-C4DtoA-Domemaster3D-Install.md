@@ -10,7 +10,7 @@ The current version of the Arnold Domemaster3D shaders are a development build. 
 
 The LatLongStereo shader generally works fine. The only thing to note is that there is no way to feather out the stereo effect in the zenith and nadir zones using the separation map attribute. 
 
-The LatLongStereo shader should be rendered with a 2:1 aspect ratio to avoid vertically over-rendering the scene's FOV angle.
+The LatLongStereo shader should be rendered with a 2:1 aspect ratio to avoid vertically over-rendering the scene's FOV angle. Also you need to point the camera upright in the scene with the **Zenith Mode** checkbox activated on the lens shader to create a nice looking panoramic rendering.
 
 At this point, the DomemasterStereo shader will render a stereo fulldome image but you will notice something that looks like a small "swirly region" in the zenith part of the fulldome frame. This is due to a lack of a screen space turn map texture. 
 
