@@ -106,6 +106,7 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 
 - [CG & VR Part 1](http://elevr.com/cg-vr-1/)
 - [CG & VR Part 2](http://elevr.com/cg-vr-2/)
+- [CG & VR Part 3](http://elevr.com/cg-vr-3/)
 
 ### Aaron Bradbury - Luniere ###
 
