@@ -10,11 +10,11 @@ Updated the Domemaster3D toolbar scripts to set the camera aspect ratio to 1.
 
 Updated the Linux shader files.
 
-Recompiled the domeAFL_FOV_Stereo shader to implement the RZ shader improvements.
+Recompiled the `domeAFL_FOV_Stereo` shader to implement the Roberto Ziche shader improvements.
 
 ## Version 1.6 Alpha 6 - October 28, 2014 ##
 
-Added the LatLongStereo Shader that renders stereoscopic equirectangular output.
+Added the `LatLongStereo` Shader that renders stereoscopic equirectangular output.
 
 Added the Stereo 3D View tool that creates a Softimage Fx Tree node graph that performs red/cyan anaglyph stereo merging of your left and right render passes.
 
@@ -32,7 +32,7 @@ Updated the toolbar scripts to stop Softimage from opening the floating property
 
 ## Version 1.4 Beta 2 - March 3, 2014 ##
 
-Improved the toolbar with a revised stereo camera rig, and improved starglobe tool, added a reference grid, an automagic fulldome tool, and new resolution presets. Fixed an outstanding issue with the domeAFL_FOV spdl file so the 2D lens shader works correctly.
+Improved the toolbar with a revised stereo camera rig, and improved starglobe tool, added a reference grid, an automagic fulldome tool, and new resolution presets. Fixed an outstanding issue with the `domeAFL_FOV` SPDL file so the 2D lens shader works correctly.
 
 ## Version 1.4 Beta 1 - February 24, 2014 ##
 
@@ -40,7 +40,7 @@ Ported the Domemaster3D shelf from Maya to Softimage, added a Softimage version 
 
 ## Version 1.1 - January 23, 2014 ##
 
-The domeAFL library has been recompiled to match the shader binary in the Maya and 3DS Max release and the latlong_lens shader has been added to the addon.
+The `domeAFL` library has been recompiled to match the shader binary in the Maya and 3DS Max release and the `latlong_lens` shader has been added to the addon.
 
 ## Version 1.0 - June 15, 2012 ##
 
