@@ -1,4 +1,5 @@
 ## Table of Contents ##
+
 - [Introduction](#introduction)
 - [Image Sequence Attributes](#image-sequence-attributes)
 - [How the Texture Animation Works](#how-the-texture-animation-works)
