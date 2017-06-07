@@ -1,4 +1,5 @@
 ## Table of Contents ##
+
 - [Introduction](#introduction)
 - [Using the Histogram Tool](#using-the-histogram-tool)  
 
