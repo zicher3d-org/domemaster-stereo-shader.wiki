@@ -1,4 +1,5 @@
 ## Table of Contents ##
+
 - [Introduction](#introduction)
 - [Using the FulldomeIBL Tool](#using-the-fulldomeibl-tool)  
   - [Default Fulldome Texture Map](#default-fulldome-texture-map)
