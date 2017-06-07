@@ -1,4 +1,4 @@
-During the development stage of the DomemasterStereo / domeAFL_FOV_Stereo shader, several 3DS Max test scenes with expressions and scripts were used to simulate the camera separation and convergence controls.
+During the development stage of the `DomemasterStereo` / `domeAFL_FOV_Stereo` shader, several 3DS Max test scenes with expressions and scripts were used to simulate the camera separation and convergence controls.
 
 The original simulator files were posted and discussed on the Domemaster Stereo Shader NING group thread:
 
@@ -35,7 +35,7 @@ Note that since this scene was created the shader has evolved and some features 
 
 ### Stereo Images Check Scene ###
 
-Some of the simulator scenes require sample angular fisheye dome images to review the effect. You can use any domeAFL_FOV_Stereo / DomemasterStereo left and right images as the input. All the paths used will need to be adjusted and won't work until you do that. You can check the Asset Tracking dialog to see the paths that are currently in use.
+Some of the simulator scenes require sample angular fisheye dome images to review the effect. You can use any `domeAFL_FOV_Stereo` / `DomemasterStereo` left and right images as the input. All the paths used will need to be adjusted and won't work until you do that. You can check the Asset Tracking dialog to see the paths that are currently in use.
 
 The typical workflow to use the dome previewing scene is as follows:
 
@@ -57,6 +57,6 @@ Keep an eye on is the apparent infinite point. It can be used to your advantage.
 These scene files are strictly a simulator that can give you an idea of the stereo effect. It tells you if the camera separation with a specific dome size would create objects that appear beyond infinite. It can also estimate the distances where the 3D effect is more or less linear, and where it starts becoming exponential.
 
 
-Since the domeAFL_FOV_Stereo shader's initial development was done without access to a planetarium to review how the 3D effect would look like once projected on the dome, and there was no chance to do testing on any real planetarium, the simulator was created to allows an artist to predict the apparent position of any object in the dome space with specific rendering parameters.
+Since the `domeAFL_FOV_Stereo` shader's initial development was done without access to a planetarium to review how the 3D effect would look like once projected on the dome, and there was no chance to do testing on any real planetarium, the simulator was created to allows an artist to predict the apparent position of any object in the dome space with specific rendering parameters.
 
 This simulator illustrates two things that can actually be used to our advantage to create manageable finite size worlds. First, the non-linear movement of the apparent object. And this can be used to establish areas closer to the camera that have enhanced depth effect. Second, the presence of a point where objects will appear at infinite. Knowing that point, we can have objects set at reasonable distances from the scene center that will appear to be part of the background.
