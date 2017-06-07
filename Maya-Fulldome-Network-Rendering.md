@@ -1,4 +1,5 @@
 ## Introduction ##
+
 In this tutorial I will go over the steps to create your first Maya + Smedge based fulldome network rendering.
 
 To get started download a copy of the [http://uberware.net/](http://uberware.net/) Smedge render farm management software from Uberware. The trial version is fully functional and works on three systems for free.
