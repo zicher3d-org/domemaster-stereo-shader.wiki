@@ -10,7 +10,7 @@
    *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Module Approach](#maya-module-approach)
    *  [Maya Environment File](#maya-environment-file)
-   *  [Downgrading Mental Ray 3.14 to 3.13](downgrading-mental-ray-314-to-313)
+   *  [Downgrading from Mental Ray 3.14 for Maya 2016 to Mental Ray 3.13](#downgrading-from-mental-ray-314-for-maya-2016-to-mental-ray-313)
    *  [Customizing the Maya OpenGL Realtime Viewport FOV](#customizing-the-maya-opengl-realtime-viewport-fov)
    *  [Moving the Installation Directory](#moving-the-installation-directory)
    *  [Render Farm Note](#render-farm-note)
