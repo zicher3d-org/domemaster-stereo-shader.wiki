@@ -10,6 +10,7 @@
    *  [Domemaster3D Folder](#domemaster3d-folder)
    *  [Maya Module Approach](#maya-module-approach)
    *  [Maya Environment File](#maya-environment-file)
+   *  [Downgrading Mental Ray 3.14 to 3.13](downgrading-mental-ray-314-to-313)
    *  [Customizing the Maya OpenGL Realtime Viewport FOV](#customizing-the-maya-opengl-realtime-viewport-fov)
    *  [Moving the Installation Directory](#moving-the-installation-directory)
    *  [Render Farm Note](#render-farm-note)
@@ -71,13 +72,7 @@ The Domemaster3D installer software was created with the assistance of [Bitrock 
 
 ### macOS Tip ##
 
-The latest macOS version of the Domemaster3D v2.2 installer, and the lens shader .dylib and .so files are digitally signed with an Apple developer certificate. This means you should no longer have to adjust your macOS Gatekeeper security settings when installing and using the lens shaders.
-
-In previous Domemaster3D releases if you were running macOS 10.9 - 10.12 you needed to open your System Preferences and adjust the Security & Privacy settings to allow apps downloaded from "Anywhere" to run.
-
-This allowed the unsigned Domemaster3D installer to create the `/Applications/Domemaster3D` resource folder.
-
-![macOS System Preferences](http://www.andrewhazelden.com/projects/domemaster3D/wiki/installer/disable_gatekeeper_on_mac_os_x.png)
+The latest macOS version of the Domemaster3D v2.x installer, and the lens shader .dylib and .so files are digitally signed with an Apple developer certificate. This means you should no longer have to adjust your macOS Gatekeeper security settings when installing and using the lens shaders.
 
 ### Domemaster3D Folder ###
 
@@ -103,9 +98,9 @@ Check out the **[Maya Domemaster3D Presets wiki page](https://github.com/zicher3
 
 You can manually set up Domemaster3D using a new Maya Module approach to load the Domemaster3D lens shaders in Maya which has significant benefits on shared use computers and on render nodes.
 
-If you are using Maya 2013-2017 you have the option of using the Domemaster3D.mod Maya module file for setting up the Domemaster3D shader in Maya. This approach works well in multi-user environments like media labs.
+If you are using Maya 2013-2017 you have the option of using the `Domemaster3D.mod` Maya module file for setting up the Domemaster3D shader in Maya. This approach works well in multi-user environments like media labs.
 
-Copy the Domemaster3D.mod Maya module file to your user account's Maya modules folder:
+Copy the `Domemaster3D.mod` Maya module file to your user account's Maya modules folder:
 
 **Windows:** `C:\Users\<Your User Account>\Documents\Maya\<Maya Version Number>\modules\`
 
@@ -202,6 +197,46 @@ The backup Maya.env files are named:
 - Maya.env.win
 - Maya.env.osx
 - Maya.env.linux
+
+### Downgrading from Mental Ray 3.14 for Maya 2016 to Mental Ray 3.13 ###
+
+The NVIDIA Mental Ray 3.14 release added support for a feature called ray differential sampling which does a nice job at reducing the "blurry streak" lens shader artifact in panoramic renderings so you don't need to use the custom mental ray native shading networks in the Domemaster3D shelf. This also means that Mental Ray 3.14 for Maya 2016/2017 based installations of Domemaster3D used an updated lens shader by default compared to previous Mental Ray 3.13 and earlier versions of the .dll/.so/.dylib shader libraries.
+
+The following steps will explain how you can switch a Domemaster3D installation back to using the Autodesk provided Mental Ray 3.13 for Maya 2016 release from a previous NVIDIA provided Mental Ray 3.14 for Maya 2016 based lens shader:
+
+If the automated Domemaster3D installer program sees the NVIDIA Mental Ray 3.14 files in your Program Files/Applications/opt folder it then places the updated Mental Ray 3.14 compatible Domemaster3D.mod file in your user account's Maya preferences folder.
+
+There are custom versions of the Domemaster3D lens shaders on your workstation right now for both Mental Ray 3.13 vs 3.14 and you can switch to using the older mental ray compatible version by copying the correct Domemaster3D for Maya module file into your Maya user preferences folder using the following steps:
+
+**Step 1.** Open up the Domemaster3D Modules folder on your system.
+
+Domemaster3D Windows Modules Folder:
+
+  `C:\Program Files\Domemaster3D\maya\modules\mental ray 3.13 modules\`
+
+Domemaster3D macOS Modules Folder:
+
+  `/Applications/Domemaster3D/maya/modules/mental ray 3.13 modules\`
+
+Domemaster3D Linux Modules Folder:
+
+  `/opt/Domemaster3D/maya/modules/mental ray 3.13 modules\`
+
+**Step 2.** Copy the `Domemaster3D.mod` file into your user account's Maya preferences "modules" folder. (If the modules folder doesn't exist yet you can create it manually.)
+
+Windows Modules Folder:
+
+  `C:\Users\<Your User Account Name>Documents\maya\2016x64\modules\`
+
+macOS Modules Folder:
+
+  `/Users/<Your User Account Name>/Library/Preferences/Autodesk/maya/2017/modules`
+
+Linux:
+
+  `$HOME/maya/2016x64/modules/`
+
+**Step 3.** Restart Maya.
 
 ### Customizing the Maya OpenGL Realtime Viewport FOV ###
 
