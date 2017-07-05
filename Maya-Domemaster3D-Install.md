@@ -230,7 +230,7 @@ Windows Modules Folder:
 
 macOS Modules Folder:
 
-  `/Users/<Your User Account Name>/Library/Preferences/Autodesk/maya/2017/modules`
+  `/Users/<Your User Account Name>/Library/Preferences/Autodesk/maya/2017/modules/`
 
 Linux:
 
