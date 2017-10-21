@@ -2,11 +2,11 @@
 
 ## 目次 ##
 
-*    [概要](#overview)
-*    [既知の問題](#known-issues)
-*    [VRay for 3DS Maxへのインストール方法](#vray-for-3ds-max-shader-installation)
-*    [VRay RT for 3DS Maxへのインストール方法](#vray-rt-for-3ds-max-shader-installation)
-*    [VRay for 3DS Maxへのインストール方法](#vray-for-3ds-max-lens-shaders)
+* [概要](#overview)
+* [既知の問題](#known-issues)
+* [VRay for 3DS Maxへのインストール方法](#vray-for-3ds-max-shader-installation)
+* [VRay RT for 3DS Maxへのインストール方法](#vray-rt-for-3ds-max-shader-installation)
+* [VRay for 3DS Maxへのインストール方法](#vray-for-3ds-max-lens-shaders)
 
 ## <a name="overview"></a>概要 ##
 
