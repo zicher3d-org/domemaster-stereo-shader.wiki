@@ -2,8 +2,8 @@
 
 ## 目次 ##
 
-*    [概要](#overview)
-*    [既知の問題](#known-issues)
+* [概要](#overview)
+* [既知の問題](#known-issues)
 
 ## <a name="overview"></a>概要 ##
 
