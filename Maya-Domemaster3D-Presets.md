@@ -1,4 +1,5 @@
 ## Table of Contents ##
+
 - [Introduction](#introduction)
 - [Where are the Presets Stored?](#where-are-the-presets-stored)
 - [What Presets are Included?](#what-presets-are-included)
