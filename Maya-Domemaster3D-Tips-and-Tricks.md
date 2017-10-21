@@ -1,4 +1,5 @@
 ## Table of Contents ##
+
 - [Setting up a new Maya Project](#setting-up-a-new-maya-project)
 - [Controlling Stereoscopic Depth](#controlling-stereoscopic-depth)
 - [Rendering 2D and 3D with the Fulldome Stereo rig](#rendering-2d-and-3d-with-the-fulldome-stereo-rig)
