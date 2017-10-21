@@ -130,19 +130,6 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 - [Domemaster Stereo Shader](http://www.robertoziche.com/domemaster/)
 - [Stereoscopic Domemaster Images - fulldome.ning.com](http://www.fulldome.org/forum/topics/stereoscopic-domemaster-images)
 
-### Andrew Hazelden ###
-
-- [Domemaster3D Stereoscopic Shader for Autodesk Maya and 3DS Max](http://www.andrewhazelden.com/blog/2012/04/domemaster3d-stereoscopic-shader-for-autodesk-maya/)
-- [Domemaster3D Lens Shader for Softimage](http://www.andrewhazelden.com/blog/2012/06/domemaster3d-lens-shader-for-softimage/)
-- [Domemaster3D for Cinema4D + Arnold C4DtoA ](http://www.andrewhazelden.com/blog/2015/08/domemaster3d-for-cinema4d-arnold-c4dtoa/)
-- [Domemaster3D Tip – Fixing Mental Ray Displacement Artifacts in Maya](http://www.andrewhazelden.com/blog/2014/08/domemaster3d-tip-fixing-mental-ray-displacement-artifacts-in-maya/)
-- [Creating Sunsets and Starry Skies in mia_physicalsky](http://www.andrewhazelden.com/blog/2013/10/sunsets-in-mia_physicalsky/)
-- [Controlling Texture Placement on mentalrayTexture Nodes](http://www.andrewhazelden.com/blog/2014/12/controlling-texture-placement-on-mentalraytexture-nodes/)
-- [Connecting multiple mental ray lens shaders in Maya](http://www.andrewhazelden.com/blog/2012/06/connecting-multiple-mental-ray-lens-shaders-in-maya/)
-- [Creating Mental Ray Screen-Space Image Overlays in Maya](http://www.andrewhazelden.com/blog/2012/12/creating-mental-ray-screen-space-image-overlays-in-maya/)
-- [Panoramic Tracking and Scene Integration ](http://www.andrewhazelden.com/blog/2015/10/panoramic-tracking-and-scene-integration/)
-- [Preparing Immersive Video for Youtube 360 and Facebook 360](http://www.andrewhazelden.com/blog/2015/10/preparing-immersive-video-for-youtube-360-and-facebook-360/)
-
 ### Toshiyuki Takahei - Orihalcon Technologies ###
 
 - [How to Make Immersive Movies - Japanese Language](http://www.orihalcon.co.jp/technologies/documents/how_to_make_immersive_movies.html)
