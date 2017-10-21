@@ -2,20 +2,20 @@
 
 ## Table of Contents ##
 
-*    [目次](#overview)
-*    [既知の問題](#known-issues)
-*    [VRayレンズシェーダーをMayaに追加](#adding-a-vray-lens-shader-in-maya)
-    +    [VRay DomemasterStereo Camera](#vray-domemasterstereo-camera)
-    +    [VRay LatLongStereo Camera](#vray-latlongstereo-camera)
-    +    [レンズシェーダーの削除](#removing-a-lens-shader)
-*    [VRay for Mayaへのインストール方法](#maya-shader-installation)
-    +    [Windows 64-bit](#windows-64-bit)
-    +    [Mac OS 64-bit](#mac-64-bit)
-    +    [Linux 64-bit](#linux-64-bit)
-*    [コンパイル方法](#compiling-instructions)
-    +    [Windows 64-bit版のコンパイル](#windows-64-bit-compile)
-    +    [Mac OS 64-bit版のコンパイル](#mac-os-64-bit-compile)
-    +    [Linux 64-bit版のコンパイル](#linux-64-bit-compile)
+* [目次](#overview)
+* [既知の問題](#known-issues)
+* [VRayレンズシェーダーをMayaに追加](#adding-a-vray-lens-shader-in-maya)
+    + [VRay DomemasterStereo Camera](#vray-domemasterstereo-camera)
+    + [VRay LatLongStereo Camera](#vray-latlongstereo-camera)
+    + [レンズシェーダーの削除](#removing-a-lens-shader)
+* [VRay for Mayaへのインストール方法](#maya-shader-installation)
+    + [Windows 64-bit](#windows-64-bit)
+    + [Mac OS 64-bit](#mac-64-bit)
+    + [Linux 64-bit](#linux-64-bit)
+* [コンパイル方法](#compiling-instructions)
+    + [Windows 64-bit版のコンパイル](#windows-64-bit-compile)
+    + [Mac OS 64-bit版のコンパイル](#mac-os-64-bit-compile)
+    + [Linux 64-bit版のコンパイル](#linux-64-bit-compile)
 
 ## <a name="overview"></a>概要 ##
 
