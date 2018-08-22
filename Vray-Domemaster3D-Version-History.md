@@ -29,6 +29,12 @@
 
 ## <a name="version-history"></a>Version History ##
 
+## Version 2.4 - August 11, 2018 ##
+
+### 3DS Max 2018 ###
+
+- Added a V-Ray 3.6 for 3DS Max 2018 lens shader build.
+
 ### 2016-09-17 ###
 
 #### Vray for Maya ####
@@ -161,4 +167,3 @@ Note: The Domemaster3D Vray for Maya shader parameters have been updated and may
 ### Version 0.1 - 2014-11-14 ###
 
 - Initial Vray support.
-
