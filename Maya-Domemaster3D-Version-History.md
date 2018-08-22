@@ -2,6 +2,36 @@
 
 This is the version history for the Maya Domemaster3D shader.
 
+## Version 2.4 - August 21, 2018 ##
+
+### 3DS Max 2018 ###
+
+- Added a V-Ray 3.6 for 3ds Max 2018 lens shader build.
+
+### Maya ###
+
+- Updated the Domemaster3D.mod file to add Mental Ray 3.14 for Maya 2018 support.
+
+- Updated the domeDiagnostics script.
+
+## Version 2.3 - June 17, 2017 ##
+
+### 3DS Max 2018 ###
+
+- Updated the Domemaster3D installer to support the new NVIDIA Mental Ray for 3DS Max 2018 release.
+
+### Maya ###
+
+- Added support for preserving existing pre/post render MEL script entries when Domemaster3D adds a new camera rig to the scene, or you click the "Add" / "Rem" shelf buttons. This revision is based upon a submission from Campbell Strong.
+
+- Updated the domeDiagnostics script.
+
+## Version 2.2.4 - January 4, 2017 ##
+
+### Maya ###
+
+- Updated the Linux centric Maya.env files to fix a path issue for the sourceimages directory.
+
 ## Version 2.2.2 - December 29, 2016 ##
 
 ### Installer ###
@@ -1177,4 +1207,3 @@ The following Maya attribute presets have been added to the Domemaster3D folder
 ## Version 1.0 - Released April 18, 2012 ##
 
 - Initial version of the Domemaster3D shader for Maya. Added support for macOS.
-
