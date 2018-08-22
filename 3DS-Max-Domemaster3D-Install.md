@@ -4,7 +4,7 @@
    *  [Visual Studio Redistributable Package](#visual-studio-redistributable-package)
 - [Using the Shaders in 3DS Max](#using-the-shaders-in-3ds-max)
 - [Domemaster Stereo Shader Controls](#domemaster-stereo-shader-controls)
-- [Manual Install for 3DS Max 2009 to 2017 x64](#manual-install-for-3ds-max-2009-to-2017-x64)
+- [Manual Install for 3DS Max 2009 to 2018 x64](#manual-install-for-3ds-max-2009-to-2018-x64)
 - [Uninstaller Details](#uninstaller-details)
    *  [Uninstall Start Menu Item](#uninstall-start-menu-item)
    *  [Uninstaller Program](#uninstaller-program)
@@ -68,9 +68,9 @@ The **DomeAFL WxH** lens shader is an updated version of the 2D fulldome angular
 
 The **Domemaster Stereo Shader** is a lens shader that is used to render a set of stereoscopic angular fisheye images. You can control which camera view is rendered with the **Camera** control set to render either **Left** or **Right** view. If you set the camera mode to **Center** you can render an optimized 2D `DomeAFL FOV` style fulldome image.
 
-The **LatLong Shader** shader is a spherical/equirectagular/latlong shader that can be used to create panoramic backdrops or HDRIs from your scene.
+The **LatLong Shader** shader is a spherical/equirectangular/latlong shader that can be used to create panoramic backdrops or HDRIs from your scene.
 
-The **LatLong Stereo Shader** shader is a stereoscopic spherical/equirectagular/latlong shader that can be used to create immersive stereoscopic renderings of your scene. You can control which camera view is rendered with the **Camera** control set to render either **Left** or **Right** view. If you set the camera mode to **Center** you can render an optimized 2D `LatLong Shader` style image.
+The **LatLong Stereo Shader** shader is a stereoscopic spherical/equirectangular/latlong shader that can be used to create immersive stereoscopic renderings of your scene. You can control which camera view is rendered with the **Camera** control set to render either **Left** or **Right** view. If you set the camera mode to **Center** you can render an optimized 2D `LatLong Shader` style image.
 
 The **rob lookup background** lens shader is a utility shader that is used to double check the **Separation Multiplier**, **Turn Multiplier**, and **Head Tilt** texture maps are projected into "screen space" coordinates before they are applied to the **Domemaster Stereo Shader**.
 
@@ -156,7 +156,7 @@ Important: if you get jagged edges in your renderings where the maps have a grad
 
 `latlong_separation_map.png`  
 
-## Manual Install for 3DS Max 2009 to 2017 x64 ##
+## Manual Install for 3DS Max 2009 to 2018 x64 ##
 
 **Step 1.**  Extract the ZIP file and copy the included "Domemaster3D" folder to:
 
@@ -170,6 +170,7 @@ The Domemaster3D .mi include files are stored in the folder:
 
 The Domemaster3D mental ray shader .mi include files should be copied in one of the following the 3DS Max folders:  
 
+    C:\Program Files\Autodesk\3ds Max 2018\Plugins\NVIDIA\Shaders\shaders_autoload\mentalray\include
     C:\Program Files\Autodesk\3ds Max 2017\Plugins\NVIDIA\Shaders\shaders_autoload\mentalray\include
     C:\Program Files\Autodesk\3ds Max 2016\NVIDIA\shaders_autoload\mentalray\include
     C:\Program Files\Autodesk\3ds Max 2015\NVIDIA\shaders_autoload\mentalray\include
@@ -186,8 +187,9 @@ The Domemaster3D .dll shader lib files are stored in the folder:
 
 `C:\Program Files\Domemaster3D\max\shaders\lib\`
 
-The Domemaster3D mental ray shader .dll files should be copied in one of the following the 3DS Max folders:  
-
+The Domemaster3D mental ray shader .dll files should be copied in one of the following the 3DS Max folders: 
+ 
+    C:\Program Files\Autodesk\3ds Max 2018\Plugins\NVIDIA\Shaders\shaders_autoload\mentalray\shaders
     C:\Program Files\Autodesk\3ds Max 2017\Plugins\NVIDIA\Shaders\shaders_autoload\mentalray\shaders
     C:\Program Files\Autodesk\3ds Max 2016\NVIDIA\shaders_autoload\mentalray\shaders
     C:\Program Files\Autodesk\3ds Max 2015\NVIDIA\shaders_autoload\mentalray\shaders
