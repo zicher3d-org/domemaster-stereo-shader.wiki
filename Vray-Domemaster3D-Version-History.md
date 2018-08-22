@@ -29,9 +29,9 @@
 
 ## <a name="version-history"></a>Version History ##
 
-## Version 2.4 - August 11, 2018 ##
+### Version 2.4 - August 11, 2018 ###
 
-### 3DS Max 2018 ###
+#### 3DS Max 2018 ####
 
 - Added a V-Ray 3.6 for 3DS Max 2018 lens shader build.
 
