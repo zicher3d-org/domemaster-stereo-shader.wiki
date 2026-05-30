@@ -92,11 +92,11 @@ This Wiki table of contents section is in English, you can read the [Japanese tr
 
 ### FDDB ###
 
-- [Fulldome 3D for Everyone Part 1 – Research and Development](http://www.fddb.org/fulldome-3d-for-everyone-part-15/)
-- [Fulldome 3D for Everyone Part 2 – Research and Development](http://www.fddb.org/fulldome-3d-for-everyone-part-2-of-5/)
-- [Fulldome 3D for Everyone Part 3 – Astronaut 3D – A Stereoscopic Fulldome Production](http://www.fddb.org/fulldome-3d-for-everyone-part-3-of-5/)
-- [Fulldome 3D for Everyone Part 4 – Domography + Creative Considerations](http://www.fddb.org/fulldome-3d-for-everyone-part-4-of-5/)
-- [Fulldome 3D for Everyone Part 5 – Maya and Softimage Fulldome Stereo Support](http://www.fddb.org/fulldome-3d-for-everyone-part-5-of-5/)
+- [Fulldome 3D for Everyone Part 1 – Research and Development](https://fddb.org/news/fulldome-3d-for-everyone-part-1-5)
+- [Fulldome 3D for Everyone Part 2 – Research and Development](https://fddb.org/news/fulldome-3d-for-everyone-part-2-5)
+- [Fulldome 3D for Everyone Part 3 – Astronaut 3D – A Stereoscopic Fulldome Production](https://fddb.org/news/fulldome-3d-for-everyone-part-3-5)
+- [Fulldome 3D for Everyone Part 4 – Domography + Creative Considerations](https://fddb.org/news/fulldome-3d-for-everyone-part-4-5)
+- [Fulldome 3D for Everyone Part 5 – Maya and Softimage Fulldome Stereo Support](https://fddb.org/news/fulldome-3d-for-everyone-part-5-5)
 
 ### The Fulldome Blog ###
 
